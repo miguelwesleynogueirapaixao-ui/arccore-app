@@ -65,9 +65,11 @@
     });
   }
   // Acesso pago: a tabela "acessos" diz quem pode usar (linha com o e-mail, ativo e dentro da validade).
+  let ultimoErroAcesso = '';
   async function acessoAtivo() {
     const { data, error } = await sb.from('acessos').select('ativo,validade,papel,plano').maybeSingle();
-    if (error) { console.warn('[ARCCORE] acesso', error); return null; }
+    if (error) { console.warn('[ARCCORE] acesso', error); ultimoErroAcesso = error.message || String(error); return null; }
+    ultimoErroAcesso = '';
     if (!data || data.ativo === false || (data.validade && new Date(data.validade) <= new Date())) return null;
     return data;
   }
@@ -86,7 +88,7 @@ ${compra}<button type="button" class="sec" id="arc-verificar">Já comprei: verif
       box.querySelector('#arc-verificar').onclick = async () => {
         const m = box.querySelector('#arc-msg'); m.className = 'msg ok'; m.textContent = 'Verificando…';
         const a = await acessoAtivo();
-        if (a) { box.remove(); resolve(a); } else { m.className = 'msg'; m.textContent = 'Ainda não encontramos o acesso para este e-mail.'; }
+        if (a) { box.remove(); resolve(a); } else { m.className = 'msg'; m.textContent = ultimoErroAcesso ? 'Não deu para conferir o acesso (' + ultimoErroAcesso + ').' : 'Ainda não encontramos o acesso para este e-mail.'; }
       };
     });
   }

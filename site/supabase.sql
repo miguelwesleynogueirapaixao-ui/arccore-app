@@ -12,6 +12,10 @@ create table if not exists public.docs (
 );
 create index if not exists docs_colecao on public.docs (user_id, colecao);
 
+-- Projetos novos do Supabase podem não liberar tabelas novas para a API: liberar explicitamente.
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.docs to authenticated;
+
 alter table public.docs enable row level security;
 drop policy if exists "dono le e grava" on public.docs;
 create policy "dono le e grava" on public.docs
@@ -50,6 +54,7 @@ create table if not exists public.acessos (
   criado     timestamptz not null default now(),
   atualizado timestamptz not null default now()
 );
+grant select on public.acessos to authenticated;
 alter table public.acessos enable row level security;
 drop policy if exists "ve o proprio acesso" on public.acessos;
 create policy "ve o proprio acesso" on public.acessos
