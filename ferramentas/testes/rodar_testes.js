@@ -206,10 +206,13 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
     caso('Link direto #apostilas marca o grupo Consultar', e.view === 'apostilas' && e.grupo === 'consultar', e);
     await p.click('#tab-inicio'); e = await estado();
     caso('Início esconde as sub-abas', e.view === 'inicio' && e.grupo === null, e);
-    for (const v of ['quiz', 'simulados', 'flashcards', 'cronograma', 'pontofraco', 'caderno', 'busca', 'anatomia', 'classificacoes', 'apostilas', 'pdfquiz', 'iamspe', 'estatisticas', 'prova']) {
+    for (const v of ['quiz', 'simulados', 'cronograma', 'pontofraco', 'caderno', 'busca', 'anatomia', 'classificacoes', 'apostilas', 'pdfquiz', 'iamspe', 'estatisticas', 'prova']) {
       await p.goto('http://localhost:8790/#' + v); await p.waitForTimeout(300);
     }
-    caso('As 14 telas abrem sem erro de JavaScript', !erros.length, erros);
+    caso('As 13 telas abrem sem erro de JavaScript', !erros.length, erros);
+    await p.goto('http://localhost:8790/#flashcards'); await p.waitForTimeout(300); e = await estado();
+    const fc = await p.evaluate(() => ({ aba: !!document.querySelector('[data-go="flashcards"]'), txt: /flashcard/i.test(document.body.innerText) }));
+    caso('Flashcards retirados: sem aba, link antigo volta ao Início', e.view === 'inicio' && !fc.aba && !fc.txt, { e, fc });
     junta('Navegação', casos);
     await ctx.close();
   }

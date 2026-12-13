@@ -27,8 +27,11 @@
     }
     return { etapa: -1, proxima: addDias(diaLocal(r.em), r.acertou ? 0 : 1), novo: true };
   }
+  // v67 (pedido do Miguel): flashcards retirados do app. Os cartões já salvos ficam guardados (e no backup), mas nada novo aparece.
+  const FLASHCARDS_ATIVO = false;
   function todosCards(bs = S.bancos) {
     const out = [];
+    if (!FLASHCARDS_ATIVO) return out;
     for (const b of bs) { if (b.gerado) continue; for (const q of b.questoes) {
       const r = getResp(b.id, q.n); if (!r || !errosDe(r)) continue;
       const k = key(b.id, q.n); const c = S.cards.get(k);

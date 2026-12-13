@@ -170,7 +170,7 @@
     } else if (tipo === 'perola') {
       const q = o.errQ[Math.floor(Math.random() * o.errQ.length)];
       eyebrow = 'Pérola para fixar'; titulo = subDe(q) || temaDe(q);
-      corpo = [el('p', { class: 'rw-perola', text: q.perola }), el('p', { class: 'mut', text: 'Veio de uma questão que você errou neste bloco. Ela já virou flashcard.' })];
+      corpo = [el('p', { class: 'rw-perola', text: q.perola }), el('p', { class: 'mut', text: 'Veio de uma questão que você errou neste bloco.' })];
     } else if (tipo === 'chama') {
       const prox = CHAMAS.find((n) => n > seq);
       eyebrow = 'Sequência de estudo'; titulo = `${seq} dias seguidos`;
@@ -228,7 +228,7 @@
           const sub = ganhas.length && c.id === 'tema' ? ganhas.slice(-2).map((k) => k.split(':').slice(2).join(':')).join(', ') : ganhas.length && /^(mao-firme|banco50|banco100)$/.test(c.id) ? ganhas.map((k) => nomeB(k.split(':')[1])).join(', ') : c.txt;
           return el('li', { class: ganhas.length ? 'ok' : '' }, el('b', { text: c.nome + det }), el('span', { text: sub }));
         }))),
-      el('div', { class: 'tnav' }, el('span', { class: 'mut', style: 'flex:1;font-size:12.5px', text: 'Pontos: 1 por questão, +2 se acertou, +2 se firme na revisão, +0,5 por flashcard revisado.' }),
+      el('div', { class: 'tnav' }, el('span', { class: 'mut', style: 'flex:1;font-size:12.5px', text: 'Pontos: 1 por questão, +2 se acertou, +2 se firme na revisão.' }),
         el('button', { class: 'btn primary', id: 'gm-ok', onclick: fechar, text: 'Fechar' })));
     const bg = el('div', { class: 'tour-bg', onclick: (e) => { if (e.target === bg) fechar(); } }, caixa);
     document.body.append(bg); document.addEventListener('keydown', esc); $('#gm-ok').focus({ preventScroll: true }); caixa.scrollTop = 0;

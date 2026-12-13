@@ -1,8 +1,8 @@
   // ---------- navegação ----------
-  const VIEWS = ['inicio', 'busca', 'quiz', 'flashcards', 'simulados', 'prova', 'cronograma', 'estatisticas', 'pontofraco', 'anatomia', 'classificacoes', 'iamspe', 'caderno', 'apostilas', 'pdfquiz'];
+  const VIEWS = ['inicio', 'busca', 'quiz', 'simulados', 'prova', 'cronograma', 'estatisticas', 'pontofraco', 'anatomia', 'classificacoes', 'iamspe', 'caderno', 'apostilas', 'pdfquiz'];
   // v63: as telas ficam em 5 grupos (barra principal) com sub-abas; cada grupo lembra a última tela aberta
   const GRUPOS = {
-    estudar: ['quiz', 'simulados', 'flashcards'],
+    estudar: ['quiz', 'simulados'],
     revisar: ['cronograma', 'pontofraco', 'caderno'],
     consultar: ['busca', 'anatomia', 'classificacoes', 'apostilas'],
     gerar: ['pdfquiz', 'iamspe'],
@@ -46,7 +46,6 @@
     if (S.view === 'estatisticas') renderStats();
     if (S.view === 'simulados') renderSim();
     if (S.view === 'caderno') renderCaderno();
-    if (S.view === 'flashcards') renderFlash();
     if (S.view === 'prova') renderPlanoProva();
     if (S.view === 'cronograma') renderCrono();
     if (S.view === 'busca') renderBusca(nav);

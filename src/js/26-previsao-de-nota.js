@@ -42,7 +42,7 @@
   function prioridades(est, corte) {
     return est.temas.map((o) => ({ o, pr: o.w * (1 - o.p) * (o.p < corte ? 1.6 : 1) * (1 + 0.6 * (o.ineditas.length / o.total)) })).filter((x) => x.o.ineditas.length + x.o.erradas.length).sort((a, z) => z.pr - a.pr);
   }
-  function faseDe(dias) { return dias <= 7 ? { id: 'final', nome: 'Reta final', txt: 'Simulados, erros antigos e flashcards. Pouca questão inédita: agora é consolidar.' } : dias <= 30 ? { id: 'intensivo', nome: 'Intensivo', txt: 'Foco nos temas abaixo da nota de corte, com revisão espaçada em dia.' } : { id: 'base', nome: 'Base', txt: 'Ver todo o conteúdo pelas questões, priorizando os temas mais cobrados e mais fracos.' }; }
+  function faseDe(dias) { return dias <= 7 ? { id: 'final', nome: 'Reta final', txt: 'Simulados e erros antigos. Pouca questão inédita: agora é consolidar.' } : dias <= 30 ? { id: 'intensivo', nome: 'Intensivo', txt: 'Foco nos temas abaixo da nota de corte, com revisão espaçada em dia.' } : { id: 'base', nome: 'Base', txt: 'Ver todo o conteúdo pelas questões, priorizando os temas mais cobrados e mais fracos.' }; }
   function montarDia(p, est) {
     const dias = Math.max(1, difDias(hoje(), p.data));
     const fase = faseDe(dias);
@@ -197,9 +197,8 @@
       el('p', { class: 'hint', text: `Fase: ${dia.fase.nome}. ${dia.fase.txt}` }),
       el('div', { class: 'pv-passos' },
         passo(1, `Revisão espaçada: ${dia.rev} ${dia.rev === 1 ? 'questão' : 'questões'}`, dia.rev ? 'Erros que vencem hoje. Comece por aqui.' : 'Nada vencendo hoje.', dia.rev ? el('button', { class: 'btn sm', onclick: () => emDiaRapido(), text: 'Revisar' }) : null, !dia.rev),
-        passo(2, `Flashcards: ${dia.cards} ${dia.cards === 1 ? 'cartão' : 'cartões'}`, dia.cards ? 'Os pontos-chave dos seus erros, em segundos cada.' : 'Cartões em dia.', dia.cards ? el('button', { class: 'btn sm', onclick: () => iniciarCards(filaCards(est.bs).todos), text: 'Revisar' }) : null, !dia.cards),
-        passo(3, `Foco nos temas fracos: ${dia.itens.length} ${dia.itens.length === 1 ? 'questão' : 'questões'}`, `${dia.feitosPlano} de ${dia.itens.length} feitas hoje. ${temasHoje.slice(0, 4).map((x) => `${x.t} (${x.n})`).join(', ')}${temasHoje.length > 4 ? '…' : ''}`, goP, dia.itens.length > 0 && !restante.length),
-        dia.fase.id !== 'base' ? passo(4, 'Simulado', dia.fase.id === 'final' ? 'Um simulado misto por dia no ritmo da prova.' : 'Um simulado misto por semana para treinar tempo.', el('button', { class: 'btn sm', onclick: () => go('simulados'), text: 'Montar' }), false) : null),
+        passo(2, `Foco nos temas fracos: ${dia.itens.length} ${dia.itens.length === 1 ? 'questão' : 'questões'}`, `${dia.feitosPlano} de ${dia.itens.length} feitas hoje. ${temasHoje.slice(0, 4).map((x) => `${x.t} (${x.n})`).join(', ')}${temasHoje.length > 4 ? '…' : ''}`, goP, dia.itens.length > 0 && !restante.length),
+        dia.fase.id !== 'base' ? passo(3, 'Simulado', dia.fase.id === 'final' ? 'Um simulado misto por dia no ritmo da prova.' : 'Um simulado misto por semana para treinar tempo.', el('button', { class: 'btn sm', onclick: () => go('simulados'), text: 'Montar' }), false) : null),
       el('p', { class: 'hint pv-obs', text: `Ritmo: ${dia.R} por dia. ${proj.L ? `Para ver todas as ${est.totalQ - est.feitasQ} inéditas até 7 dias antes da prova, seriam ${proj.ritmoNec} por dia${proj.ritmoNec > dia.Q ? `, mais do que o plano comporta hoje (${dia.Q}). O plano prioriza os temas mais cobrados e mais fracos.` : '.'}` : 'Na reta final, o plano usa só erros antigos.'}` }));
     // próximos 7 dias
     const sem = [];
@@ -207,11 +206,10 @@
     for (let i = 1; i <= Math.min(7, Math.max(0, dias - 1)); i++) {
       const dd = addDias(hoje(), i);
       let revD = 0; for (const b of est.bs) for (const q of b.questoes) { const s = srsDe(getResp(b.id, q.n)); if (s && s.proxima === dd) revD++; }
-      const cardsD = todosCards(est.bs).filter((x) => !x.st.susp && !x.st.novo && x.st.proxima === dd).length;
       const foco = ordem.length ? [0, 1].map((j) => ordem[(rot + j) % ordem.length]).filter((o, j, a) => a.indexOf(o) === j) : []; rot += 2;
       const fase = faseDe(dias - i);
       sem.push(el('div', { class: 'pv-dia' }, el('span', { class: 'pv-dd num', text: fmtCurto(dd) }),
-        el('span', { class: 'pv-dc', text: `${revD} revisões · ${cardsD} cartões` }),
+        el('span', { class: 'pv-dc', text: `${revD} revisões` }),
         el('span', { class: 'pv-df', text: fase.id === 'final' ? 'Reta final: simulado e erros' : 'Foco: ' + foco.map((o) => o.t).join(' e ') })));
     }
     const cardSem = sem.length ? el('div', { class: 'card' }, el('h2', { text: 'Próximos dias' }), el('p', { class: 'hint', text: 'As revisões já agendadas e os temas que o plano vai puxar. O plano se ajusta todo dia aos seus erros.' }), el('div', { class: 'pv-sem' }, sem)) : null;
