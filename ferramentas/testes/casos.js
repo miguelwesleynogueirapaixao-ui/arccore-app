@@ -148,6 +148,38 @@ window.__casos = async (T) => {
     T.SIM.atual = null; T.SIM.modo = 'montar'; T.SIM.lista.delete(T.simDiaId(H)); T.go('inicio');
   });
 
+
+  // ---------- v70: modo tutor e correção que não fecha sozinha ----------
+  await t('Modo tutor: ao marcar, o gabarito e o comentário aparecem na hora', async () => {
+    T.SIM.lista.delete(T.simDiaId(H)); T.SIM.atual = null;
+    T.abrirSimDia('estudo');
+    igual(T.SIM.atual.estilo, 'estudo');
+    document.querySelector('#v-simulados .alts .alt').click();
+    ok(T.SIM.atual.reveladas.includes(0), 'não revelou');
+    ok(document.querySelector('#v-simulados .simveredito'), 'sem veredito');
+    ok(document.querySelector('#v-simulados .alts .alt.right'), 'sem gabarito marcado');
+    ok(document.querySelector('#v-simulados .simconf'), 'sem botões de certeza no tutor');
+    T.SIM.atual = null; T.SIM.modo = 'montar'; T.SIM.lista.delete(T.simDiaId(H)); T.go('inicio');
+  });
+  await t('Modo padrão: ao marcar, o gabarito não aparece', async () => {
+    T.abrirSimDia('real');
+    document.querySelector('#v-simulados .alts .alt').click();
+    ok(!document.querySelector('#v-simulados .simveredito') && !document.querySelector('#v-simulados .alt.right'), 'mostrou o gabarito');
+  });
+  await t('Correção do simulado: questão aberta continua aberta quando a tela se atualiza', async () => {
+    [...document.querySelectorAll('#v-simulados .examhead button')].find((x) => x.id === 'sim-entregar').click();
+    document.querySelector('#sim-entregar').click();
+    await new Promise((r) => setTimeout(r, 300));
+    const row = document.querySelector('#v-simulados .rrow'); ok(row, 'sem lista de correção');
+    row.querySelector('summary').click(); await new Promise((r) => setTimeout(r, 50));
+    ok(row.open && row.querySelector('.rbody'), 'não abriu');
+    T.renderAll(); await new Promise((r) => setTimeout(r, 50)); // o mesmo que acontece quando chegam dados novos
+    const row2 = document.querySelector('#v-simulados .rrow');
+    ok(row2 !== row, 'a tela não foi refeita no teste');
+    ok(row2.open && row2.querySelector('.rbody .enun'), 'fechou depois de refazer a tela');
+    T.SIM.modo = 'montar'; T.SIM.lista.delete(T.simDiaId(H)); T.go('inicio');
+  });
+
   // ---------- erros visíveis ----------
   await t('Falha ao salvar fica registrada e aparece na tela', () => {
     T.registrarErro('salvar teste', { code: 'unavailable' }, true);

@@ -1349,3 +1349,4 @@ body.rz-aberto { overflow: hidden; }
 .sd-card h2 { margin: 0; }
 .sd-status { margin: 0; font-weight: 600; color: var(--ink); font-size: 14px; }
 #v-simulados .sd-card { margin-bottom: 16px; }
+.refazer-modo { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }

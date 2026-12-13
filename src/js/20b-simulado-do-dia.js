@@ -33,7 +33,7 @@
     if (!s) return { s, total, txt: `${total} questões, ${SIMDIA_POR_BANCO} de cada banco · ainda não começou` };
     if (s.status === 'entregue') return { s, total, txt: `entregue · ${pct(s.acertos, s.total)}% (${s.acertos} de ${s.total})` };
     const r = Object.keys(s.marcadas || {}).length;
-    return { s, total, txt: `${r} de ${total} respondidas${s.estilo === 'estudo' ? ' · modo estudo' : ''}` };
+    return { s, total, txt: `${r} de ${total} respondidas${s.estilo === 'estudo' ? ' · modo tutor' : ''}` };
   }
   // faixa na tela inicial
   function faixaSimDia() {
@@ -42,8 +42,8 @@
     return el('div', { class: 'pv-faixa-ini sd-ini' + (x.s ? '' : ' pend') + (feito ? ' feito' : '') },
       el('span', {}, el('b', { text: 'Simulado do dia' }), ' · ', x.txt),
       el('span', { class: 'sd-acoes' },
-        el('button', { class: 'linkbtn', id: 'sd-abrir-ini', onclick: () => abrirSimDia('real'), text: feito ? 'Ver resultado' : x.s ? 'Continuar' : 'Começar' }),
-        !x.s ? el('button', { class: 'linkbtn', onclick: () => abrirSimDia('estudo'), text: 'Modo estudo' }) : null));
+        el('button', { class: 'linkbtn', id: 'sd-abrir-ini', onclick: () => abrirSimDia('real'), text: feito ? 'Ver resultado' : x.s ? 'Continuar' : 'Modo padrão' }),
+        !x.s ? el('button', { class: 'linkbtn', onclick: () => abrirSimDia('estudo'), text: 'Modo tutor' }) : null));
   }
   // cartão na aba Simulados
   function cartaoSimDia() {
@@ -53,9 +53,9 @@
     return el('div', { class: 'card sd-card', id: 'sd-card' },
       el('span', { class: 'eyebrow', text: fmtCurto(hoje()) }),
       el('h2', { text: 'Simulado do dia' }),
-      el('p', { class: 'hint', style: 'margin:0', text: `${SIMDIA_POR_BANCO} questões sorteadas de cada um dos ${nb} bancos (${nb * SIMDIA_POR_BANCO} no total). As questões mudam a cada dia e ficam as mesmas até meia-noite, mesmo se você fechar o app. Simulado real: 2 min por questão.` }),
+      el('p', { class: 'hint', style: 'margin:0', text: `${SIMDIA_POR_BANCO} questões sorteadas de cada um dos ${nb} bancos (${nb * SIMDIA_POR_BANCO} no total). As questões mudam a cada dia e ficam as mesmas até meia-noite, mesmo se você fechar o app. Antes de começar, escolha o modo: padrão (como na prova, 2 min por questão, correção no fim) ou tutor (gabarito e comentário logo após cada resposta, sem cronômetro).` }),
       el('p', { class: 'sd-status', text: x.s ? x.txt.charAt(0).toUpperCase() + x.txt.slice(1) : 'Ainda não começou.' }),
       el('div', { class: 'actions' },
-        el('button', { class: 'btn primary', id: 'sd-abrir', onclick: () => abrirSimDia('real'), text: feito ? 'Ver resultado' : x.s ? 'Continuar' : 'Começar simulado real' }),
-        !x.s ? el('button', { class: 'btn', onclick: () => abrirSimDia('estudo'), text: 'Fazer no modo estudo' }) : null));
+        el('button', { class: 'btn primary', id: 'sd-abrir', onclick: () => abrirSimDia('real'), text: feito ? 'Ver resultado' : x.s ? 'Continuar' : 'Modo padrão' }),
+        !x.s ? el('button', { class: 'btn', onclick: () => abrirSimDia('estudo'), text: 'Modo tutor' }) : null));
   }
