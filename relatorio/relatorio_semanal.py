@@ -20,7 +20,7 @@ BANCOS = {
     'cirurgia-vascular-2': 'Vascular II', 'cirurgia-colon-reto': 'Cólon e Reto',
     'cirurgia-estomago': 'Estômago', 'cirurgia-pancreas': 'Pâncreas',
     'tumores-pele-sarcomas': 'Pele e Sarcomas', 'vias-biliares': 'Vias Biliares',
-    'uro-oncologia': 'Uro-Oncologia',
+    'uro-oncologia': 'Uro-Oncologia', 'cirurgia-toracica': 'Torácica',
 }
 APP = 'https://claude.ai/artifact/LK7xZvEbLzo2mfGbtKUmWh'
 VERDE = '#0f5e4c'
