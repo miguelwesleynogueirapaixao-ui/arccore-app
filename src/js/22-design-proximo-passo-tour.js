@@ -56,6 +56,7 @@
   // tour de primeiro acesso
   const TOUR = [
     { il: 'alvo', t: 'Bem-vindo ao ARCCORE R+ de Cirurgia', p: 'Questões comentadas de residência, organizadas por bloco, com estatísticas do seu desempenho.', li: ['A tela inicial mostra sempre o seu próximo passo.', 'Cada bloco tem progresso e acerto próprios.'] },
+    { il: 'livro', t: 'Tudo em 5 seções', p: 'A barra principal tem Estudar, Revisar, Consultar, Gerar e Desempenho. Dentro de cada seção, as telas aparecem como botões logo abaixo do topo.', li: ['Cada seção reabre a última tela que você usou nela.', 'O número vermelho em Revisar mostra as revisões do cronograma de hoje.'] },
     { il: 'check', t: 'Responda e diga o quanto tinha certeza', p: 'Depois de marcar, escolha Certeza, Dúvida ou Chute. O gabarito vem com comentário, pérola e resumo.', li: ['Shift + letra corta uma alternativa.', 'O que você errar volta para revisão em 1, 3, 7, 15, 30, 60 e 120 dias, com as alternativas embaralhadas.'] },
     { il: 'livro', t: 'Simulados, caderno e apostilas', p: 'Treine no ritmo da prova e recorra à teoria sem sair do app.', li: ['Simulados misturam blocos, com cronômetro.', 'O caderno guarda suas anotações por tema.', 'Cada questão leva direto ao capítulo da apostila.'] },
   ];

@@ -1,5 +1,29 @@
   // ---------- navegação ----------
   const VIEWS = ['inicio', 'busca', 'quiz', 'flashcards', 'simulados', 'prova', 'cronograma', 'estatisticas', 'pontofraco', 'anatomia', 'classificacoes', 'iamspe', 'caderno', 'apostilas', 'pdfquiz'];
+  // v63: as telas ficam em 5 grupos (barra principal) com sub-abas; cada grupo lembra a última tela aberta
+  const GRUPOS = {
+    estudar: ['quiz', 'simulados', 'flashcards'],
+    revisar: ['cronograma', 'pontofraco', 'caderno'],
+    consultar: ['busca', 'anatomia', 'classificacoes', 'apostilas'],
+    gerar: ['pdfquiz', 'iamspe'],
+    desempenho: ['estatisticas', 'prova'],
+  };
+  const grupoDe = (v) => Object.keys(GRUPOS).find((g) => GRUPOS[g].includes(v)) || null;
+  const LG = 'arccore-grupos';
+  let ultimoNoGrupo = {}; try { ultimoNoGrupo = JSON.parse(localStorage.getItem(LG) || '{}') || {}; } catch {}
+  function marcarGrupo(v, pdf) {
+    const g = pdf ? 'gerar' : grupoDe(v);
+    if (g && !pdf) { ultimoNoGrupo[g] = v; try { localStorage.setItem(LG, JSON.stringify(ultimoNoGrupo)); } catch {} }
+    document.querySelectorAll('.tab.grp').forEach((x) => x.setAttribute('aria-current', x.dataset.grupo === g));
+    document.querySelectorAll('.subtab').forEach((x) => { x.hidden = x.dataset.grupo !== g; x.setAttribute('aria-current', pdf ? x.dataset.go === 'pdfquiz' : x.dataset.go === v); });
+    $('#subtabs').hidden = !g;
+  }
+  function abrirGrupo(g) {
+    const v = GRUPOS[g].includes(ultimoNoGrupo[g]) ? ultimoNoGrupo[g] : GRUPOS[g][0];
+    irAba(v);
+  }
+  document.querySelectorAll('.tab.grp').forEach((x) => x.addEventListener('click', () => abrirGrupo(x.dataset.grupo)));
+
   function go(v, push = true) {
     if (!VIEWS.includes(v)) v = 'inicio';
     if (v !== 'apostilas' && AP.leitura) alternarLeitura(false, false);
@@ -8,7 +32,8 @@
     for (const x of VIEWS) { $('#v-' + x).hidden = x !== v; $('#tab-' + x).setAttribute('aria-current', pdf ? x === 'pdfquiz' : x === v); }
     $('#ctxbar').hidden = !pdf || v === 'pdfquiz';
     $('#navrow').hidden = v === 'inicio';
-    try { $('#tab-' + v)?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch {}
+    marcarGrupo(v, pdf);
+    try { (pdf ? $('#tab-pdfquiz') : v === 'busca' ? $('#sub-busca') : $('#tab-' + v))?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch {}
     if (push && location.hash !== '#' + v) history.replaceState(null, '', '#' + v);
     if (v === 'quiz' && !S.lista.length) montarLista(false);
     renderAll(true);

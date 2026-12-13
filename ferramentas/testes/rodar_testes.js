@@ -88,6 +88,44 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
     await ctx.close();
   }
 
+  // 4) navegação em 5 grupos (v63)
+  {
+    const { ctx, p, erros } = await novaPagina(browser);
+    await p.goto('http://localhost:8790/'); await esperarBancos(p);
+    const estado = () => p.evaluate(() => ({
+      view: window.__T.S.view,
+      grupo: [...document.querySelectorAll('.tab.grp')].find((x) => x.getAttribute('aria-current') === 'true')?.dataset.grupo || null,
+      subs: [...document.querySelectorAll('.subtab')].filter((x) => !x.hidden).map((x) => x.dataset.go),
+      atual: [...document.querySelectorAll('.subtab')].find((x) => x.getAttribute('aria-current') === 'true')?.dataset.go || null,
+    }));
+    const casos = [];
+    const caso = (nome, cond, info) => casos.push({ nome, ok: !!cond, erro: JSON.stringify(info) });
+    const barra = await p.evaluate(() => [...document.querySelectorAll('.tabs > .tab')].map((x) => x.textContent.trim()));
+    caso('A barra principal tem 6 botões (Início + 5 grupos)', barra.length === 6, barra);
+    await p.click('#grp-revisar'); let e = await estado();
+    caso('Revisar abre o Cronograma e mostra Cronograma, Ponto fraco e Caderno', e.view === 'cronograma' && e.grupo === 'revisar' && e.subs.join() === 'cronograma,pontofraco,caderno', e);
+    await p.click('#tab-caderno'); e = await estado();
+    caso('Sub-aba Caderno abre o Caderno e fica marcada', e.view === 'caderno' && e.atual === 'caderno', e);
+    await p.click('#grp-estudar'); e = await estado();
+    caso('Estudar abre o Resolver', e.view === 'quiz' && e.grupo === 'estudar', e);
+    await p.click('#grp-revisar'); e = await estado();
+    caso('Voltar a Revisar reabre a última tela usada (Caderno)', e.view === 'caderno', e);
+    await p.click('#grp-consultar'); e = await estado();
+    caso('Consultar tem Pesquisar, Anatomia, Classificações e Apostilas', e.subs.join() === 'busca,anatomia,classificacoes,apostilas', e);
+    await p.click('#grp-desempenho'); await p.click('#tab-prova'); e = await estado();
+    caso('Desempenho → Prova', e.view === 'prova' && e.grupo === 'desempenho', e);
+    await p.goto('http://localhost:8790/#apostilas'); await p.waitForTimeout(800); e = await estado();
+    caso('Link direto #apostilas marca o grupo Consultar', e.view === 'apostilas' && e.grupo === 'consultar', e);
+    await p.click('#tab-inicio'); e = await estado();
+    caso('Início esconde as sub-abas', e.view === 'inicio' && e.grupo === null, e);
+    for (const v of ['quiz', 'simulados', 'flashcards', 'cronograma', 'pontofraco', 'caderno', 'busca', 'anatomia', 'classificacoes', 'apostilas', 'pdfquiz', 'iamspe', 'estatisticas', 'prova']) {
+      await p.goto('http://localhost:8790/#' + v); await p.waitForTimeout(300);
+    }
+    caso('As 14 telas abrem sem erro de JavaScript', !erros.length, erros);
+    junta('Navegação', casos);
+    await ctx.close();
+  }
+
   await browser.close(); srv.close();
   let grupo = '';
   for (const x of resultados) {

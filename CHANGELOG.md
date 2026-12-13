@@ -4,6 +4,7 @@ Versões anteriores ao repositório, reconstruídas das anotações do projeto (
 
 | Versão | Data | Mudança |
 | --- | --- | --- |
+| v63 | 2026-12-13 | Navegação em 5 grupos (Estudar, Revisar, Consultar, Gerar, Desempenho) com sub-abas; cada grupo lembra a última tela; barra do celular com 6 botões fixos; topo do computador numa linha só; passo novo no tour; 10 testes de navegação |
 | v62 | 2026-12-13 | Falhas de gravação aparecem na tela e ficam registradas (33 pontos que eram calados); um banco de questões com defeito fica de fora sem derrubar o app; 48 testes automáticos e o comando `ferramentas/verificar.py` antes de publicar |
 | v61 | 2026-12-13 | Respostas lidas em fatias (fim do teto de 1.000); aviso na tela quando uma leitura chega a 90% do teto; falhas de leitura não ficam mais silenciosas; botões Baixar backup e Restaurar backup no rodapé da home |
 | v60 | 2026-12-13 | Estado em que o código entrou no repositório (dividido em partes, sem mudança de comportamento) |

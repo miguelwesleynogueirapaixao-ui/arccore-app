@@ -342,6 +342,8 @@
     let b = t.querySelector('.tab-n'); if (!b) { b = el('span', { class: 'tab-n num' }); t.append(b); }
     b.textContent = n > 99 ? '99+' : String(n); b.hidden = !n;
     t.title = n ? `Cronograma: ${x.revs.length} revisões${x.novoDevido ? ' e tema novo' : ''} hoje` : 'Cronograma';
+    const g = $('#grp-revisar'); // v63: o número também aparece no grupo Revisar da barra principal
+    if (g) { let gb = g.querySelector('.tab-n'); if (!gb) { gb = el('span', { class: 'tab-n num' }); g.append(gb); } gb.textContent = b.textContent; gb.hidden = !n; g.title = t.title; }
     avisoCrono(x);
   }
   const LCR = 'questr-crono-aviso';
