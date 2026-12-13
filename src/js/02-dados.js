@@ -18,53 +18,87 @@
   const bancosLista = () => S.bancos.filter((b) => b.id !== 'iamspe');
   const listaCtx = (id) => (banco(id)?.gerado ? S.gerados : S.bancos);
 
+  // ---------- v61: leitura sem teto de 1.000 ----------
+  // O banco do app entrega no máximo 1.000 documentos por consulta. As respostas são lidas em fatias
+  // (uma por banco principal + uma para o resto: Quiz de PDF, IAMSPE, Classificações anexadas), cada fatia
+  // bem abaixo do teto. Qualquer leitura que chegue a 90% do teto avisa na tela, em vez de cortar em silêncio.
+  const TETO = 1000;
+  const avisadosTeto = new Set();
+  function vigiarTeto(nome, snap) {
+    if (snap.size < TETO * 0.9 || avisadosTeto.has(nome)) return;
+    avisadosTeto.add(nome);
+    console.warn(`[ARCCORE] ${nome}: ${snap.size} de ${TETO} documentos lidos`);
+    toast(`Atenção: "${nome}" chegou a ${snap.size} de ${TETO} registros lidos. Avise o Claude para ampliar.`);
+  }
+  function falhaOuvir(nome) {
+    return (e) => { console.warn(`[ARCCORE] leitura de ${nome} parou:`, e?.code || e); setSync(false, 'Sem conexão'); };
+  }
+  function ouvirRespostas(db) {
+    const ids = S.bancos.map((b) => b.id).slice(0, 29); // "not-in" aceita até 30 valores
+    const fatias = ids.map((id) => ({ nome: 'respostas de ' + id, q: db.collection('respostas').where('banco', '==', id) }));
+    fatias.push({ nome: 'respostas (outros bancos)', q: ids.length ? db.collection('respostas').where('banco', 'not-in', ids) : db.collection('respostas') });
+    let faltam = fatias.length;
+    const chegou = (f) => { if (f.ok) return; f.ok = true; faltam--; };
+    for (const f of fatias) {
+      f.q.limit(TETO).onSnapshot((snap) => {
+        for (const ch of snap.docChanges()) {
+          if (ch.type === 'removed') S.resp.delete(ch.doc.id);
+          else S.resp.set(ch.doc.id, ch.doc.data());
+        }
+        vigiarTeto(f.nome, snap);
+        chegou(f);
+        if (faltam > 0) return; // só desenha quando todas as fatias chegaram, para não mostrar números parciais
+        S.respPronta = true;
+        safeRender();
+      }, (e) => { falhaOuvir(f.nome)(e); chegou(f); if (faltam <= 0) { S.respPronta = true; safeRender(); } });
+    }
+  }
+
   async function connectDb() {
     try {
       const db = await window.claude?.use?.('db');
       if (!db) throw 0;
       S.db = db;
       setSync(true, 'Salvo na nuvem');
-      db.collection('respostas').limit(1000).onSnapshot((snap) => {
-        for (const ch of snap.docChanges()) {
-          if (ch.type === 'removed') S.resp.delete(ch.doc.id);
-          else S.resp.set(ch.doc.id, ch.doc.data());
-        }
-        S.respPronta = true;
-        safeRender();
-      }, () => setSync(false, 'Sem conexão'));
-      db.collection('dias').limit(1000).onSnapshot((snap) => {
+      ouvirRespostas(db);
+      db.collection('dias').limit(TETO).onSnapshot((snap) => {
+        vigiarTeto('dias', snap);
         for (const ch of snap.docChanges()) { if (ch.type === 'removed') S.dias.delete(ch.doc.id); else S.dias.set(ch.doc.id, ch.doc.data()); }
         safeRender();
-      }, () => {});
-      db.collection('destaques').limit(1000).onSnapshot((snap) => {
+      }, falhaOuvir('dias'));
+      db.collection('destaques').limit(TETO).onSnapshot((snap) => {
+        vigiarTeto('destaques', snap);
         for (const ch of snap.docChanges()) { if (ch.type === 'removed') S.hl.delete(ch.doc.id); else S.hl.set(ch.doc.id, ch.doc.data()); }
         HL.repintar();
-      }, () => {});
-      db.collection('notas').limit(1000).onSnapshot((snap) => {
+      }, falhaOuvir('destaques'));
+      db.collection('notas').limit(TETO).onSnapshot((snap) => {
+        vigiarTeto('notas', snap);
         for (const ch of snap.docChanges()) { if (ch.type === 'removed') S.notas.delete(ch.doc.id); else S.notas.set(ch.doc.id, ch.doc.data()); }
         safeRender();
-      }, () => {});
+      }, falhaOuvir('notas'));
       db.collection('apostilas').limit(100).onSnapshot((snap) => {
         for (const ch of snap.docChanges()) { if (ch.type === 'removed') AP.uploads.delete(ch.doc.id); else AP.uploads.set(ch.doc.id, ch.doc.data()); }
         AP.docKey = null;
         if (S.view === 'apostilas') renderApostilas();
-      }, () => {});
-      db.collection('cartoes').limit(2000).onSnapshot((snap) => {
+      }, falhaOuvir('apostilas'));
+      db.collection('cartoes').limit(TETO).onSnapshot((snap) => {
+        vigiarTeto('cartoes', snap);
         for (const ch of snap.docChanges()) { if (ch.type === 'removed') S.cards.delete(ch.doc.id); else S.cards.set(ch.doc.id, ch.doc.data()); }
         if (!(S.view === 'flashcards' && FC.sessao)) safeRender();
-      }, () => {});
+      }, falhaOuvir('cartoes'));
       ouvirGerados(db);
       ouvirResumos(db);
       ouvirClx(db);
       ouvirIam(db);
-      db.doc('config/geral').onSnapshot((d) => { if (d.exists) Object.assign(S.cfgG, d.data()); S.cfgPronta = true; safeRender(); }, () => {});
-      db.collection('simulados').limit(200).onSnapshot((snap) => {
+      db.doc('config/geral').onSnapshot((d) => { if (d.exists) Object.assign(S.cfgG, d.data()); S.cfgPronta = true; safeRender(); }, falhaOuvir('config'));
+      db.collection('simulados').limit(TETO).onSnapshot((snap) => {
+        vigiarTeto('simulados', snap);
         for (const ch of snap.docChanges()) {
           if (ch.type === 'removed') SIM.lista.delete(ch.doc.id);
           else SIM.lista.set(ch.doc.id, ch.doc.data());
         }
         if (S.view === 'simulados' && SIM.modo !== 'prova') renderSim();
-      }, () => {});
+      }, falhaOuvir('simulados'));
     } catch {
       S.db = null;
       loadLocal(); loadSimLocal(); loadEstudoLocal(); loadCardsLocal();

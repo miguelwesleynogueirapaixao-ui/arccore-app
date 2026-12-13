@@ -1300,3 +1300,5 @@ body.rz-aberto { overflow: hidden; }
 .iam-voltar { padding: 6px 0; color: var(--ink-2); text-decoration: none; }
 @media (max-width: 560px) { .clx-imp:has(.iam-acts) { flex-wrap: wrap; } .iam-acts { justify-content: start; } }
 .clx-imp > .iam-acts { display: flex; }
+/* v61: backup no rodapé da home */
+.bk-linha { font-size: 12.5px; color: var(--ink-3); }

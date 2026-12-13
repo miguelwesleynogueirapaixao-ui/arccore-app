@@ -35,5 +35,6 @@ js/31-busca.js
 js/32-navegacao.js
 js/33-quiz-de-pdf.js
 js/34-revisao-rapida-em-pdf.js
-js/35-boot.js
+js/35-backup.js
+js/36-boot.js
 pagina/99-fim.html

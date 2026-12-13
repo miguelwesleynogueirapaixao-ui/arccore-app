@@ -25,7 +25,7 @@
   function ouvirIam(db) {
     let t = null;
     const agendar = () => { clearTimeout(t); t = setTimeout(() => { montarIam(); safeRender(); if (S.view === 'iamspe') renderIam(); }, 120); };
-    db.collection('iamquestoes').limit(2000).onSnapshot((snap) => {
+    db.collection('iamquestoes').limit(TETO).onSnapshot((snap) => {
       for (const ch of snap.docChanges()) { if (ch.type === 'removed') IAM.qs.delete(ch.doc.id); else IAM.qs.set(ch.doc.id, ch.doc.data()); }
       agendar();
     }, () => {});

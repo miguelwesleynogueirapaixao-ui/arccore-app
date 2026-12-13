@@ -4,6 +4,7 @@ Versões anteriores ao repositório, reconstruídas das anotações do projeto (
 
 | Versão | Data | Mudança |
 | --- | --- | --- |
+| v61 | 2026-12-13 | Respostas lidas em fatias (fim do teto de 1.000); aviso na tela quando uma leitura chega a 90% do teto; falhas de leitura não ficam mais silenciosas; botões Baixar backup e Restaurar backup no rodapé da home |
 | v60 | 2026-12-13 | Estado em que o código entrou no repositório (dividido em partes, sem mudança de comportamento) |
 | v59 | 2026-12 | Revisão do e-mail abre 10 questões direto |
 | v58 | 2026-12-09 | Banco Cirurgia Torácica |
