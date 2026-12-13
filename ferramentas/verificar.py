@@ -2,7 +2,8 @@
 
 Uso (na raiz do repositório): python3 ferramentas/verificar.py
 Passos: 1) confere os bancos de questões; 2) monta dist/index.html; 3) confere a sintaxe do JavaScript;
-4) roda os testes automáticos num Chrome sem janela (precisa de npm install em ferramentas/testes).
+4) roda os testes automáticos num Chrome sem janela (precisa de npm install em ferramentas/testes);
+5) monta o site próprio e 6) testa o site com um Supabase falso.
 """
 import os, re, subprocess, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -26,4 +27,7 @@ for i in range(len(scripts)): os.remove(os.path.join(RAIZ, 'dist', f'_script{i}.
 if not os.path.isdir(os.path.join(RAIZ, 'ferramentas', 'testes', 'node_modules')):
     passo('4a. Instalar dependências dos testes', ['npm', 'install', '--silent', '--prefix', 'ferramentas/testes'])
 passo('4. Testes automáticos', ['node', 'ferramentas/testes/rodar_testes.js'])
+os.environ.setdefault('SUPABASE_URL', 'https://teste.supabase.co'); os.environ.setdefault('SUPABASE_PUBLISHABLE_KEY', 'sb_publishable_teste')
+passo('5. Montar o site próprio (dist-site/)', ['node', 'site/montar-site.mjs'])
+passo('6. Testes do site próprio (login, Supabase, IA)', ['node', 'ferramentas/testes/site_teste.js'])
 print('\nTUDO CERTO: pode publicar dist/index.html.')

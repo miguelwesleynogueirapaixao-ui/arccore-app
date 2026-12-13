@@ -1,0 +1,12 @@
+{
+  "name": "arccore-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node site/montar-site.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0"
+  }
+}
