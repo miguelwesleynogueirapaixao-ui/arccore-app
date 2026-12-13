@@ -30,7 +30,7 @@
     });
   }
   function planejar(cfg) {
-    const pools = bancosLista().filter((b) => cfg.bancos.has(b.id)).map((b) => ({ b, pool: poolDe(b, cfg) }));
+    const pools = S.bancos.filter((b) => cfg.bancos.has(b.id)).map((b) => ({ b, pool: poolDe(b, cfg) }));
     const disp = pools.reduce((a, x) => a + x.pool.length, 0);
     const N = Math.min(cfg.n, disp);
     const quota = new Map(pools.map((x) => [x.b.id, 0]));
@@ -160,10 +160,10 @@
     for (const id of [...cfg.bancos]) if (!banco(id)) cfg.bancos.delete(id);
     const pl = planejar(cfg);
     const upd = () => renderMontar(v);
-    const sel = bancosLista().filter((b) => cfg.bancos.has(b.id));
+    const sel = S.bancos.filter((b) => cfg.bancos.has(b.id));
 
     const fBancos = el('div', { class: 'field' }, el('span', { class: 'eyebrow', text: 'Bancos' }),
-      el('div', { class: 'checks' }, bancosLista().map((b, i) => {
+      el('div', { class: 'checks' }, S.bancos.map((b, i) => { // Engenharia Reversa aparece como opção, desmarcada por padrão (cfgPadrao)
         const cb = el('input', { type: 'checkbox', id: 'sb-' + i, checked: cfg.bancos.has(b.id) });
         cb.addEventListener('change', () => { cb.checked ? cfg.bancos.add(b.id) : cfg.bancos.delete(b.id); upd(); });
         return el('label', { class: 'check', for: 'sb-' + i }, cb, el('span', { text: b.titulo }), el('span', { class: 'num', text: `${poolDe(b, cfg).length} disponíveis` }));

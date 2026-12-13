@@ -27,7 +27,7 @@ Se alguém publicar um `index.json` sem os campos `leve` e `detalhes`, o app con
 
 ## Publicar uma versão nova
 
-1. `python3 ferramentas/verificar.py` — confere os bancos, monta `dist/index.html`, checa a sintaxe e roda os 48 testes automáticos. Só siga se terminar com **TUDO CERTO**.
+1. `python3 ferramentas/verificar.py` — confere os bancos, monta `dist/index.html`, checa a sintaxe e roda os testes automáticos. Só siga se terminar com **TUDO CERTO**.
 2. Publicar `dist/index.html` (e `bancos/` ou `apostilas/` se mudaram) no artifact.
 3. Registrar a mudança no `CHANGELOG.md` e fazer o commit.
 

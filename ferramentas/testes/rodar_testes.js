@@ -214,6 +214,38 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
     await ctx.close();
   }
 
+  // 7) Engenharia Reversa (antiga IAMSPE): nome novo, fora da aba Bancos, resolvível como os outros bancos
+  {
+    const { ctx, p, erros } = await novaPagina(browser, { bancoFalso: true });
+    await p.addInitScript(() => {
+      const alt = { A: 'Alternativa A', B: 'Alternativa B', C: 'Alternativa C', D: 'Alternativa D', E: 'Alternativa E' };
+      for (let n = 1; n <= 3; n++) window.__store.set(`iamquestoes/iamspe__${n}`, { banco: 'iamspe', imp: 'iam-teste', n, ordem: n, tema: 'Hérnias — Perda de domicílio', enunciado: `Enunciado ${n}. Assinale a alternativa CORRETA.`, alternativas: alt, gabarito: 'B', raciocinio: 'Conceito-chave: teste', analise: { B: 'Correta — b' } });
+      window.__store.set('iamimports/iam-teste', { id: 'iam-teste', em: '2026-12-13T12:00:00Z', tema: 'Hérnias', subtema: 'Perda de domicílio', base: [], coment: {}, ns: [1, 2, 3], status: 'pronto' });
+    });
+    await p.goto('http://localhost:8790/'); await esperarBancos(p);
+    await p.waitForFunction(() => window.__T.S.bancos.some((b) => b.id === 'iamspe'), null, { timeout: 10000 }).catch(() => {});
+    const casos = [];
+    const caso = (nome, cond, info) => casos.push({ nome, ok: !!cond, erro: JSON.stringify(info) });
+    const tit = await p.evaluate(() => window.__T.S.bancos.find((b) => b.id === 'iamspe')?.titulo);
+    caso('O banco gerado se chama "Engenharia Reversa"', tit === 'Engenharia Reversa', tit);
+    const home = await p.evaluate(() => [...document.querySelectorAll('#banks .bank h2')].map((h) => h.textContent));
+    caso('A aba Bancos não lista a Engenharia Reversa', !home.some((t) => /Engenharia|IAMSPE/.test(t)), home);
+    const rot = await p.evaluate(() => document.querySelector('#tab-iamspe').textContent);
+    caso('A sub-aba se chama Engenharia Reversa', /Engenharia Reversa/.test(rot) && !/IAMSPE/.test(rot), rot);
+    await p.goto('http://localhost:8790/#iamspe'); await p.waitForTimeout(500);
+    const tela = await p.evaluate(() => ({ h1: document.querySelector('#v-iamspe h1')?.textContent, card: !!document.querySelector('#v-iamspe .bank .actions .btn.primary') }));
+    caso('A tela mostra o título novo e o cartão do banco com "Começar"', tela.h1 === 'Engenharia Reversa' && tela.card, tela);
+    await p.click('#v-iamspe .bank .actions .btn.primary'); await p.waitForTimeout(400);
+    const rz = await p.evaluate(() => ({ view: window.__T.S.view, banco: window.__T.S.bancoId, n: window.__T.S.lista.length }));
+    caso('"Começar" abre o Resolver normal com as questões do banco', rz.view === 'quiz' && rz.banco === 'iamspe' && rz.n === 3, rz);
+    await p.click('#grp-estudar'); await p.click('#tab-simulados'); await p.waitForTimeout(300);
+    const sim = await p.evaluate(() => { const l = [...document.querySelectorAll('#v-simulados .check')].find((x) => /Engenharia Reversa/.test(x.textContent)); return l ? { tem: true, marcado: l.querySelector('input').checked } : { tem: false }; });
+    caso('Simulados oferecem a Engenharia Reversa como opção desmarcada', sim.tem && !sim.marcado, sim);
+    caso('Sem erro de JavaScript na Engenharia Reversa', !erros.length, erros);
+    junta('Engenharia Reversa', casos);
+    await ctx.close();
+  }
+
   await browser.close(); srv.close();
   let grupo = '';
   for (const x of resultados) {

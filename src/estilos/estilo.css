@@ -1270,7 +1270,8 @@ body.rz-aberto { overflow: hidden; }
 .rz-tqr .actions { gap: 6px; }
 .rz-tqr label.btn { cursor: pointer; position: relative; }
 .rz-tqr label.btn.dis { opacity: .5; pointer-events: none; }
-/* ---------- IAMSPE (engenharia reversa) ---------- */
+/* ---------- Engenharia Reversa (antiga IAMSPE; classes iam-*) ---------- */
+#v-iamspe .iam-bank { grid-template-columns: 1fr; margin-top: 20px; }
 #v-iamspe > .card { margin-top: 20px; }
 .iam-thumbs { display: flex; gap: 12px; flex-wrap: wrap; }
 .iam-th { display: grid; gap: 4px; justify-items: start; }

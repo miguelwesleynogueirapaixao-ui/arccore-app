@@ -50,7 +50,8 @@
     safeRender();
   }
   const banco = (id = S.bancoId) => S.bancos.find((b) => b.id === id) || S.gerados.find((b) => b.id === id);
-  // bancos listados na aba Bancos, Simulados e Prova (o banco IAMSPE fica só na aba IAMSPE, pedido do Miguel em 2026-12-13)
+  // bancos da aba Bancos, do total do topo, da Prova e do padrão dos Simulados. O banco Engenharia Reversa (id 'iamspe')
+  // fica na aba dele, com o mesmo cartão de banco, e aparece como opção desmarcada nos Simulados (pedidos do Miguel, 2026-12-13)
   const bancosLista = () => S.bancos.filter((b) => b.id !== 'iamspe');
   const listaCtx = (id) => (banco(id)?.gerado ? S.gerados : S.bancos);
 
