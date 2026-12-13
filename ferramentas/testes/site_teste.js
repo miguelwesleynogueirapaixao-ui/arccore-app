@@ -1,0 +1,99 @@
+// Testa o site próprio (dist-site/) com um Supabase falso e uma /api/ia falsa, num Chrome sem janela.
+// Uso (na raiz): SUPABASE_URL=https://teste.supabase.co SUPABASE_PUBLISHABLE_KEY=sb_publishable_teste node site/montar-site.mjs
+//                node ferramentas/testes/site_teste.js
+const { chromium } = require('playwright-core');
+const http = require('http'); const fs = require('fs'); const path = require('path');
+const RAIZ = path.resolve(__dirname, '..', '..'); const SITE = path.join(RAIZ, 'dist-site');
+const CHROME = process.env.CHROME || '/usr/bin/google-chrome';
+const iaPedidos = [];
+
+const srv = http.createServer((q, r) => {
+  const u = decodeURIComponent(q.url.split('?')[0]);
+  if (u === '/vendor/supabase.js') { r.writeHead(200, { 'content-type': 'text/javascript' }); return fs.createReadStream(path.join(__dirname, 'supabase_falso.js')).pipe(r); }
+  if (u === '/api/ia') {
+    let corpo = ''; q.on('data', (c) => (corpo += c)); q.on('end', () => {
+      const b = JSON.parse(corpo); iaPedidos.push({ auth: q.headers.authorization, ...b });
+      r.writeHead(200, { 'content-type': 'application/x-ndjson' });
+      if (/RECUSE/.test(b.prompt)) { r.end(JSON.stringify({ erro: 'refused' }) + '\n'); return; }
+      const resp = '```json\n[{"tema":"Teste — Sub","enunciado":"Q?","alternativas":{"A":"1","B":"2","C":"3","D":"4","E":"5"},"gabarito":"B"}]\n```';
+      for (let i = 0; i < resp.length; i += 20) r.write(JSON.stringify({ t: resp.slice(i, i + 20) }) + '\n');
+      r.end(JSON.stringify({ fim: true, uso: { input_tokens: 100, output_tokens: 50 } }) + '\n');
+    }); return;
+  }
+  const f = path.join(SITE, u === '/' ? 'index.html' : u);
+  if (!f.startsWith(SITE) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end(); }
+  const tipo = f.endsWith('.html') ? 'text/html; charset=utf-8' : f.endsWith('.json') ? 'application/json; charset=utf-8' : f.endsWith('.js') ? 'text/javascript; charset=utf-8' : 'application/octet-stream';
+  r.writeHead(200, { 'content-type': tipo }); fs.createReadStream(f).pipe(r);
+}).listen(8791);
+
+(async () => {
+  const browser = await chromium.launch({ executablePath: CHROME, args: ['--no-sandbox'] });
+  const ctx = await browser.newContext({ timezoneId: 'America/Fortaleza', viewport: { width: 1280, height: 900 } });
+  const p = await ctx.newPage(); const erros = [];
+  p.on('pageerror', (e) => erros.push(e.message));
+  await p.addInitScript(() => { try { localStorage.setItem('questr-tour', '1'); } catch {} window.__ARCCORE_TESTE__ = (api) => { window.__T = api; }; });
+  const res = []; const t = async (nome, fn) => { try { const x = await fn(); res.push({ nome, ok: x !== false, erro: typeof x === 'string' ? x : '' }); } catch (e) { res.push({ nome, ok: false, erro: e.message }); } };
+
+  await p.goto('http://localhost:8791/');
+  await t('Sem login, aparece a tela de entrar', async () => { await p.waitForSelector('#arc-login', { timeout: 10000 }); return true; });
+  await t('Senha errada mostra aviso e não entra', async () => {
+    await p.fill('#arc-email', 'miguel@exemplo.com'); await p.fill('#arc-senha', 'senha-errada'); await p.click('#arc-login button[type=submit]');
+    await p.waitForFunction(() => /não conferem/.test(document.querySelector('#arc-msg')?.textContent || ''));
+    return !(await p.evaluate(() => window.__T?.S?.db));
+  });
+  await t('Com a senha certa, entra e o app abre com os dados', async () => {
+    await p.fill('#arc-senha', 'senha-certa'); await p.click('#arc-login button[type=submit]');
+    await p.waitForFunction(() => !document.querySelector('#arc-login') && window.__T?.S?.db && window.__T.S.respPronta, null, { timeout: 15000 });
+    return true;
+  });
+  await t('Lê as 1.500 respostas em páginas de no máximo 1.000', async () => {
+    const [n, maior] = await p.evaluate(() => [window.__T.S.resp.size, window.__sb.maiorPagina]);
+    return n === 1500 && maior === 1000 && maior <= 1000 ? true : `viu ${n}, maior página ${maior}`;
+  });
+  await t('Gravar uma resposta vai para o Supabase e aparece no app', async () => {
+    await p.evaluate(() => window.__T.S.db.doc('respostas/teste__1').set({ banco: 'teste', n: 1, acertou: true, em: new Date().toISOString() }));
+    await p.waitForFunction(() => window.__T.S.resp.has('teste__1'));
+    return await p.evaluate(() => window.__sb.linhas.get('respostas/teste__1')?.dados?.banco === 'teste');
+  });
+  await t('Apagar remove do Supabase e do app', async () => {
+    await p.evaluate(() => window.__T.S.db.doc('respostas/teste__1').delete());
+    await p.waitForFunction(() => !window.__T.S.resp.has('teste__1'));
+    return await p.evaluate(() => !window.__sb.linhas.has('respostas/teste__1'));
+  });
+  await t('Mudança feita em outro aparelho aparece ao voltar para a aba', async () => {
+    await p.evaluate(() => { window.__sb.linhas.set('dias/2026-12-01', { colecao: 'dias', id: '2026-12-01', dados: { feitas: 7, certas: 5 } }); });
+    await p.evaluate(() => { Date.now = ((n) => () => n() + 60000)(Date.now); Object.defineProperty(document, 'visibilityState', { value: 'visible', configurable: true }); document.dispatchEvent(new Event('visibilitychange')); });
+    await p.waitForFunction(() => window.__T.S.dias?.get?.('2026-12-01')?.feitas === 7, null, { timeout: 5000 });
+    return true;
+  });
+  await t('IA: gera JSON pela /api/ia com o login, mostra o progresso e soma o uso do mês', async () => {
+    const r = await p.evaluate(async () => {
+      const s = await window.claude.use('sample'); let partes = 0;
+      const arr = await s.json('gere', { modelTier: 'complex', onText: () => partes++ });
+      await new Promise((ok) => setTimeout(ok, 300));
+      const uso = (await window.__T.S.db.doc('iauso/' + new Date().toISOString().slice(0, 7)).get()).data();
+      return { g: arr[0]?.gabarito, partes, uso };
+    });
+    const ped = iaPedidos[iaPedidos.length - 1];
+    return r.g === 'B' && r.partes > 3 && ped.auth === 'Bearer tok' && r.uso?.saida === 50 ? true : JSON.stringify({ r, auth: ped?.auth });
+  });
+  await t('IA: recusa vira erro com código "refused"', async () => {
+    const c = await p.evaluate(async () => { try { await (await window.claude.use('sample')).json('RECUSE'); return 'sem erro'; } catch (e) { return e.code; } });
+    return c === 'refused' ? true : c;
+  });
+  await t('Quiz de PDF e Engenharia Reversa ficam liberados (IA disponível)', async () => await p.evaluate(() => window.__T.GQ ? window.__T.GQ.sampleOk === true : true));
+  await t('Arquivo enviado vai para o Storage', async () => {
+    const id = await p.evaluate(async () => (await (await window.claude.use('assets')).upload(new File(['%PDF'], 'a.pdf', { type: 'application/pdf' }))).id);
+    return await p.evaluate((i) => window.__sb.arquivos.has(i), id);
+  });
+  await t('Ao recarregar a página continua logado', async () => {
+    await p.reload(); await p.waitForFunction(() => window.__T?.S?.respPronta, null, { timeout: 15000 });
+    return !(await p.$('#arc-login'));
+  });
+  res.push({ nome: 'A página abre sem erro de JavaScript', ok: !erros.length, erro: erros.join(' | ') });
+
+  let falhas = 0;
+  for (const x of res) { console.log(`${x.ok ? 'OK   ' : 'FALHOU'} ${x.nome}${x.ok ? '' : ' -> ' + x.erro}`); if (!x.ok) falhas++; }
+  console.log(`\n${res.length - falhas} de ${res.length} testes do site passaram.`);
+  await browser.close(); srv.close(); process.exit(falhas ? 1 : 0);
+})();

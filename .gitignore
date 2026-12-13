@@ -6,3 +6,5 @@ __pycache__/
 *.apk
 .env
 node_modules/
+dist-site/
+.vercel/

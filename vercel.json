@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node site/montar-site.mjs",
+  "outputDirectory": "dist-site",
+  "framework": null,
+  "functions": {
+    "api/ia.js": { "maxDuration": 300 }
+  },
+  "rewrites": [
+    { "source": "/_blob/:id", "destination": "/api/blob?id=:id" }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "same-origin" }] },
+    { "source": "/index.html", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+  ]
+}

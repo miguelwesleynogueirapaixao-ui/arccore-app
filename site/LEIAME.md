@@ -1,0 +1,40 @@
+# Site próprio do ARCCORE
+
+O mesmo app do artifact, rodando fora do Claude. Nada do código do app (`src/`) muda: o site acrescenta uma "ponte" que
+troca o que o Claude oferecia por serviços próprios.
+
+| No artifact (Claude) | No site |
+| --- | --- |
+| Banco de dados do artifact | Tabela `docs` no **Supabase** (login por e-mail e senha; cada um só vê o que é seu) |
+| IA do Claude (Quiz de PDF, Engenharia Reversa, Revisão rápida, Classificações) | `api/ia.js` na **Vercel**, com a chave da **Anthropic** guardada só no servidor |
+| Arquivos (apostilas, PDFs, prints) | Balde `arquivos` no Storage do Supabase; `/_blob/<id>` redireciona para lá |
+| Downloads | Download comum do navegador |
+
+## Arquivos
+
+- `site/publico/adaptador.js` — a ponte e a tela de login.
+- `site/publico/vendor/supabase.js` — biblioteca oficial do Supabase (versão fixa, servida pelo próprio site).
+- `site/montar-site.mjs` — monta `dist-site/` (a Vercel roda isso a cada commit).
+- `site/supabase.sql` — cria a tabela, as regras de acesso e o balde de arquivos. Rodar uma vez no SQL Editor do Supabase.
+- `api/ia.js` e `api/blob.js` — funções do servidor.
+- `vercel.json` — diz à Vercel como montar e publicar.
+
+## Variáveis na Vercel (Settings → Environment Variables)
+
+| Nome | O que é | Secreta? |
+| --- | --- | --- |
+| `SUPABASE_URL` | Project URL do Supabase (`https://xxxx.supabase.co`) | não |
+| `SUPABASE_PUBLISHABLE_KEY` | Publishable key do Supabase (`sb_publishable_...`) | não |
+| `ANTHROPIC_API_KEY` | Chave da API da Anthropic (`sk-ant-...`) | **sim** |
+| `ARCCORE_EMAILS` | E-mails que podem usar a IA (separados por vírgula) | não |
+| `ARCCORE_MODELO` | Opcional. Padrão `claude-opus-5-5` | não |
+| `ARCCORE_ESFORCO` | Opcional. `low`, `medium` (padrão) ou `high` | não |
+
+## Uso da IA
+
+Cada chamada soma os tokens do mês no documento `iauso/<AAAA-MM>` (coleção do próprio app), para acompanhar o custo.
+
+## Testar
+
+`python3 ferramentas/verificar.py` também monta o site e roda `ferramentas/testes/site_teste.js`, que usa um Supabase falso
+(`ferramentas/testes/supabase_falso.js`) e uma IA falsa.

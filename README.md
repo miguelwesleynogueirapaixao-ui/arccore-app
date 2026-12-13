@@ -16,6 +16,7 @@ Hoje o app roda como um artifact do Claude (banco de dados e IA vêm do próprio
 | `apostilas/` | PDFs teóricos ligados aos bancos |
 | `ferramentas/` | `montar.py`, `validar_bancos.py`, os parsers de PDF e o prompt IAMSPE |
 | `relatorio/` | Script do relatório semanal por e-mail |
+| `site/`, `api/`, `vercel.json` | Site próprio (Vercel + Supabase), em construção ao lado do artifact. Ver `site/LEIAME.md` |
 
 ## Adicionar um banco novo
 
