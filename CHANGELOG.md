@@ -1,0 +1,24 @@
+# Histórico de versões
+
+Versões anteriores ao repositório, reconstruídas das anotações do projeto (resumo).
+
+| Versão | Data | Mudança |
+| --- | --- | --- |
+| v60 | 2026-12-13 | Estado em que o código entrou no repositório (dividido em partes, sem mudança de comportamento) |
+| v59 | 2026-12 | Revisão do e-mail abre 10 questões direto |
+| v58 | 2026-12-09 | Banco Cirurgia Torácica |
+| v55 | 2026-12 | Aba IAMSPE |
+| v52–v54 | 2026-12-06 | Simulado modo real/estudo; comentário logo abaixo das alternativas |
+| v47 | 2026-12-04 | Revisão rápida em PDF |
+| v46 | 2026-12-01 | Banco Uro-Oncologia |
+| v42–v45 | 2026-11 | E-mail diário de revisão, cronômetro, tempo de uso |
+| v40 | 2026-11-27 | Banco Vias Biliares |
+| v38 | 2026-11-26 | Aba Cronograma |
+| v37 | 2026-11-25 | Banco Tumores de Pele e Sarcomas |
+| v33–v36 | 2026-11-20 | Recompensas, busca, contador do dia |
+| v32 | 2026-11-20 | Abas Prova e Flashcards |
+| v27–v29 | 2026-11-17 | Ponto fraco, Anatomia cirúrgica, Classificações |
+| v20 | 2026-11-14 | Banco Pâncreas |
+| v15 | 2026-11-02 | Quiz de PDF |
+| v10 | 2026-10-31 | Onda 1 de ciência do aprendizado (ordem mista, SRS ampliado) |
+| v1 | 2026-10-27 | Primeira versão: Vascular II, Cólon e Reto |

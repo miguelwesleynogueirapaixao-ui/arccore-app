@@ -1,0 +1,317 @@
+{
+ "bancos": [
+  {
+   "id": "cirurgia-vascular-2",
+   "titulo": "Cirurgia Vascular II",
+   "pdf": "Rmais_Cirurgia_Vascular_II_150_Questoes_Revisado.pdf",
+   "arquivo": "bancos/cirurgia-vascular-2.json",
+   "total": 150,
+   "apostila": {
+    "arquivo": "apostilas/cirurgia-vascular-2.pdf",
+    "titulo": "Apostila de Cirurgia Vascular II",
+    "paginas": 28,
+    "capitulos": [
+     {
+      "num": 1,
+      "titulo": "Doença arterial periférica e isquemia crônica ameaçadora do membro (CLTI)",
+      "de": 1,
+      "ate": 35,
+      "pagina": 3
+     },
+     {
+      "num": 2,
+      "titulo": "Isquemia arterial aguda dos membros",
+      "de": 36,
+      "ate": 60,
+      "pagina": 9
+     },
+     {
+      "num": 3,
+      "titulo": "Doença carotídea extracraniana",
+      "de": 61,
+      "ate": 82,
+      "pagina": 12
+     },
+     {
+      "num": 4,
+      "titulo": "Doença venosa crônica e trombose venosa superficial",
+      "de": 83,
+      "ate": 104,
+      "pagina": 15
+     },
+     {
+      "num": 5,
+      "titulo": "Trombose venosa profunda e tromboembolismo venoso",
+      "de": 105,
+      "ate": 140,
+      "pagina": 19
+     },
+     {
+      "num": 6,
+      "titulo": "Tromboangeíte obliterante (doença de Buerger)",
+      "de": 141,
+      "ate": 150,
+      "pagina": 24
+     }
+    ],
+    "sumario": [
+     {
+      "t": "Como usar esta edição",
+      "p": 2
+     },
+     {
+      "t": "1. Doença arterial periférica e isquemia crônica ameaçadora do membro (CLTI)",
+      "p": 3,
+      "q": "Q01–Q35",
+      "sub": [
+       {
+        "t": "1.1 Conceitos, epidemiologia e fatores de risco",
+        "p": 3
+       },
+       {
+        "t": "1.2 Quadro clínico: dor ao caminhar, pulsos e sinais tróficos",
+        "p": 3
+       },
+       {
+        "t": "1.3 Úlceras de membro inferior",
+        "p": 4
+       },
+       {
+        "t": "1.4 CLTI e estadiamento do membro ameaçado (WIfI, GLASS, PLAN)",
+        "p": 4
+       },
+       {
+        "t": "1.5 Investigação: ITB e testes de perfusão",
+        "p": 5
+       },
+       {
+        "t": "1.6 Tratamento clínico: risco cardiovascular e sintomas",
+        "p": 6
+       },
+       {
+        "t": "1.7 Revascularização: quando, como e com o quê",
+        "p": 6
+       },
+       {
+        "t": "1.8 Pegadinhas que mudam o gabarito",
+        "p": 7
+       }
+      ]
+     },
+     {
+      "t": "2. Isquemia arterial aguda dos membros",
+      "p": 9,
+      "q": "Q36–Q60",
+      "sub": [
+       {
+        "t": "2.1 Etiologia: embolia × trombose",
+        "p": 9
+       },
+       {
+        "t": "2.2 Quadro clínico, tolerância tecidual e diagnóstico diferencial",
+        "p": 9
+       },
+       {
+        "t": "2.3 Conduta inicial e papel da imagem",
+        "p": 10
+       },
+       {
+        "t": "2.4 Revascularização conforme causa e categoria",
+        "p": 10
+       },
+       {
+        "t": "2.5 Complicações da reperfusão",
+        "p": 10
+       },
+       {
+        "t": "2.6 Prevenção secundária",
+        "p": 11
+       }
+      ]
+     },
+     {
+      "t": "3. Doença carotídea extracraniana",
+      "p": 12,
+      "q": "Q61–Q82",
+      "sub": [
+       {
+        "t": "3.1 Anatomia e fisiopatologia",
+        "p": 12
+       },
+       {
+        "t": "3.2 Quadro clínico: o que é “sintomático”",
+        "p": 12
+       },
+       {
+        "t": "3.3 Diagnóstico e quantificação da estenose",
+        "p": 12
+       },
+       {
+        "t": "3.4 Tratamento clínico otimizado (best medical treatment)",
+        "p": 13
+       },
+       {
+        "t": "3.5 Momento da intervenção",
+        "p": 13
+       },
+       {
+        "t": "3.6 Endarterectomia × stent: dois eixos anatômicos",
+        "p": 13
+       }
+      ]
+     },
+     {
+      "t": "4. Doença venosa crônica e trombose venosa superficial",
+      "p": 15,
+      "q": "Q83–Q104",
+      "sub": [
+       {
+        "t": "4.1 Anatomia aplicada",
+        "p": 15
+       },
+       {
+        "t": "4.2 Fisiopatologia, quadro clínico e diagnóstico diferencial",
+        "p": 15
+       },
+       {
+        "t": "4.3 Diagnóstico",
+        "p": 16
+       },
+       {
+        "t": "4.4 Tratamento conservador e compressão",
+        "p": 16
+       },
+       {
+        "t": "4.5 Tratamento intervencionista",
+        "p": 16
+       },
+       {
+        "t": "4.6 Úlcera venosa",
+        "p": 17
+       }
+      ]
+     },
+     {
+      "t": "5. Trombose venosa profunda e tromboembolismo venoso",
+      "p": 19,
+      "q": "Q105–Q140",
+      "sub": [
+       {
+        "t": "5.1 Conceitos e classificação",
+        "p": 19
+       },
+       {
+        "t": "5.2 Quadro clínico e semiologia",
+        "p": 19
+       },
+       {
+        "t": "5.3 Escore de Wells para TVP",
+        "p": 20
+       },
+       {
+        "t": "5.4 Algoritmo diagnóstico",
+        "p": 20
+       },
+       {
+        "t": "5.5 Escolha do anticoagulante por cenário",
+        "p": 21
+       },
+       {
+        "t": "5.6 Duração da anticoagulação",
+        "p": 21
+       },
+       {
+        "t": "5.7 TVP distal isolada",
+        "p": 22
+       },
+       {
+        "t": "5.8 Situações especiais",
+        "p": 22
+       }
+      ]
+     },
+     {
+      "t": "6. Tromboangeíte obliterante (doença de Buerger)",
+      "p": 24,
+      "q": "Q141–Q150",
+      "sub": [
+       {
+        "t": "6.1 Epidemiologia e patogênese",
+        "p": 24
+       },
+       {
+        "t": "6.2 Quadro clínico",
+        "p": 24
+       },
+       {
+        "t": "6.3 Diagnóstico: critérios e exclusão",
+        "p": 24
+       },
+       {
+        "t": "6.4 Tratamento e prognóstico",
+        "p": 24
+       }
+      ]
+     },
+     {
+      "t": "Conceito clássico de prova × recomendação atual",
+      "p": 26
+     },
+     {
+      "t": "Referências e rastreabilidade",
+      "p": 27
+     }
+    ]
+   }
+  },
+  {
+   "id": "cirurgia-colon-reto",
+   "titulo": "Cirurgia de Cólon e Reto",
+   "pdf": "Rmais_Cirurgia_Colon_Reto_150_Questoes_Revisado.pdf",
+   "arquivo": "bancos/cirurgia-colon-reto.json",
+   "total": 150
+  },
+  {
+   "id": "cirurgia-estomago",
+   "titulo": "Cirurgia do Estômago",
+   "pdf": "ARCCORE_150_Questoes_Rmais_TECBC_Estomago_Revisado.pdf",
+   "arquivo": "bancos/cirurgia-estomago.json",
+   "total": 150
+  },
+  {
+   "id": "cirurgia-pancreas",
+   "titulo": "Cirurgia do Pâncreas",
+   "pdf": "Rmais_Cirurgia_Pancreas_150_Questoes_Revisado.pdf",
+   "arquivo": "bancos/cirurgia-pancreas.json",
+   "total": 150
+  },
+  {
+   "id": "tumores-pele-sarcomas",
+   "titulo": "Tumores de Pele e Sarcomas",
+   "pdf": "Rmais_Cirurgia_Tumores_de_Pele_e_Sarcomas_150_Questoes_Revisado.pdf",
+   "arquivo": "bancos/tumores-pele-sarcomas.json",
+   "total": 150
+  },
+  {
+   "id": "vias-biliares",
+   "titulo": "Vias Biliares",
+   "pdf": "Rmais_Cirurgia_Vias_Biliares_150_Questoes_Revisado.pdf",
+   "arquivo": "bancos/vias-biliares.json",
+   "total": 150
+  },
+  {
+   "id": "uro-oncologia",
+   "titulo": "Uro-Oncologia",
+   "pdf": "Rmais_Cirurgia_Uro_Oncologia_150_Questoes_Revisado.pdf",
+   "arquivo": "bancos/uro-oncologia.json",
+   "total": 150
+  },
+  {
+   "id": "cirurgia-toracica",
+   "titulo": "Cirurgia Torácica",
+   "pdf": "Rmais_Cirurgia_Toracica_150_Questoes_Revisado.pdf",
+   "arquivo": "bancos/cirurgia-toracica.json",
+   "total": 150
+  }
+ ]
+}
