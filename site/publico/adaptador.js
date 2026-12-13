@@ -65,9 +65,11 @@
     });
   }
   // Acesso pago: a tabela "acessos" diz quem pode usar (linha com o e-mail, ativo e dentro da validade).
+  let ultimoErroAcesso = '';
   async function acessoAtivo() {
     const { data, error } = await sb.from('acessos').select('ativo,validade,papel,plano').maybeSingle();
-    if (error) { console.warn('[ARCCORE] acesso', error); return null; }
+    if (error) { console.warn('[ARCCORE] acesso', error); ultimoErroAcesso = error.message || String(error); return null; }
+    ultimoErroAcesso = '';
     if (!data || data.ativo === false || (data.validade && new Date(data.validade) <= new Date())) return null;
     return data;
   }
@@ -86,7 +88,7 @@ ${compra}<button type="button" class="sec" id="arc-verificar">Já comprei: verif
       box.querySelector('#arc-verificar').onclick = async () => {
         const m = box.querySelector('#arc-msg'); m.className = 'msg ok'; m.textContent = 'Verificando…';
         const a = await acessoAtivo();
-        if (a) { box.remove(); resolve(a); } else { m.className = 'msg'; m.textContent = 'Ainda não encontramos o acesso para este e-mail.'; }
+        if (a) { box.remove(); resolve(a); } else { m.className = 'msg'; m.textContent = ultimoErroAcesso ? 'Não deu para conferir o acesso (' + ultimoErroAcesso + ').' : 'Ainda não encontramos o acesso para este e-mail.'; }
       };
     });
   }
@@ -291,20 +293,29 @@ ${compra}<button type="button" class="sec" id="arc-verificar">Já comprei: verif
       await ref.set({ mes, chamadas: (atual.chamadas || 0) + 1, entrada: (atual.entrada || 0) + (uso.input_tokens || 0) + (uso.cache_read_input_tokens || 0) + (uso.cache_creation_input_tokens || 0), saida: (atual.saida || 0) + (uso.output_tokens || 0), em: new Date().toISOString() });
     } catch (e) { console.warn('[ARCCORE] uso da IA', e); }
   }
+  // Lotes do Quiz de PDF rodam 2 de cada vez. O servidor pode gastar 1 crédito no início de um lote,
+  // então os inícios dos lotes vão um de cada vez (até o servidor responder), para não gastar 2 créditos juntos.
+  let filaQuiz = Promise.resolve();
   async function gerarTexto(prompt, opts = {}) {
     await pronto;
     const imagens = await imagensParaEnvio(opts.images);
-    let r;
+    const texto0 = typeof prompt === 'string' ? prompt : JSON.stringify(prompt);
+    const ehQuiz = texto0.startsWith('você é um professor titular de cirurgia') && acesso?.papel !== 'admin';
+    let r, liberar = () => {};
+    if (ehQuiz) { const antes = filaQuiz; filaQuiz = new Promise((ok) => { liberar = ok; }); await antes; }
     try {
       r = await fetch('/api/ia', {
         method: 'POST', signal: opts.signal,
         headers: { 'content-type': 'application/json', authorization: 'Bearer ' + await token() },
-        body: JSON.stringify({ prompt: typeof prompt === 'string' ? prompt : JSON.stringify(prompt), nivel: opts.modelTier || 'complex', imagens }),
+        body: JSON.stringify({ prompt: texto0, nivel: opts.modelTier || 'complex', imagens }),
       });
     } catch (e) { throw Object.assign(new Error('sem conexão'), { code: opts.signal?.aborted ? 'cancelled' : 'upstream_error' }); }
+    finally { liberar(); if (ehQuiz) atualizarCreditos(); }
     if (!r.ok) {
       let j = {}; try { j = await r.json(); } catch {}
-      throw Object.assign(new Error(j.mensagem || 'erro ' + r.status), { code: j.erro || (r.status === 413 ? 'prompt_too_large' : r.status === 401 || r.status === 403 ? 'unauthorized' : 'upstream_error') });
+      const code = j.erro || (r.status === 413 ? 'prompt_too_large' : r.status === 401 || r.status === 403 ? 'unauthorized' : 'upstream_error');
+      if (code === 'sem_credito') atualizarCreditos();
+      throw Object.assign(new Error(j.mensagem || 'erro ' + r.status), { code, msgUser: MSG_PROPRIAS.includes(code) ? j.mensagem : undefined });
     }
     const leitor = r.body.getReader(); const dec = new TextDecoder();
     let resto = '', texto = '', fimOk = false, falha = null, uso = null;
@@ -324,10 +335,48 @@ ${compra}<button type="button" class="sec" id="arc-verificar">Já comprei: verif
       }
     } catch (e) { if (opts.signal?.aborted) throw Object.assign(new Error('cancelado'), { code: 'cancelled' }); throw Object.assign(new Error('conexão interrompida'), { code: 'upstream_error' }); }
     registrarUso(uso);
-    if (falha) throw Object.assign(new Error(falha.mensagem || falha.erro), { code: falha.erro });
+    atualizarCreditos();
+    if (falha) throw Object.assign(new Error(falha.mensagem || falha.erro), { code: falha.erro, msgUser: MSG_PROPRIAS.includes(falha.erro) ? falha.mensagem : undefined });
     if (!fimOk) throw Object.assign(new Error('resposta cortada'), { code: 'upstream_error' });
     return texto;
   }
+  // ---------------- créditos da IA (alunos): Engenharia Reversa e Quiz de PDF ----------------
+  const MSG_PROPRIAS = ['sem_credito', 'so_engenharia', 'sem_acesso', 'unauthorized', 'api_sem_credito'];
+  let saldo = null, buscandoSaldo = false; // saldo = {creditos, questoes, questoesPorCredito}
+  async function atualizarCreditos() {
+    if (!usuario || acesso?.papel === 'admin' || buscandoSaldo) return;
+    buscandoSaldo = true;
+    try {
+      const r = await fetch('/api/ia', { headers: { authorization: 'Bearer ' + await token() } });
+      if (!r.ok) return;
+      const j = await r.json(); if (j.creditos == null) return;
+      saldo = j; pintarCreditos();
+    } catch {} finally { buscandoSaldo = false; }
+  }
+  function caixaCreditos(id, alvo, txt) {
+    let caixa = document.getElementById(id);
+    if (!caixa) {
+      caixa = document.createElement('p'); caixa.id = id; caixa.className = 'hint';
+      caixa.style.cssText = 'margin:10px 0 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap';
+      (alvo.parentElement || alvo).insertAdjacentElement('afterend', caixa);
+    }
+    if (caixa.dataset.txt === txt) return; caixa.dataset.txt = txt;
+    caixa.textContent = txt;
+    if (CFG.creditos) { const a = document.createElement('a'); a.href = CFG.creditos; a.target = '_blank'; a.rel = 'noopener'; a.className = 'btn sm'; a.textContent = 'Comprar créditos'; caixa.append(a); }
+  }
+  function pintarCreditos() {
+    if (acesso?.papel === 'admin' || !saldo) return;
+    const preco = CFG.preco || '15', por = saldo.questoesPorCredito || 10;
+    const iam = document.getElementById('iam-go');
+    if (iam) caixaCreditos('arc-creditos', iam, `Seus créditos: ${saldo.creditos} · cada geração usa 1 crédito (R$ ${preco}).`);
+    const quiz = document.querySelector('.gq-go');
+    if (quiz) caixaCreditos('arc-creditos-quiz', quiz, `Seus créditos: ${saldo.creditos}` + (saldo.questoes > 0 ? ` + ${saldo.questoes} questões já pagas` : '') + ` · 1 crédito (R$ ${preco}) gera ${por} questões.`);
+  }
+  new MutationObserver(() => {
+    const falta = (document.getElementById('iam-go') && !document.getElementById('arc-creditos')) || (document.querySelector('.gq-go') && !document.getElementById('arc-creditos-quiz'));
+    if (falta) { if (!saldo) atualizarCreditos(); else pintarCreditos(); }
+  }).observe(document.documentElement, { childList: true, subtree: true });
+
   const sample = {
     limits: async () => ({ images: { maxCount: 10 } }),
     text: (prompt, opts) => gerarTexto(prompt, opts),

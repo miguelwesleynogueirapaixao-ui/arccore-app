@@ -12,6 +12,10 @@ create table if not exists public.docs (
 );
 create index if not exists docs_colecao on public.docs (user_id, colecao);
 
+-- Projetos novos do Supabase podem não liberar tabelas novas para a API: liberar explicitamente.
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.docs to authenticated;
+
 alter table public.docs enable row level security;
 drop policy if exists "dono le e grava" on public.docs;
 create policy "dono le e grava" on public.docs
@@ -50,6 +54,7 @@ create table if not exists public.acessos (
   criado     timestamptz not null default now(),
   atualizado timestamptz not null default now()
 );
+grant select on public.acessos to authenticated;
 alter table public.acessos enable row level security;
 drop policy if exists "ve o proprio acesso" on public.acessos;
 create policy "ve o proprio acesso" on public.acessos
@@ -58,3 +63,63 @@ create policy "ve o proprio acesso" on public.acessos
 -- Troque pelo e-mail do dono antes de rodar:
 -- insert into public.acessos (email, papel, origem) values (lower('SEU_EMAIL_AQUI'), 'admin', 'dono')
 -- on conflict (email) do update set ativo = true, papel = 'admin';
+
+-- ---------------------------------------------------------------------------------------------
+-- Parte 3 (Hotmart e créditos da Engenharia Reversa). Só o servidor (chave secreta) grava aqui.
+-- creditos: saldo de cada e-mail. movimentos: cada entrada (+N na compra) e saída (-1 por uso),
+-- com a transação da Hotmart para não creditar duas vezes. vendas: registro de cada aviso da Hotmart.
+create table if not exists public.creditos (
+  email      text primary key check (email = lower(email)),
+  saldo      integer not null default 0 check (saldo >= 0),
+  atualizado timestamptz not null default now()
+);
+create table if not exists public.movimentos (
+  id        bigint generated always as identity primary key,
+  email     text not null,
+  delta     integer not null,
+  motivo    text not null,
+  transacao text,
+  em        timestamptz not null default now(),
+  unique (transacao, motivo)
+);
+create index if not exists movimentos_email on public.movimentos (email, em desc);
+create table if not exists public.vendas (
+  id        bigint generated always as identity primary key,
+  evento    text,
+  email     text,
+  produto   text,
+  transacao text,
+  corpo     jsonb,
+  resultado text,
+  em        timestamptz not null default now()
+);
+alter table public.creditos enable row level security;
+alter table public.movimentos enable row level security;
+alter table public.vendas enable row level security;
+drop policy if exists "ve o proprio saldo" on public.creditos;
+create policy "ve o proprio saldo" on public.creditos
+  for select to authenticated
+  using (email = lower((select auth.jwt() ->> 'email')));
+grant select on public.creditos to authenticated;
+grant all on public.acessos, public.creditos, public.movimentos, public.vendas to service_role;
+grant usage, select on all sequences in schema public to service_role;
+
+-- Movimenta créditos de uma vez só (sem corrida entre dois usos ao mesmo tempo).
+-- Devolve o saldo novo, ou -1 se não havia saldo para gastar, ou null se a transação já tinha sido aplicada.
+create or replace function public.mover_creditos(p_email text, p_delta integer, p_motivo text, p_transacao text default null)
+returns integer language plpgsql security definer set search_path = public as $$
+declare novo integer;
+begin
+  if p_transacao is not null and exists (select 1 from movimentos where transacao = p_transacao and motivo = p_motivo) then
+    return null;
+  end if;
+  insert into creditos (email, saldo) values (lower(p_email), 0) on conflict (email) do nothing;
+  update creditos set saldo = saldo + p_delta, atualizado = now()
+   where email = lower(p_email) and saldo + p_delta >= 0
+   returning saldo into novo;
+  if novo is null then return -1; end if;
+  insert into movimentos (email, delta, motivo, transacao) values (lower(p_email), p_delta, p_motivo, p_transacao);
+  return novo;
+end $$;
+revoke all on function public.mover_creditos(text, integer, text, text) from public, anon, authenticated;
+grant execute on function public.mover_creditos(text, integer, text, text) to service_role;

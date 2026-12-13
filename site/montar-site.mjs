@@ -28,7 +28,7 @@ const topo = `<!DOCTYPE html>
 <meta name="theme-color" content="#1f7a5a">
 <link rel="icon" href="/icone.svg" type="image/svg+xml">
 <script src="/vendor/supabase.js"></script>
-<script>window.ARCCORE_SITE = ${JSON.stringify({ url, key: chave, compra: (process.env.ARCCORE_COMPRA_URL || '').trim() })};</script>
+<script>window.ARCCORE_SITE = ${JSON.stringify({ url, key: chave, compra: (process.env.ARCCORE_COMPRA_URL || '').trim(), creditos: (process.env.ARCCORE_CREDITOS_URL || '').trim(), preco: (process.env.ARCCORE_PRECO_CREDITO || '15').trim() })};</script>
 <script src="/adaptador.js"></script>
 `;
 fs.writeFileSync(path.join(SAIDA, 'index.html'), topo + app);
