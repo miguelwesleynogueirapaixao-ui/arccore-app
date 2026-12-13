@@ -126,6 +126,56 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
     await ctx.close();
   }
 
+  // 6) reportar erro e alternativas sorteadas (v65)
+  {
+    const { ctx, p, erros } = await novaPagina(browser);
+    await p.goto('http://localhost:8790/'); await esperarBancos(p);
+    await p.waitForFunction(() => window.__T.S.bancos.every((b) => !b.semDetalhes), null, { timeout: 15000 });
+    const casos = [];
+    const caso = (nome, cond, info) => casos.push({ nome, ok: !!cond, erro: JSON.stringify(info) });
+    await p.evaluate(() => window.__T.abrirQuestao('cirurgia-pancreas', 1)); await p.waitForTimeout(300);
+    // a ordem mostrada é sorteada; apertar a letra que aparece na tela ao lado do gabarito tem que dar acerto
+    const info = await p.evaluate(() => {
+      const q = window.__T.S.bancos.find((b) => b.id === 'cirurgia-pancreas').porN.get(1);
+      const cards = [...document.querySelectorAll('#v-quiz .alts .alt, #v-quiz .alts button')];
+      const ordem = cards.map((c) => c.querySelector('[data-hl]')?.dataset.hl?.replace('alt-', '')).filter(Boolean);
+      const mostrada = cards.find((c) => c.querySelector('[data-hl]')?.dataset.hl === 'alt-' + q.gabarito)?.querySelector('.L')?.textContent;
+      return { ordem, mostrada, gab: q.gabarito };
+    });
+    caso('As alternativas aparecem numa ordem válida (as 5, sem repetir)', [...info.ordem].sort().join('') === 'ABCDE', info);
+    await p.keyboard.press(info.mostrada); await p.keyboard.press('Enter'); await p.waitForTimeout(300);
+    const r = await p.evaluate(() => window.__T.getResp('cirurgia-pancreas', 1));
+    caso('Responder pela letra mostrada grava a resposta certa (gabarito original)', r && r.acertou && r.marcada === info.gab, { r, info });
+    let sorteadas = 0;
+    for (let n = 2; n <= 21; n++) {
+      await p.evaluate((n) => window.__T.abrirQuestao('cirurgia-pancreas', n), n); await p.waitForTimeout(60);
+      const o = await p.evaluate(() => [...document.querySelectorAll('#v-quiz .alts [data-hl^="alt-"]')].map((x) => x.dataset.hl.slice(4)).join(''));
+      if (o && o !== 'ABCDE') sorteadas++;
+    }
+    caso('Em 20 questões inéditas, a ordem das alternativas é sorteada', sorteadas >= 15, sorteadas);
+    const semAviso = await p.evaluate(() => !/embaralhadas nesta revis/.test(document.querySelector('#v-quiz').innerText));
+    caso('O aviso "embaralhadas nesta revisão" não aparece na primeira vez', semAviso, semAviso);
+    // reportar
+    await p.evaluate(() => window.__T.abrirQuestao('cirurgia-pancreas', 1)); await p.waitForTimeout(300);
+    const temBotao = await p.$('.rp-abrir');
+    caso('Depois de responder, aparece "Reportar erro nesta questão"', !!temBotao, !!temBotao);
+    if (temBotao) {
+      await temBotao.click(); await p.waitForTimeout(200);
+      await p.selectOption('.rp-motivo', 'gabarito'); await p.fill('.rp-texto', 'Acho que é C pela diretriz de 2024');
+      await p.click('.reportar .btn.primary'); await p.waitForTimeout(400);
+      const rp = await p.evaluate(() => window.__T.RP.lista.get('cirurgia-pancreas__1'));
+      caso('O reporte fica salvo com motivo, texto e status aberto', rp && rp.motivo === 'gabarito' && /diretriz/.test(rp.texto) && rp.status === 'aberto', rp);
+      const feito = await p.evaluate(() => document.querySelector('.reportar')?.innerText || '');
+      caso('A questão mostra que já foi reportada', /Você reportou/.test(feito), feito);
+      await p.click('#grp-revisar'); await p.click('#tab-caderno'); await p.waitForTimeout(300);
+      const cad = await p.evaluate(() => document.querySelector('#v-caderno').innerText);
+      caso('O Caderno lista as questões reportadas', /reportou/i.test(cad) && /Q001/.test(cad), cad.slice(0, 200));
+    }
+    caso('Sem erro de JavaScript ao reportar', !erros.length, erros);
+    junta('Conteúdo', casos);
+    await ctx.close();
+  }
+
   // 4) navegação em 5 grupos (v63)
   {
     const { ctx, p, erros } = await novaPagina(browser);

@@ -58,9 +58,10 @@
     const marcada = revelada ? vis.marcada : S.marcada;
     // revisão: alternativas embaralhadas, para lembrar o conceito e não a letra
     const kq = key(b.id, n);
-    if (!revelada && r && !S.perms.has(kq)) S.perms.set(kq, embaralharAlts(q));
+    // v65: na primeira vez as alternativas também vêm em ordem sorteada, para o gabarito dos PDFs (30 por letra) não virar pista
+    if (!revelada && !S.perms.has(kq)) { if (r) { S.perms.set(kq, embaralharAlts(q)); S.permsRev.add(kq); } else S.perms.set(kq, shuffle(LETRAS.filter((L) => q.alternativas[L]))); }
     const ordemQ = altsDe(q, kq); const dL = (O) => LETRAS[ordemQ.indexOf(O)] || O;
-    const embaralhada = ordemQ.some((O, i) => O !== LETRAS[i]);
+    const embaralhada = S.permsRev.has(kq) && ordemQ.some((O, i) => O !== LETRAS[i]);
 
     sh.append(el('div', { class: 'sheet-head' },
       el('div', { class: 'qid' }, el('span', { class: 'num', text: `Q${String(n).padStart(3, '0')}` }), revelada ? el('span', { class: 'qtema', text: temaDe(q) }) : null, revelada ? el('span', { class: 'qsub', text: subDe(q) }) : null, revelada && q.nivel ? el('span', { class: 'qnivel', 'data-n': q.nivel, title: q.perfil ? `Estilo de banca: ${q.perfil}` : null, text: q.nivel }) : null),
@@ -137,6 +138,7 @@
         q.apostila ? hz(rich(q.apostila), 'apo') : null, q.evidencias ? hz(rich(q.evidencias), 'evi') : null)));
       const apb = bId ? blocoApostila(banco(bId), q) : null; if (apb) ex.append(apb);
       if (bId) ex.append(notaEditor(bId, q, notaAberta));
+      if (bId) ex.append(blocoReportar(bId, q));
       return ex;
   }
   async function confirmar(conf = 'certeza') {

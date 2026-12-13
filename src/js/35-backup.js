@@ -3,7 +3,7 @@
   // Restaurar lê esse arquivo e grava de volta cada documento (sobrescreve os de mesmo id e não apaga nada).
   const BK = { ocupado: false, LS: 'arccore-ultimo-backup' };
   const COLS_BACKUP = ['respostas', 'dias', 'notas', 'destaques', 'cartoes', 'simulados', 'apostilas', 'gerados', 'gquestoes',
-    'resumos', 'clquestoes', 'climports', 'iamquestoes', 'iamimports'];
+    'resumos', 'clquestoes', 'climports', 'iamquestoes', 'iamimports', 'reportes'];
   const DOCS_BACKUP = ['config/geral'];
 
   async function lerColecaoToda(nome) {

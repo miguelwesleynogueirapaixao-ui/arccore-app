@@ -1328,3 +1328,15 @@ body.rz-aberto { overflow: hidden; }
 }
 /* em telas médias o selo de salvamento fica só com a bolinha (o texto aparece ao passar o mouse), para o topo caber numa linha */
 @media (min-width: 761px) and (max-width: 1500px) { .sync span { display: none; } }
+
+/* ---------- v65: reportar erro ---------- */
+.reportar { border-top: 1px solid var(--line-2, var(--line)); padding-top: 12px; }
+.reportar h3 { margin-bottom: 8px; }
+.reportar .rp-linha { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-2); margin-bottom: 8px; }
+.reportar textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 14px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
+.reportar .rp-acoes { display: flex; gap: 8px; margin-top: 8px; }
+.reportar .rp-feito { font-size: 13px; color: var(--ink-2); margin: 0; }
+.reportar .rp-feito.ok { color: var(--accent); margin-bottom: 6px; }
+.rp-abrir { font-size: 13px; color: var(--ink-3); }
+.rp-lista { margin-bottom: 18px; }
+.rp-lista ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; }

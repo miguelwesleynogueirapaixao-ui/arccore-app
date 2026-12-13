@@ -36,6 +36,7 @@ js/32-navegacao.js
 js/33-quiz-de-pdf.js
 js/34-revisao-rapida-em-pdf.js
 js/35-backup.js
-js/36-ganchos-teste.js
-js/37-boot.js
+js/36-reportar-erro.js
+js/37-ganchos-teste.js
+js/38-boot.js
 pagina/99-fim.html

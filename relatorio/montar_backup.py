@@ -10,7 +10,7 @@ O arquivo gerado pode ser restaurado no app em "Restaurar backup".
 import datetime as dt, json, os, sys
 
 COLS = ['respostas', 'dias', 'notas', 'destaques', 'cartoes', 'simulados', 'apostilas', 'gerados', 'gquestoes',
-        'resumos', 'clquestoes', 'climports', 'iamquestoes', 'iamimports']
+        'resumos', 'clquestoes', 'climports', 'iamquestoes', 'iamimports', 'reportes']
 
 
 def linhas_de_documentos(caminho):

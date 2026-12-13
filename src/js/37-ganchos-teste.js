@@ -4,6 +4,6 @@
     window.__ARCCORE_TESTE__({
       S, ERROS, INTERVALOS, ETAPA_RETIDA, hoje, addDias, difDias, diaLocal, key, getResp,
       srsDe, proximoSrs, gravar, atrasoMeta, parcelaDe, metaHoje,
-      valorResp, estimar, revsDe, proxRev, proximoTema, cronoHoje, intercalar, registrarErro,
+      valorResp, estimar, revsDe, proxRev, proximoTema, cronoHoje, intercalar, registrarErro, RP, abrirQuestao,
     });
   }

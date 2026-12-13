@@ -4,6 +4,7 @@ Versões anteriores ao repositório, reconstruídas das anotações do projeto (
 
 | Versão | Data | Mudança |
 | --- | --- | --- |
+| v65 | 2026-12-13 | Botão "Reportar erro" em cada questão (coleção reportes) e lista no Caderno; alternativas em ordem sorteada também na primeira vez (o gabarito 30 por letra deixa de ser pista); Estatísticas "Todos os bancos revisados" sem IAMSPE; 9 testes novos |
 | v64 | 2026-12-13 | Abertura rápida: bancos divididos em parte leve (abre a tela) e comentários (chegam logo depois); redesenho agrupado por quadro; em 4G simulado a tela inicial caiu de 6,8 s para 2,7 s (3,3 s para 2,0 s com compressão); 7 testes novos |
 | v63 | 2026-12-13 | Navegação em 5 grupos (Estudar, Revisar, Consultar, Gerar, Desempenho) com sub-abas; cada grupo lembra a última tela; barra do celular com 6 botões fixos; topo do computador numa linha só; passo novo no tour; 10 testes de navegação |
 | v62 | 2026-12-13 | Falhas de gravação aparecem na tela e ficam registradas (33 pontos que eram calados); um banco de questões com defeito fica de fora sem derrubar o app; 48 testes automáticos e o comando `ferramentas/verificar.py` antes de publicar |

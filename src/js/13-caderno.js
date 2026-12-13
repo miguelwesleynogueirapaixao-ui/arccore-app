@@ -36,4 +36,5 @@
         el('label', { class: 'sel', for: 'cad-banco', style: 'display:grid;gap:4px;font-size:13px;color:var(--ink-2);min-width:220px' }, 'Banco', sel)),
       notas.length ? el('div', { style: 'display:grid;gap:22px' }, [...grupos].map(([t, ns]) => el('section', { class: 'ngroup' }, el('h2', { text: `${t} · ${ns.length}` }), el('div', { class: 'ngrid' }, ns.map(card)))))
         : el('div', { class: 'card' }, vazio('caderno', 'Seu caderno está vazio', 'Depois de responder uma questão, use o campo "Caderno de erros" logo abaixo do resultado para escrever o que não pode esquecer. Tudo o que você anotar aparece aqui, por tema.', el('button', { class: 'btn primary', onclick: () => go('quiz'), text: 'Resolver questões' }))));
+    { const rp = secaoReportes(); if (rp) v.querySelector('.stats-head')?.after(rp); } // v65
   }

@@ -46,7 +46,7 @@
     if (cortada) btn.classList.add('riscada');
     return el('div', { class: 'altw' }, btn, c);
   }
-  S.cortes = new Map(); S.perms = new Map();
+  S.cortes = new Map(); S.perms = new Map(); S.permsRev = new Set();
   const altsDe = (q, k) => S.perms.get(k) || LETRAS.filter((L) => q.alternativas[L]);
   function embaralharAlts(q) {
     const base = LETRAS.filter((L) => q.alternativas[L]);

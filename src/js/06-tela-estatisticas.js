@@ -4,9 +4,10 @@
     if (S.stPdf && !banco(S.stBanco)?.gerado) S.stBanco = S.gerados[0]?.id || '*';
     if (!S.stPdf && banco(S.stBanco)?.gerado) S.stBanco = '*';
     const stL = S.stPdf ? S.gerados : S.bancos;
-    sel.replaceChildren(S.stPdf ? '' : el('option', { value: '*', text: 'Todos os bancos', selected: S.stBanco === '*' }), ...stL.map((b) => el('option', { value: b.id, text: b.titulo, selected: b.id === S.stBanco })));
-    const bs = S.stBanco === '*' ? S.bancos : stL.filter((b) => b.id === S.stBanco);
-    $('#st-title').textContent = S.stBanco === '*' ? 'Todos os bancos' : bs[0]?.titulo || 'Estatísticas';
+    sel.replaceChildren(S.stPdf ? '' : el('option', { value: '*', text: 'Todos os bancos revisados', selected: S.stBanco === '*' }), ...stL.map((b) => el('option', { value: b.id, text: b.titulo, selected: b.id === S.stBanco })));
+    // v65: "todos" soma só os bancos revisados; IAMSPE e Quiz de PDF (gerados na hora) ficam em opções próprias
+    const bs = S.stBanco === '*' ? bancosLista() : stL.filter((b) => b.id === S.stBanco);
+    $('#st-title').textContent = S.stBanco === '*' ? 'Todos os bancos revisados' : bs[0]?.titulo || 'Estatísticas';
     renderEvol(bs); renderFracos(bs); renderConfianca(bs);
     { const ev = $('#evol'); document.querySelector('#v-estatisticas .uso-card')?.remove(); if (ev && !S.stPdf) ev.before(cardUso()); }
     let total = 0, feitas = 0, certas = 0, primeira = 0, tent = 0;

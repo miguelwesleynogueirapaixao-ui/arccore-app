@@ -126,6 +126,7 @@
       ouvirResumos(db);
       ouvirClx(db);
       ouvirIam(db);
+      ouvirReportes(db);
       db.doc('config/geral').onSnapshot((d) => { if (d.exists) Object.assign(S.cfgG, d.data()); S.cfgPronta = true; safeRender(); }, falhaOuvir('config'));
       db.collection('simulados').limit(TETO).onSnapshot((snap) => {
         vigiarTeto('simulados', snap);
@@ -137,7 +138,7 @@
       }, falhaOuvir('simulados'));
     } catch {
       S.db = null;
-      loadLocal(); loadSimLocal(); loadEstudoLocal(); loadCardsLocal();
+      loadLocal(); loadSimLocal(); loadEstudoLocal(); loadCardsLocal(); loadReportesLocal();
       setSync(false, 'Salvo neste navegador');
       renderAll(false);
     }
