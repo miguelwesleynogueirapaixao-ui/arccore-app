@@ -4,6 +4,7 @@ Versões anteriores ao repositório, reconstruídas das anotações do projeto (
 
 | Versão | Data | Mudança |
 | --- | --- | --- |
+| v68 | 2026-12-13 | Engenharia Reversa: "Dez flashcards de recuperação ativa" retirado do prompt fixo e da revisão (pedido do Miguel); revisões antigas não mostram mais esse bloco |
 | v67 | 2026-12-13 | Flashcards retirados (pedido do Miguel): sem aba, sem link no painel Hoje e sem passo no plano da Prova; cartões já salvos continuam no banco e no backup; 1 teste novo |
 | site-4 | 2026-12-13 | Quiz de PDF liberado para alunos por créditos (1 crédito = 10 questões, devolução se o lote falhar); saldo também na tela do Quiz; PDF no cache entre os lotes; 7 testes novos do servidor e 1 do site |
 | site-3 | 2026-12-13 | Hotmart: webhook libera 12 meses de acesso e créditos da Engenharia Reversa (R$ 15 por uso), com reembolso/chargeback; alunos usam IA só na Engenharia Reversa; saldo de créditos na tela; grants no SQL; 15 testes novos do servidor e 1 do site |
