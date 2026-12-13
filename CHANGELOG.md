@@ -4,6 +4,8 @@ Versões anteriores ao repositório, reconstruídas das anotações do projeto (
 
 | Versão | Data | Mudança |
 | --- | --- | --- |
+| v70 | 2026-12-13 | Simulados (pedido do Miguel): modos renomeados para **Padrão** (como na prova, correção no fim) e **Tutor** (gabarito e comentário aparecem assim que marca, sem clicar em Ver resposta); Refazer erradas e Simulado do dia pedem o modo antes de começar. Correção: as questões abertas na correção do simulado fechavam sozinhas porque a tela era refeita quando as respostas eram gravadas logo após a entrega; agora continuam abertas e a rolagem fica no lugar. 3 testes novos |
+| v69 | 2026-12-13 | Simulado do dia (pedido do Miguel): 5 questões sorteadas de cada banco revisado (8 bancos = 40), sem Engenharia Reversa nem Quiz de PDF; sorteio com a data como semente, então é o mesmo o dia todo e em qualquer aparelho; doc `simulados/sim-dia-AAAA-MM-DD`; faixa na tela inicial e cartão no topo de Simulados (real com 2 min/questão ou modo estudo); 3 testes novos |
 | v68 | 2026-12-13 | Engenharia Reversa: "Dez flashcards de recuperação ativa" retirado do prompt fixo e da revisão (pedido do Miguel); revisões antigas não mostram mais esse bloco |
 | v67 | 2026-12-13 | Flashcards retirados (pedido do Miguel): sem aba, sem link no painel Hoje e sem passo no plano da Prova; cartões já salvos continuam no banco e no backup; 1 teste novo |
 | site-4 | 2026-12-13 | Quiz de PDF liberado para alunos por créditos (1 crédito = 10 questões, devolução se o lote falhar); saldo também na tela do Quiz; PDF no cache entre os lotes; 7 testes novos do servidor e 1 do site |

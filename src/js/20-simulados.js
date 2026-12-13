@@ -21,6 +21,10 @@
     simSaveT = setTimeout(async () => { if (SIM.atual) await salvarSim(SIM.atual); SIM.sujo = false; }, 800);
   }
 
+  const MODO_TXT = {
+    real: 'Modo padrão: como na prova, sem gabarito durante a resolução. Ao entregar, você vê nota, tempo, desempenho por banco e por tema e a correção comentada.',
+    estudo: 'Modo tutor: assim que você marca, aparecem o gabarito e o comentário da questão. As estatísticas completas saem no fim.',
+  };
   function cfgPadrao() { return { bancos: new Set(bancosLista().map((b) => b.id)), temasOff: {}, n: 30, fonte: 'todas', dist: 'prop', tempo: 2, estilo: 'real' }; }
   function poolDe(b, cfg) {
     const off = cfg.temasOff[b.id] || new Set();
@@ -50,9 +54,9 @@
     return { pools, N, disp, quota };
   }
 
-  function criarSim(cfg, itensFixos, segPorQuestao, estiloFixo) {
+  function criarSim(cfg, itensFixos, segPorQuestao, estiloFixo, extra) {
     let itens;
-    if (itensFixos) itens = shuffle([...itensFixos]);
+    if (itensFixos) itens = extra?.manterOrdem ? [...itensFixos] : shuffle([...itensFixos]);
     else {
       const pl = planejar(cfg);
       itens = shuffle(pl.pools.flatMap((x) => shuffle([...x.pool]).slice(0, pl.quota.get(x.b.id)).map((q) => ({ b: x.b.id, n: q.n }))));
@@ -68,6 +72,7 @@
       status: 'andamento', fim: null, acertos: 0, total: itens.length,
       estilo: (estiloFixo || cfg.estilo) === 'estudo' ? 'estudo' : 'real', reveladas: [],
     };
+    if (extra) { const { manterOrdem, ...resto } = extra; Object.assign(sim, resto); }
     SIM.atual = sim; SIM.modo = 'prova'; SIM.idx = 0; SIM.armed = false;
     salvarSim(sim);
     if (S.view !== 'simulados') go('simulados'); else renderSim();
@@ -104,7 +109,9 @@
   const simEstudo = (sim) => !!sim && sim.estilo === 'estudo';
   const simRevelada = (sim, i) => simEstudo(sim) && (sim.reveladas || []).includes(i);
   function simVerResposta() { const sim = SIM.atual; if (!simEstudo(sim) || simRevelada(sim, SIM.idx)) return; sim.reveladas = sim.reveladas || []; sim.reveladas.push(SIM.idx); salvarSimDepois(); renderSim(); }
-  function simMarcar(L) { const sim = SIM.atual; if (!sim || simRevelada(sim, SIM.idx)) return; const c = simCortes(); if (c.includes(L)) c.splice(c.indexOf(L), 1); sim.marcadas[SIM.idx] = L; salvarSimDepois(); renderSim(); }
+  function simMarcar(L) { const sim = SIM.atual; if (!sim || simRevelada(sim, SIM.idx)) return; const c = simCortes(); if (c.includes(L)) c.splice(c.indexOf(L), 1); sim.marcadas[SIM.idx] = L;
+    if (simEstudo(sim)) { sim.reveladas = sim.reveladas || []; sim.reveladas.push(SIM.idx); } // v70: modo tutor mostra gabarito e comentário logo após responder
+    salvarSimDepois(); renderSim(); }
   function simCortar(L) { const sim = SIM.atual; if (!sim || simRevelada(sim, SIM.idx)) return; const c = simCortes(); if (c.includes(L)) c.splice(c.indexOf(L), 1); else { c.push(L); if (sim.marcadas[SIM.idx] === L) delete sim.marcadas[SIM.idx]; } salvarSimDepois(); renderSim(); }
   function simIr(j) { const sim = SIM.atual; if (!sim || j < 0 || j >= sim.itens.length) return; SIM.idx = j; renderSim(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
   function simConf(c) { const sim = SIM.atual; if (!sim || !sim.marcadas[SIM.idx]) return; sim.confs = sim.confs || {}; if (sim.confs[SIM.idx] === c) delete sim.confs[SIM.idx]; else sim.confs[SIM.idx] = c; salvarSimDepois(); renderSim(); }
@@ -141,6 +148,7 @@
     const v = $('#v-simulados');
     setTimeout(estadoCorpo, 0);
     if (!S.bancos.length) return;
+    if (SIM.modo !== 'resultado') delete v.dataset.res;
     if (SIM.modo === 'prova' && SIM.atual) return renderProva(v);
     if (SIM.modo === 'resultado' && SIM.lista.get(SIM.ver)) return renderResultado(v, SIM.lista.get(SIM.ver));
     SIM.modo = 'montar'; renderMontar(v);
@@ -193,8 +201,8 @@
     const fDist = sel.length > 1 ? el('div', { class: 'field' }, el('span', { class: 'eyebrow', text: 'Divisão entre bancos' }),
       segBtns([['prop', 'Proporcional'], ['igual', 'Igual']], cfg.dist, (x) => (cfg.dist = x), 'two', upd)) : null;
     const fModo = el('div', { class: 'field' }, el('span', { class: 'eyebrow', text: 'Modo' }),
-      segBtns([['real', 'Simulado real'], ['estudo', 'Estudo']], cfg.estilo || 'real', (x) => { cfg.estilo = x; if (x === 'estudo' && cfg.tempo) cfg.tempo = 0; else if (x === 'real' && !cfg.tempo) cfg.tempo = 2; }, 'two', upd),
-      el('p', { class: 'hint', style: 'margin:6px 0 0', text: cfg.estilo === 'estudo' ? 'Você marca e clica em "Ver resposta" para ver o gabarito e o comentário de cada questão. As estatísticas completas saem no fim.' : 'Como na prova: nada de gabarito durante a resolução. Ao entregar, você vê nota, tempo, desempenho por banco e por tema e a correção comentada.' }));
+      segBtns([['real', 'Modo padrão'], ['estudo', 'Modo tutor']], cfg.estilo || 'real', (x) => { cfg.estilo = x; if (x === 'estudo' && cfg.tempo) cfg.tempo = 0; else if (x === 'real' && !cfg.tempo) cfg.tempo = 2; }, 'two', upd),
+      el('p', { class: 'hint', style: 'margin:6px 0 0', text: cfg.estilo === 'estudo' ? MODO_TXT.estudo : MODO_TXT.real }));
     const fTempo = el('div', { class: 'field' }, el('span', { class: 'eyebrow', text: 'Tempo por questão' }),
       segBtns([[0, 'Livre'], [1.5, '1,5 min'], [2, '2 min'], [3, '3 min']], cfg.tempo, (x) => (cfg.tempo = x), 'four', upd));
 
@@ -203,20 +211,20 @@
       el('span', {}, el('b', { text: `${pl.N} questões` }), cfg.tempo ? ` · ${fmtMin(pl.N * cfg.tempo * 60)} de prova` : ' · sem limite de tempo'),
       partes.length ? el('span', { text: partes.join(' + ') }) : null,
       pl.N < cfg.n ? el('span', { class: 'warnline', text: sel.length ? `Só há ${pl.disp} questões com esses filtros.` : 'Escolha pelo menos um banco.' }) : null);
-    const iniciar = el('button', { class: 'btn primary', id: 'sim-iniciar', disabled: !pl.N, onclick: () => criarSim(cfg), text: cfg.estilo === 'estudo' ? 'Iniciar no modo estudo' : 'Iniciar simulado real' });
+    const iniciar = el('button', { class: 'btn primary', id: 'sim-iniciar', disabled: !pl.N, onclick: () => criarSim(cfg), text: cfg.estilo === 'estudo' ? 'Iniciar no modo tutor' : 'Iniciar no modo padrão' });
 
     const form = el('div', { class: 'card form' }, el('h2', { text: 'Novo simulado' }),
-      el('p', { class: 'hint', text: 'Misture bancos e temas e escolha o modo: prova real ou estudo com resposta comentada.' }),
+      el('p', { class: 'hint', text: 'Misture bancos e temas e escolha o modo: padrão, como na prova, ou tutor, com gabarito e comentário a cada questão.' }),
       fModo, fBancos, fTemas, fQtd, fFonte, fDist, fTempo, plano, el('div', { class: 'actions' }, iniciar));
 
     const todos = [...SIM.lista.values()].sort(byCriadoDesc);
-    const andamento = todos.filter((s) => s.status === 'andamento');
+    const andamento = todos.filter((s) => s.status === 'andamento' && s.id !== simDiaId()); // o de hoje fica no cartão próprio
     const feitos = todos.filter((s) => s.status === 'entregue');
     const lado = el('div', { style: 'display:grid;gap:16px;min-width:0' });
     if (andamento.length) lado.append(el('div', { class: 'card' }, el('h2', { text: 'Em andamento' }), el('div', { class: 'hist' }, andamento.map((s) => {
       const r = Object.keys(s.marcadas || {}).length;
       return el('button', { class: 'hrow', onclick: () => continuarSim(s) },
-        el('span', { class: 'pill', text: s.estilo === 'estudo' ? 'Estudo' : 'Pausado' }),
+        el('span', { class: 'pill', text: s.estilo === 'estudo' ? 'Tutor' : 'Pausado' }),
         el('span', {}, s.titulo, el('small', { text: `${r} de ${s.itens.length} respondidas · ${fmtData(s.criado)}${s.limiteSeg ? ` · resta ${fmtT(s.limiteSeg - (s.gastoSeg || 0))}` : ''}` })),
         el('span', { class: 'btn primary', text: 'Continuar' }));
     }))));
@@ -225,12 +233,13 @@
         const p = pct(s.acertos, s.total);
         return el('button', { class: 'hrow', onclick: () => { SIM.ver = s.id; SIM.modo = 'resultado'; SIM.filtro = 'todas'; renderSim(); window.scrollTo({ top: 0 }); } },
           el('span', { class: 'score', style: `color:var(--${p >= 70 ? 'ok' : p >= 50 ? 'pearl' : 'bad'})`, text: `${p}%` }),
-          el('span', {}, s.titulo, el('small', { text: `${s.estilo === 'estudo' ? 'Estudo · ' : ''}${s.acertos}/${s.total} · ${fmtData(s.criado)} · ${fmtT(s.gastoSeg || 0)}` })),
+          el('span', {}, s.titulo, el('small', { text: `${s.estilo === 'estudo' ? 'Tutor · ' : ''}${s.acertos}/${s.total} · ${fmtData(s.criado)} · ${fmtT(s.gastoSeg || 0)}` })),
           el('span', { class: 'kbd', text: 'Ver' }));
       })) : el('p', { style: 'margin:0;color:var(--ink-3);font-size:14px', text: 'Seus simulados entregues aparecem aqui, com nota e correção.' })));
 
     v.replaceChildren(
       el('div', { class: 'hello' }, el('span', { class: 'eyebrow', text: 'Simulados' }), el('h1', { text: 'Monte uma prova com questões de todos os seus bancos.' })),
+      cartaoSimDia(),
       el('div', { class: 'sim' }, form, lado));
   }
 
@@ -250,7 +259,7 @@
       SIM.armed = false; entregar(false);
     });
     const head = el('div', { class: 'examhead' },
-      el('div', {}, el('span', { class: 'eyebrow', text: simEstudo(sim) ? 'Simulado · modo estudo' : 'Simulado real em andamento' }), el('h1', { text: sim.titulo })),
+      el('div', {}, el('span', { class: 'eyebrow', text: simEstudo(sim) ? 'Simulado · modo tutor' : 'Simulado · modo padrão' }), el('h1', { text: sim.titulo })),
       el('span', { class: 'meta num', text: `${resp}/${N} respondidas` }),
       el('span', { class: 'timer', id: 'sim-timer' }),
       el('button', { class: 'btn', onclick: () => { salvarSim(sim); SIM.atual = null; SIM.modo = 'montar'; renderSim(); toast('Simulado pausado. O cronômetro parou.'); }, text: 'Pausar' }),
@@ -273,14 +282,14 @@
         altComCorte(altEl({ class: 'alt' + (L === marcada ? ' sel' : ''), role: 'radio', 'aria-checked': String(L === marcada), onclick: () => simMarcar(L) },
           el('span', { class: 'L', text: L }), el('span', { class: 'T', 'data-hl': 'alt-' + L, text: q.alternativas[L] })), L, cortadas.includes(L), () => simCortar(L)))));
       if (simEstudo(sim) && !revelada) body.append(el('div', { class: 'simver' },
-        el('button', { class: 'btn' + (marcada ? ' primary' : ''), id: 'sim-ver', onclick: simVerResposta, title: 'Atalho: V', text: 'Ver resposta' }),
-        el('span', { class: 'sub', text: marcada ? 'Depois de ver, a resposta fica travada.' : 'Marque uma alternativa ou veja direto (conta como em branco).' })));
+        el('button', { class: 'btn' + (marcada ? ' primary' : ''), id: 'sim-ver', onclick: simVerResposta, title: 'Atalho: V', text: 'Ver resposta sem marcar' }),
+        el('span', { class: 'sub', text: 'Ao marcar, o gabarito e o comentário aparecem logo abaixo. Ver sem marcar conta como em branco.' })));
       if (revelada) {
         const ok = marcada === q.gabarito;
         body.append(el('p', { class: 'simveredito ' + (ok ? 'ok' : 'bad'), text: !marcada ? `Em branco. Gabarito: ${q.gabarito}.` : ok ? `Você acertou: ${q.gabarito}.` : `Você marcou ${marcada}. Gabarito: ${q.gabarito}.` }));
         body.append(buildExpl(q, marcada, b.id, !ok));
       }
-      if (marcada && !revelada) {
+      if (marcada && (!revelada || simEstudo(sim))) {
         const cf = (sim.confs || {})[i];
         body.append(el('div', { class: 'confbar simconf', role: 'group', 'aria-label': 'Quanta certeza você tem nesta resposta?' },
           el('span', { class: 'eyebrow', text: 'Sua certeza' }),
@@ -332,13 +341,19 @@
     }
     const temas = [...porTema].sort((a, b) => pct(a[1].a, a[1].t) - pct(b[1].a, b[1].t));
     const filtradas = linhas.filter((x) => SIM.filtro === 'todas' || (SIM.filtro === 'erradas' && !x.ok));
+    // v70: a tela é refeita quando chegam dados (ex.: as respostas gravadas logo após a entrega); as questões abertas continuam abertas
+    if (!SIM.resAbertos || SIM.resAbertos.id !== sim.id) SIM.resAbertos = { id: sim.id, set: new Set() };
+    const abertas = SIM.resAbertos.set;
+    const corpo = (x) => el('div', { class: 'rbody', 'data-hlq': key(x.b.id, x.q.n) }, el('p', { class: 'enun', 'data-hl': 'enun', text: x.q.enunciado }), altsRevisao(x.q, x.m), buildExpl(x.q, x.m, x.b.id, !x.ok));
     const lista = el('div', { class: 'rlist' }, filtradas.map((x) => {
-      const d = el('details', { class: 'rrow ' + (x.ok ? 'ok' : x.m ? 'bad' : 'blank') },
+      const d = el('details', { class: 'rrow ' + (x.ok ? 'ok' : x.m ? 'bad' : 'blank'), 'data-i': String(x.i) },
         el('summary', {}, el('span', { class: 'num', text: x.i + 1 }),
           el('span', {}, subDe(x.q) || temaDe(x.q), el('small', {}, bdot(x.b.id), `${temaDe(x.q)} · ${x.b.titulo} · Q${x.it.n}`, x.q.nivel ? ' · ' : null, x.q.nivel ? el('span', { class: 'qnivel', 'data-n': x.q.nivel, title: x.q.perfil ? `Estilo de banca: ${x.q.perfil}` : null, text: x.q.nivel }) : null)),
           el('span', { class: 'res', text: (x.m ? `${x.m} → ${x.q.gabarito}` : `branco → ${x.q.gabarito}`) + (x.c ? ` · ${CONF_NOME[x.c]}` : '') })));
+      if (abertas.has(x.i)) { d.open = true; d.append(corpo(x)); }
       d.addEventListener('toggle', () => {
-        if (d.open && !d.querySelector('.rbody')) { d.append(el('div', { class: 'rbody', 'data-hlq': key(x.b.id, x.q.n) }, el('p', { class: 'enun', 'data-hl': 'enun', text: x.q.enunciado }), altsRevisao(x.q, x.m), buildExpl(x.q, x.m, x.b.id, !x.ok))); HL.pintar(d); }
+        if (d.open) abertas.add(x.i); else abertas.delete(x.i);
+        if (d.open && !d.querySelector('.rbody')) { d.append(corpo(x)); HL.pintar(d); }
       }, { once: false });
       return d;
     }));
@@ -350,12 +365,13 @@
       if (S.db) { try { await S.db.doc('simulados/' + sim.id).delete(); } catch (e) { registrarErro('apagar simulados', e, false); } } else saveSimLocal();
       SIM.modo = 'montar'; renderSim(); toast('Simulado excluído. As estatísticas dos bancos não mudam.');
     });
+    const yAntes = window.scrollY; const mesmaTela = v.dataset.res === sim.id; v.dataset.res = sim.id;
     v.replaceChildren(
       el('div', { class: 'stats-head' },
-        el('div', {}, el('span', { class: 'eyebrow', text: `Resultado${sim.estilo === 'estudo' ? ' · modo estudo' : ' · simulado real'} · ${fmtData(sim.criado)}` }), el('h1', { text: sim.titulo })),
+        el('div', {}, el('span', { class: 'eyebrow', text: `Resultado${sim.estilo === 'estudo' ? ' · modo tutor' : ' · modo padrão'} · ${fmtData(sim.criado)}` }), el('h1', { text: sim.titulo })),
         el('div', { class: 'actions' },
           el('button', { class: 'btn', onclick: () => { SIM.modo = 'montar'; renderSim(); }, text: '← Simulados' }),
-          refazer.length ? el('button', { class: 'btn', onclick: () => criarSim(SIM.cfg || cfgPadrao(), refazer, sim.limiteSeg ? sim.limiteSeg / N : 0, sim.estilo), text: `Refazer erradas e em branco (${refazer.length})` }) : null,
+          refazer.length ? botaoRefazer(refazer, sim, N) : null,
           el('button', { class: 'btn primary', onclick: () => { SIM.modo = 'montar'; renderSim(); }, text: 'Novo simulado' }))),
       el('div', { class: 'kpis' },
         kpi(`${p}%`, 'Nota', `${ac} de ${N} questões`),
@@ -370,4 +386,16 @@
           porBanco.size > 1 ? el('div', { class: 'card' }, el('h2', { text: 'Por banco' }), el('div', { style: 'display:grid;gap:14px' }, [...porBanco].map(([n, o]) => barra(n, o.a, o.t)))) : null,
           el('div', { class: 'card' }, el('h2', { text: 'Por tema' }), el('p', { class: 'hint', text: 'Do pior para o melhor desempenho neste simulado.' }), el('div', { style: 'display:grid;gap:14px' }, temas.map(([n, o]) => barra(n, o.a, o.t)))))),
       el('div', { class: 'danger' }, del, el('span', { text: 'As respostas já contaram nas estatísticas de cada banco.' })));
+    if (abertas.size) HL.pintar(lista);
+    if (mesmaTela && window.scrollY !== yAntes) window.scrollTo({ top: yAntes });
+  }
+  // refazer erradas: escolher o modo antes de começar
+  function botaoRefazer(itens, sim, N) {
+    const seg = sim.limiteSeg ? sim.limiteSeg / N : 120;
+    const box = el('span', { class: 'refazer-modo' });
+    const b = el('button', { class: 'btn', id: 'sim-refazer', text: `Refazer erradas e em branco (${itens.length})` });
+    b.addEventListener('click', () => box.replaceChildren(el('span', { class: 'sub', text: 'Modo:' }),
+      el('button', { class: 'btn', onclick: () => criarSim(SIM.cfg || cfgPadrao(), itens, seg, 'real'), text: 'Padrão' }),
+      el('button', { class: 'btn', onclick: () => criarSim(SIM.cfg || cfgPadrao(), itens, 0, 'estudo'), text: 'Tutor' })));
+    box.append(b); return box;
   }

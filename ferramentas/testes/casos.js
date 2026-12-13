@@ -114,6 +114,72 @@ window.__casos = async (T) => {
     });
   }
 
+
+  // ---------- v69: simulado do dia ----------
+  const bRev = T.bancosLista();
+  await t('Simulado do dia tem 5 questões de cada banco revisado, sem repetir', () => {
+    const it = T.itensSimDia(H);
+    igual(it.length, bRev.length * 5, 'total:');
+    for (const bb of bRev) igual(it.filter((x) => x.b === bb.id).length, 5, bb.id + ':');
+    igual(new Set(it.map((x) => x.b + '#' + x.n)).size, it.length, 'repetidas:');
+    ok(it.every((x) => x.b !== 'iamspe' && !T.S.gerados.some((g) => g.id === x.b)), 'entrou Engenharia Reversa ou Quiz de PDF');
+    ok(it.every((x) => bRev.find((bb) => bb.id === x.b).porN.get(x.n)), 'questão inexistente');
+  });
+  await t('Simulado do dia é o mesmo o dia todo e muda no dia seguinte', () => {
+    igual(T.itensSimDia(H), T.itensSimDia(H));
+    ok(JSON.stringify(T.itensSimDia(H)) !== JSON.stringify(T.itensSimDia('2026-12-14')), 'igual ao de amanhã');
+  });
+  await t('Abrir o simulado do dia cria um só, e reabrir continua o mesmo', async () => {
+    T.SIM.lista.delete(T.simDiaId(H)); T.SIM.atual = null;
+    T.abrirSimDia('real');
+    const s = T.SIM.atual;
+    igual([s.id, s.doDia, s.estilo, s.limiteSeg, s.itens], [T.simDiaId(H), true, 'real', bRev.length * 5 * 120, T.itensSimDia(H)]);
+    const alt = document.querySelector('#v-simulados .alts .alt'); alt.click(); const L0 = T.SIM.atual.marcadas[0];
+    ok(L0, 'não marcou a alternativa');
+    [...document.querySelectorAll('#v-simulados .examhead button')].find((x) => x.textContent === 'Pausar').click();
+    await new Promise((r) => setTimeout(r, 50));
+    T.go('inicio'); T.renderInicio();
+    const btn = document.querySelector('#sd-abrir-ini');
+    ok(btn && btn.textContent === 'Continuar', 'botão na tela inicial: ' + btn?.textContent);
+    ok(/1 de \d+ respondidas/.test(btn.closest('.sd-ini').textContent), 'faixa: ' + btn.closest('.sd-ini').textContent);
+    T.abrirSimDia('real');
+    igual([T.SIM.atual.id, T.SIM.atual.marcadas[0], [...T.SIM.lista.keys()].filter((k) => k.startsWith('sim-dia-')).length], [T.simDiaId(H), L0, 1]);
+    ok(document.querySelector('#v-simulados .examhead'), 'não abriu a prova');
+    T.SIM.atual = null; T.SIM.modo = 'montar'; T.SIM.lista.delete(T.simDiaId(H)); T.go('inicio');
+  });
+
+
+  // ---------- v70: modo tutor e correção que não fecha sozinha ----------
+  await t('Modo tutor: ao marcar, o gabarito e o comentário aparecem na hora', async () => {
+    T.SIM.lista.delete(T.simDiaId(H)); T.SIM.atual = null;
+    T.abrirSimDia('estudo');
+    igual(T.SIM.atual.estilo, 'estudo');
+    document.querySelector('#v-simulados .alts .alt').click();
+    ok(T.SIM.atual.reveladas.includes(0), 'não revelou');
+    ok(document.querySelector('#v-simulados .simveredito'), 'sem veredito');
+    ok(document.querySelector('#v-simulados .alts .alt.right'), 'sem gabarito marcado');
+    ok(document.querySelector('#v-simulados .simconf'), 'sem botões de certeza no tutor');
+    T.SIM.atual = null; T.SIM.modo = 'montar'; T.SIM.lista.delete(T.simDiaId(H)); T.go('inicio');
+  });
+  await t('Modo padrão: ao marcar, o gabarito não aparece', async () => {
+    T.abrirSimDia('real');
+    document.querySelector('#v-simulados .alts .alt').click();
+    ok(!document.querySelector('#v-simulados .simveredito') && !document.querySelector('#v-simulados .alt.right'), 'mostrou o gabarito');
+  });
+  await t('Correção do simulado: questão aberta continua aberta quando a tela se atualiza', async () => {
+    [...document.querySelectorAll('#v-simulados .examhead button')].find((x) => x.id === 'sim-entregar').click();
+    document.querySelector('#sim-entregar').click();
+    await new Promise((r) => setTimeout(r, 300));
+    const row = document.querySelector('#v-simulados .rrow'); ok(row, 'sem lista de correção');
+    row.querySelector('summary').click(); await new Promise((r) => setTimeout(r, 50));
+    ok(row.open && row.querySelector('.rbody'), 'não abriu');
+    T.renderAll(); await new Promise((r) => setTimeout(r, 50)); // o mesmo que acontece quando chegam dados novos
+    const row2 = document.querySelector('#v-simulados .rrow');
+    ok(row2 !== row, 'a tela não foi refeita no teste');
+    ok(row2.open && row2.querySelector('.rbody .enun'), 'fechou depois de refazer a tela');
+    T.SIM.modo = 'montar'; T.SIM.lista.delete(T.simDiaId(H)); T.go('inicio');
+  });
+
   // ---------- erros visíveis ----------
   await t('Falha ao salvar fica registrada e aparece na tela', () => {
     T.registrarErro('salvar teste', { code: 'unavailable' }, true);
