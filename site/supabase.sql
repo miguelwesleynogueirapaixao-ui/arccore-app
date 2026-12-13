@@ -34,3 +34,27 @@ drop policy if exists "arccore apaga" on storage.objects;
 create policy "arccore apaga" on storage.objects
   for delete to authenticated
   using (bucket_id = 'arquivos' and owner_id = (select auth.uid())::text);
+
+-- ---------------------------------------------------------------------------------------------
+-- Parte 2 (venda de acesso): quem pode usar o app. Uma linha por e-mail comprador.
+-- ativo=false bloqueia; validade vencida bloqueia; papel 'admin' é o dono.
+-- Cada pessoa logada só enxerga a própria linha. Ninguém grava por aqui: quem grava é o dono
+-- (Table Editor) ou, depois, a integração com a plataforma de pagamento (chave secreta no servidor).
+create table if not exists public.acessos (
+  email      text primary key check (email = lower(email)),
+  ativo      boolean not null default true,
+  papel      text not null default 'aluno',
+  plano      text,
+  validade   timestamptz,
+  origem     text,
+  criado     timestamptz not null default now(),
+  atualizado timestamptz not null default now()
+);
+alter table public.acessos enable row level security;
+drop policy if exists "ve o proprio acesso" on public.acessos;
+create policy "ve o proprio acesso" on public.acessos
+  for select to authenticated
+  using (email = lower((select auth.jwt() ->> 'email')));
+-- Troque pelo e-mail do dono antes de rodar:
+-- insert into public.acessos (email, papel, origem) values (lower('SEU_EMAIL_AQUI'), 'admin', 'dono')
+-- on conflict (email) do update set ativo = true, papel = 'admin';

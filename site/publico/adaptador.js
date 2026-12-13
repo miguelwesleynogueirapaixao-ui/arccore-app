@@ -14,12 +14,10 @@
   let usuario = null;
 
   // ---------------- login ----------------
-  const corpoPronto = () => new Promise((ok) => (document.body ? ok() : document.addEventListener('DOMContentLoaded', () => ok(), { once: true })));
-  async function telaLogin() {
-    await corpoPronto();
-    return new Promise((resolve) => {
-      const css = document.createElement('style');
-      css.textContent = `#arc-login{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:var(--bg,#f6f7f5);font-family:'IBM Plex Sans',system-ui,sans-serif;padding:20px}
+  function estiloLogin() {
+    let css = document.getElementById('arc-login-css'); if (css) return css;
+    css = document.createElement('style'); css.id = 'arc-login-css';
+    css.textContent = `#arc-login{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:var(--bg,#f6f7f5);font-family:'IBM Plex Sans',system-ui,sans-serif;padding:20px}
 #arc-login form{width:100%;max-width:360px;background:var(--card,#fff);border:1px solid var(--line,#dfe3df);border-radius:16px;padding:28px;box-shadow:0 10px 40px rgba(0,0,0,.08);color:var(--ink,#1b2420)}
 #arc-login h1{font-size:22px;margin:0 0 4px}#arc-login p{margin:0 0 18px;color:var(--ink-2,#5b6660);font-size:14px}
 #arc-login label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
@@ -27,21 +25,34 @@
 #arc-login button{width:100%;margin-top:18px;padding:12px;border:0;border-radius:999px;background:var(--accent,#1f7a5a);color:#fff;font-size:15px;font-weight:600;cursor:pointer}
 #arc-login button.sec{background:transparent;color:var(--accent,#1f7a5a);margin-top:8px}
 #arc-login .msg{min-height:20px;margin-top:12px;font-size:13px;color:var(--bad,#b3261e)}#arc-login .msg.ok{color:var(--accent,#1f7a5a)}`;
+    document.head.append(css); return css;
+  }
+  const corpoPronto = () => new Promise((ok) => (document.body ? ok() : document.addEventListener('DOMContentLoaded', () => ok(), { once: true })));
+  async function telaLogin() {
+    await corpoPronto();
+    return new Promise((resolve) => {
+      const css = estiloLogin();
       const box = document.createElement('div'); box.id = 'arc-login';
       box.innerHTML = `<form><h1>ARCCORE R+</h1><p>Entre para ver o seu progresso.</p>
 <label for="arc-email">E-mail</label><input id="arc-email" type="email" autocomplete="email" required>
 <label for="arc-senha">Senha</label><input id="arc-senha" type="password" autocomplete="current-password" minlength="8" required>
-<button type="submit">Entrar</button><button type="button" class="sec" id="arc-criar">Primeiro acesso: criar conta</button>
+<button type="submit">Entrar</button><button type="button" class="sec" id="arc-criar">Primeiro acesso: criar conta</button><button type="button" class="sec" id="arc-esqueci">Esqueci minha senha</button>
 <div class="msg" id="arc-msg"></div></form>`;
-      document.head.append(css); document.body.append(box);
+      document.body.append(box);
       const msg = (t, ok) => { const m = box.querySelector('#arc-msg'); m.textContent = t; m.className = 'msg' + (ok ? ' ok' : ''); };
       const dados = () => ({ email: box.querySelector('#arc-email').value.trim(), password: box.querySelector('#arc-senha').value });
-      const fim = (s) => { box.remove(); css.remove(); resolve(s); };
+      const fim = (s) => { box.remove(); resolve(s); };
       box.querySelector('form').onsubmit = async (e) => {
         e.preventDefault(); msg('Entrando…', true);
         const { data, error } = await sb.auth.signInWithPassword(dados());
         if (error) return msg(/confirm/i.test(error.message) ? 'Confirme o e-mail antes: abra o link que o Supabase enviou.' : 'E-mail ou senha não conferem.');
         fim(data.session);
+      };
+      box.querySelector('#arc-esqueci').onclick = async () => {
+        const email = dados().email; if (!email) return msg('Escreva o seu e-mail primeiro.');
+        msg('Enviando…', true);
+        const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: location.origin });
+        msg(error ? 'Não deu para enviar: ' + error.message : 'Se o e-mail tiver conta, chegou um link para criar uma senha nova.', !error);
       };
       box.querySelector('#arc-criar').onclick = async () => {
         const d = dados(); if (!d.email || d.password.length < 8) return msg('Escreva o e-mail e uma senha com pelo menos 8 caracteres.');
@@ -53,14 +64,69 @@
       };
     });
   }
+  // Acesso pago: a tabela "acessos" diz quem pode usar (linha com o e-mail, ativo e dentro da validade).
+  async function acessoAtivo() {
+    const { data, error } = await sb.from('acessos').select('ativo,validade,papel,plano').maybeSingle();
+    if (error) { console.warn('[ARCCORE] acesso', error); return null; }
+    if (!data || data.ativo === false || (data.validade && new Date(data.validade) <= new Date())) return null;
+    return data;
+  }
+  async function telaSemAcesso(email) {
+    await corpoPronto();
+    return new Promise((resolve) => {
+      estiloLogin(); const box = document.createElement('div'); box.id = 'arc-login';
+      const compra = CFG.compra ? `<button type="button" id="arc-comprar">Comprar acesso</button>` : '';
+      box.innerHTML = `<form><h1>Acesso não ativo</h1><p>A conta <b></b> ainda não tem acesso ao ARCCORE. Se você já comprou, use o mesmo e-mail da compra; a liberação pode levar alguns minutos.</p>
+${compra}<button type="button" class="sec" id="arc-verificar">Já comprei: verificar de novo</button><button type="button" class="sec" id="arc-sair">Sair e entrar com outro e-mail</button>
+<div class="msg" id="arc-msg"></div></form>`;
+      box.querySelector('b').textContent = email;
+      document.body.append(box);
+      if (CFG.compra) box.querySelector('#arc-comprar').onclick = () => { location.href = CFG.compra; };
+      box.querySelector('#arc-sair').onclick = () => window.ARCCORE_SAIR();
+      box.querySelector('#arc-verificar').onclick = async () => {
+        const m = box.querySelector('#arc-msg'); m.className = 'msg ok'; m.textContent = 'Verificando…';
+        const a = await acessoAtivo();
+        if (a) { box.remove(); resolve(a); } else { m.className = 'msg'; m.textContent = 'Ainda não encontramos o acesso para este e-mail.'; }
+      };
+    });
+  }
+  // Quem abriu o link de "Esqueci minha senha" chega aqui já logado: pede a senha nova.
+  sb.auth.onAuthStateChange((evento) => {
+    if (evento !== 'PASSWORD_RECOVERY') return;
+    corpoPronto().then(() => {
+      estiloLogin(); const box = document.createElement('div'); box.id = 'arc-login'; box.style.zIndex = 100000;
+      box.innerHTML = `<form><h1>Senha nova</h1><p>Escolha a nova senha (mínimo 8 caracteres).</p>
+<label for="arc-nova">Senha nova</label><input id="arc-nova" type="password" autocomplete="new-password" minlength="8" required>
+<button type="submit">Salvar senha</button><div class="msg" id="arc-msg"></div></form>`;
+      document.body.append(box);
+      box.querySelector('form').onsubmit = async (e) => {
+        e.preventDefault(); const m = box.querySelector('#arc-msg');
+        const { error } = await sb.auth.updateUser({ password: box.querySelector('#arc-nova').value });
+        if (error) { m.className = 'msg'; m.textContent = 'Não deu: ' + error.message; return; }
+        box.remove();
+      };
+    });
+  });
+  let acesso = null;
   const pronto = (async () => {
     const { data } = await sb.auth.getSession();
     const s = data.session || await telaLogin();
     usuario = s.user;
+    acesso = await acessoAtivo() || await telaSemAcesso(usuario.email);
     return s;
   })();
+  window.ARCCORE_ACESSO = () => acesso;
   async function token() { const { data } = await sb.auth.getSession(); return data.session?.access_token; }
   window.ARCCORE_SAIR = async () => { await sb.auth.signOut(); location.reload(); };
+
+  // ---------------- questões e apostilas: só com login e acesso ativo ----------------
+  const fetchOriginal = window.fetch.bind(window);
+  window.fetch = async (entrada, opcoes) => {
+    let u; try { u = new URL(typeof entrada === 'string' ? entrada : entrada.url, location.href); } catch { return fetchOriginal(entrada, opcoes); }
+    if (u.origin !== location.origin || !/^\/(bancos|apostilas)\//.test(u.pathname)) return fetchOriginal(entrada, opcoes);
+    await pronto;
+    return fetchOriginal('/api/banco?p=' + encodeURIComponent(u.pathname.slice(1)), { signal: opcoes?.signal, headers: { authorization: 'Bearer ' + await token() } });
+  };
 
   // ---------------- banco de dados (imita a API do db do artifact) ----------------
   const cache = new Map();      // coleção -> Promise<Map(id -> dados)>
