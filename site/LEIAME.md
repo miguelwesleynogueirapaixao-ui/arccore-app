@@ -22,7 +22,11 @@ troca o que o Claude oferecia por serviços próprios.
 - Webhook da Hotmart (versão 2) → `https://<site>/api/hotmart`. Confere o hottok.
 - Produto de acesso: compra aprovada dá 12 meses (soma ao que faltava); reembolso ou chargeback bloqueia.
 - Produtos de créditos: cada aprovação soma a quantidade; estorno tira o que sobrou. Tudo registrado em `vendas` e `movimentos`.
-- Aluno: IA só na Engenharia Reversa. A 1ª etapa gasta 1 crédito (volta se falhar); as etapas seguintes valem por 6 h (até 8).
+- Aluno: IA só na Engenharia Reversa e no Quiz de PDF, por créditos.
+  - Engenharia Reversa: a 1ª etapa gasta 1 crédito (volta se falhar); as etapas seguintes valem por 6 h (até 8).
+  - Quiz de PDF: 1 crédito vira 10 questões (cada lote conta no mínimo 3; lote que falha devolve as questões). A sobra fica guardada (movimentos `quiz`, `qz-N`, `qz+N`).
+  - O texto do PDF vai para o cache da Anthropic entre os lotes (mais barato).
+  - `GET /api/ia` devolve o saldo do aluno ({creditos, questoes}).
 - Dono (`papel = admin`): tudo liberado, sem crédito.
 
 ## Arquivos

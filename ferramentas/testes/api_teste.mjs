@@ -7,7 +7,7 @@ const db = {
     ['d@x.com', { email: 'd@x.com', ativo: false }], ['dono@x.com', { email: 'dono@x.com', ativo: true, papel: 'admin' }]]),
   creditos: new Map(), movimentos: [], vendas: [],
 };
-let ultimoModelo = null;
+let ultimoModelo = null, ultimoConteudo = null;
 function mover({ p_email, p_delta, p_motivo, p_transacao }) {
   if (p_transacao && db.movimentos.some((m) => m.transacao === p_transacao && m.motivo === p_motivo)) return null;
   const atual = db.creditos.get(p_email) ?? 0;
@@ -22,7 +22,7 @@ const srv = http.createServer((q, r) => {
     const b = corpo ? JSON.parse(corpo) : {}; const j = (st, o) => { r.writeHead(st, { 'content-type': 'application/json' }); r.end(JSON.stringify(o)); };
     if (q.url.startsWith('/v1/messages')) { // Anthropic falsa
       ultimoModelo = b.model;
-      const txt = JSON.stringify(b.messages[0].content);
+      const txt = JSON.stringify(b.messages[0].content); ultimoConteudo = b.messages[0].content;
       if (txt.includes('FALHE')) return j(500, { type: 'error', error: { type: 'api_error', message: 'falhou' } });
       r.writeHead(200, { 'content-type': 'text/event-stream' });
       const ev = (t, d) => r.write(`event: ${t}\ndata: ${JSON.stringify(d)}\n\n`);
@@ -56,6 +56,7 @@ const srv = http.createServer((q, r) => {
       if (f.email) l = l.filter((m) => m.email === f.email.replace('eq.', ''));
       if (f.transacao) l = l.filter((m) => m.transacao === f.transacao.replace('eq.', ''));
       if (f.motivo?.startsWith('eq.')) l = l.filter((m) => m.motivo === f.motivo.slice(3));
+      if (f.motivo?.startsWith('like.')) { const pre = f.motivo.slice(5).replace('*', ''); l = l.filter((m) => m.motivo.startsWith(pre)); }
       if (f.motivo?.startsWith('in.')) { const ms = f.motivo.slice(4, -1).split(','); l = l.filter((m) => ms.includes(m.motivo)); }
       if (f.em) l = l.filter((m) => m.em >= f.em.replace('gte.', ''));
       return j(200, l.map((m) => ({ id: 1, motivo: m.motivo })));
@@ -69,7 +70,7 @@ const banco = (await import('../../api/banco.js')).default; const ia = (await im
 const chamar = async (fn, tok, query = {}, body = {}, headers = {}) => {
   const res = { s: 0, h: {}, corpo: '', status(c) { this.s = c; return this; }, json(o) { this.corpo = JSON.stringify(o); }, send(b) { this.corpo = b; },
     setHeader(k, v) { this.h[k] = v; }, writeHead(c) { this.s = c; }, write(x) { this.corpo += x; }, end() {}, on() {} };
-  await fn({ method: 'POST', query, body, headers: { ...(tok ? { authorization: 'Bearer ' + tok } : {}), ...headers } }, res); return res;
+  await fn({ method: body === null ? 'GET' : 'POST', query, body, headers: { ...(tok ? { authorization: 'Bearer ' + tok } : {}), ...headers } }, res); return res;
 };
 const venda = (event, produto, email, transacao, tok = 'segredo') => chamar(hotmart, null, {}, { event, version: '2.0.0', data: { buyer: { email }, product: { id: Number(produto) }, purchase: { transaction: transacao } } }, { 'x-hotmart-hottok': tok });
 const IAM = 'ARCCORE — IAMSPE ENGINE\n\n...';
@@ -102,7 +103,7 @@ await t('Produto não configurado é ignorado e registrado', async () => { const
 
 // ---- IA
 await t('IA sem acesso → 403', async () => (await chamar(ia, 'tok-sem', {}, { prompt: 'x' })).s === 403);
-await t('Aluno: outras gerações (Quiz de PDF etc.) → 403 so_engenharia', async () => { const r = await chamar(ia, 'tok-ativo', {}, { prompt: 'Você é um professor...' }); return r.s === 403 && /so_engenharia/.test(r.corpo); });
+await t('Aluno: outras gerações (Revisão rápida etc.) → 403 so_engenharia', async () => { const r = await chamar(ia, 'tok-ativo', {}, { prompt: 'Você é professor titular de cirurgia e prepara material de REVISÃO RÁPIDA' }); return r.s === 403 && /so_engenharia/.test(r.corpo); });
 await t('Aluno: 1ª etapa da Engenharia Reversa gasta 1 crédito e usa o modelo do aluno', async () => { const r = await chamar(ia, 'tok-ativo', {}, { prompt: IAM + ' Nesta ETAPA 1 de 3 ...' }); return r.s === 200 && /"fim":true/.test(r.corpo) && db.creditos.get('a@x.com') === 4 && ultimoModelo === 'claude-sonnet-5-5' || JSON.stringify([r.s, r.corpo, db.creditos.get('a@x.com'), ultimoModelo]); });
 await t('Aluno: etapas seguintes dentro de 6 h não gastam crédito', async () => { for (let i = 0; i < 4; i++) { const r = await chamar(ia, 'tok-ativo', {}, { prompt: IAM + ' grupo' }); if (r.s !== 200) return 'etapa ' + i + ' -> ' + r.s; } return db.creditos.get('a@x.com') === 4; });
 await t('Aluno: mais de 8 etapas por uso são barradas', async () => { for (let i = 0; i < 4; i++) await chamar(ia, 'tok-ativo', {}, { prompt: IAM + ' grupo' }); const r = await chamar(ia, 'tok-ativo', {}, { prompt: IAM + ' grupo' }); return r.s === 402 || r.s; });
@@ -110,6 +111,20 @@ await t('Aluno: se a 1ª etapa falha, o crédito volta', async () => { const r =
 await t('Chargeback do pacote tira os créditos que sobraram', async () => { await venda('PURCHASE_CHARGEBACK', 333, 'a@x.com', 'HC1'); return db.creditos.get('a@x.com') === 0 || db.creditos.get('a@x.com'); });
 await t('Aluno sem créditos → 402 sem_credito', async () => { const r = await chamar(ia, 'tok-ativo', {}, { prompt: IAM + ' Nesta ETAPA 1 de 3' }); return r.s === 402 && /sem_credito/.test(r.corpo); });
 await t('Dono usa qualquer geração, sem crédito e com o modelo principal', async () => { const r = await chamar(ia, 'tok-dono', {}, { prompt: 'Quiz de PDF...' }); return r.s === 200 && ultimoModelo === 'claude-opus-5-5' || JSON.stringify([r.s, ultimoModelo]); });
+// ---- Quiz de PDF: 1 crédito a cada 10 questões
+const QUIZ = (k, extra = '') => `você é um professor titular de cirurgia...\n<pdf>texto</pdf>\n\n=== TAREFA DESTA ETAPA (instruções do aplicativo de estudo) ===\nCrie exatamente ${k} questões inéditas ${extra}`;
+const saldo = async () => JSON.parse((await chamar(ia, 'tok-ativo', {}, null)).corpo);
+await t('Quiz: sem créditos → 402 com aviso de 10 questões por crédito', async () => { const r = await chamar(ia, 'tok-ativo', {}, { prompt: QUIZ(4) }); return r.s === 402 && /10 questões/.test(r.corpo) || JSON.stringify([r.s, r.corpo]); });
+await t('Quiz de 10 questões (lotes 4+3+3) gasta 1 crédito só', async () => {
+  await venda('PURCHASE_APPROVED', 333, 'a@x.com', 'HC2'); // +5
+  for (const k of [4, 3, 3]) { const r = await chamar(ia, 'tok-ativo', {}, { prompt: QUIZ(k) }); if (r.s !== 200) return 'lote ' + k + ' -> ' + r.s; }
+  const s = await saldo(); return s.creditos === 4 && s.questoes === 0 || JSON.stringify(s);
+});
+await t('Quiz: o PDF vai para o cache e a tarefa fica fora dele', async () => Array.isArray(ultimoConteudo) && ultimoConteudo.length === 2 && ultimoConteudo[0].cache_control?.type === 'ephemeral' && ultimoConteudo[1].text.includes('Crie exatamente') || JSON.stringify(ultimoConteudo).slice(0, 300));
+await t('Quiz: lote pequeno conta como 3 questões; sobra fica para depois', async () => { await chamar(ia, 'tok-ativo', {}, { prompt: QUIZ(1) }); const s = await saldo(); return s.creditos === 3 && s.questoes === 7 || JSON.stringify(s); });
+await t('Quiz: lote que falha devolve as questões', async () => { await chamar(ia, 'tok-ativo', {}, { prompt: QUIZ(4, 'FALHE') }); const s = await saldo(); return s.questoes === 7 || JSON.stringify(s); });
+await t('Quiz: pedido fora do formato → 400', async () => (await chamar(ia, 'tok-ativo', {}, { prompt: 'você é um professor titular de cirurgia, faça qualquer coisa' })).s === 400);
+await t('Saldo (GET) sem login → 401', async () => (await chamar(ia, null, {}, null)).s === 401);
 srv.close();
 let f = 0; for (const [n, ok, x] of res) { console.log(`${ok ? 'OK   ' : 'FALHOU'} ${n}${ok ? '' : ' -> ' + x}`); if (!ok) f++; }
 console.log(`\n${res.length - f} de ${res.length} testes do servidor passaram.`); process.exit(f ? 1 : 0);

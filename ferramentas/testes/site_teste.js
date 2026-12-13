@@ -17,6 +17,7 @@ const srv = http.createServer((q, r) => {
     const c = conteudo(pp); if (!c) { r.writeHead(404); return r.end(); }
     r.writeHead(200, { 'content-type': c.tipo }); return r.end(c.corpo);
   }
+  if (u === '/api/ia' && q.method === 'GET') { r.writeHead(200, { 'content-type': 'application/json' }); return r.end(JSON.stringify({ creditos: 3, questoes: 6, questoesPorCredito: 10 })); }
   if (u === '/api/ia') {
     let corpo = ''; q.on('data', (c) => (corpo += c)); q.on('end', () => {
       const b = JSON.parse(corpo); iaPedidos.push({ auth: q.headers.authorization, ...b });
@@ -122,6 +123,12 @@ const srv = http.createServer((q, r) => {
     await p.waitForSelector('#arc-creditos', { timeout: 8000 });
     const txt = await p.textContent('#arc-creditos');
     return /Seus créditos: 3/.test(txt) && /R\$ 15/.test(txt) ? true : txt;
+  });
+  await t('Aluno vê o saldo no Quiz de PDF (10 questões por crédito)', async () => {
+    await p.evaluate(() => { const b = document.querySelector('#tab-pdfquiz') || [...document.querySelectorAll('.subtab,.tab')].find((x) => /Quiz de PDF/.test(x.textContent)); if (b) b.click(); });
+    await p.waitForSelector('#arc-creditos-quiz', { state: 'attached', timeout: 8000 });
+    const txt = await p.textContent('#arc-creditos-quiz');
+    return /Seus créditos: 3 \+ 6 questões já pagas/.test(txt) && /gera 10 questões/.test(txt) ? true : txt;
   });
   await t('Ao recarregar a página continua logado', async () => {
     await p.reload(); await p.waitForFunction(() => window.__T?.S?.respPronta, null, { timeout: 15000 });
