@@ -5,11 +5,18 @@ const { chromium } = require('playwright-core');
 const http = require('http'); const fs = require('fs'); const path = require('path');
 const RAIZ = path.resolve(__dirname, '..', '..'); const SITE = path.join(RAIZ, 'dist-site');
 const CHROME = process.env.CHROME || '/usr/bin/google-chrome';
-const iaPedidos = [];
+const iaPedidos = []; const bancoPedidos = [];
+let conteudo; // função real de api/banco.js (gera index, leve, detalhes e completo)
 
 const srv = http.createServer((q, r) => {
   const u = decodeURIComponent(q.url.split('?')[0]);
   if (u === '/vendor/supabase.js') { r.writeHead(200, { 'content-type': 'text/javascript' }); return fs.createReadStream(path.join(__dirname, 'supabase_falso.js')).pipe(r); }
+  if (u === '/api/banco') {
+    const pp = new URL(q.url, 'http://x').searchParams.get('p'); bancoPedidos.push({ p: pp, auth: q.headers.authorization });
+    if (q.headers.authorization !== 'Bearer tok') { r.writeHead(401); return r.end(); }
+    const c = conteudo(pp); if (!c) { r.writeHead(404); return r.end(); }
+    r.writeHead(200, { 'content-type': c.tipo }); return r.end(c.corpo);
+  }
   if (u === '/api/ia') {
     let corpo = ''; q.on('data', (c) => (corpo += c)); q.on('end', () => {
       const b = JSON.parse(corpo); iaPedidos.push({ auth: q.headers.authorization, ...b });
@@ -27,6 +34,7 @@ const srv = http.createServer((q, r) => {
 }).listen(8791);
 
 (async () => {
+  process.chdir(RAIZ); conteudo = (await import(path.join(RAIZ, 'api', 'banco.js'))).conteudo;
   const browser = await chromium.launch({ executablePath: CHROME, args: ['--no-sandbox'] });
   const ctx = await browser.newContext({ timezoneId: 'America/Fortaleza', viewport: { width: 1280, height: 900 } });
   const p = await ctx.newPage(); const erros = [];
@@ -36,16 +44,39 @@ const srv = http.createServer((q, r) => {
 
   await p.goto('http://localhost:8791/');
   await t('Sem login, aparece a tela de entrar', async () => { await p.waitForSelector('#arc-login', { timeout: 10000 }); return true; });
+  await t('"Esqueci minha senha" envia o link', async () => {
+    await p.fill('#arc-email', 'miguel@exemplo.com'); await p.click('#arc-esqueci');
+    await p.waitForFunction(() => /chegou um link/.test(document.querySelector('#arc-msg')?.textContent || ''));
+    return true;
+  });
   await t('Senha errada mostra aviso e não entra', async () => {
     await p.fill('#arc-email', 'miguel@exemplo.com'); await p.fill('#arc-senha', 'senha-errada'); await p.click('#arc-login button[type=submit]');
     await p.waitForFunction(() => /não conferem/.test(document.querySelector('#arc-msg')?.textContent || ''));
     return !(await p.evaluate(() => window.__T?.S?.db));
   });
-  await t('Com a senha certa, entra e o app abre com os dados', async () => {
+  await t('As questões não ficam soltas no site (só pela /api/banco)', async () => {
+    return !fs.existsSync(path.join(SITE, 'bancos')) && !fs.existsSync(path.join(SITE, 'apostilas')) ? true : 'dist-site ainda tem bancos/ ou apostilas/';
+  });
+  await t('Senha certa mas sem acesso pago: mostra "Acesso não ativo" e não carrega questões', async () => {
     await p.fill('#arc-senha', 'senha-certa'); await p.click('#arc-login button[type=submit]');
-    await p.waitForFunction(() => !document.querySelector('#arc-login') && window.__T?.S?.db && window.__T.S.respPronta, null, { timeout: 15000 });
+    await p.waitForFunction(() => /Acesso não ativo/.test(document.querySelector('#arc-login')?.textContent || ''), null, { timeout: 10000 });
+    await p.click('#arc-verificar'); await p.waitForFunction(() => /Ainda não encontramos/.test(document.querySelector('#arc-msg')?.textContent || ''));
+    return bancoPedidos.length === 0 ? true : 'pediu ' + bancoPedidos.length + ' arquivos de banco';
+  });
+  await t('Depois que o acesso é liberado, "verificar de novo" abre o app com os dados', async () => {
+    await p.evaluate(() => window.__sb.liberar('miguel@exemplo.com'));
+    await p.click('#arc-verificar');
+    await p.waitForFunction(() => !document.querySelector('#arc-login') && window.__T?.S?.db && window.__T.S.respPronta && window.__T.S.bancos.length, null, { timeout: 15000 });
     return true;
   });
+  await t('Os 8 bancos chegam pela /api/banco com o login (index, leve e comentários)', async () => {
+    await p.waitForFunction(() => window.__T.S.bancos.filter((b) => b.questoes?.length === 150).length >= 8, null, { timeout: 15000 });
+    const tipos = new Set(bancoPedidos.map((x) => (x.p.endsWith('index.json') ? 'index' : x.p.includes('.leve.') ? 'leve' : x.p.includes('.detalhes.') ? 'detalhes' : 'outro')));
+    const semLogin = bancoPedidos.filter((x) => x.auth !== 'Bearer tok').length;
+    await p.waitForFunction(() => window.__T.S.bancos[0].questoes[0].raciocinio || window.__T.S.bancos[0].questoes[0].analise, null, { timeout: 15000 });
+    return tipos.has('index') && tipos.has('leve') && tipos.has('detalhes') && !semLogin ? true : JSON.stringify({ tipos: [...tipos], semLogin });
+  });
+
   await t('Lê as 1.500 respostas em páginas de no máximo 1.000', async () => {
     const [n, maior] = await p.evaluate(() => [window.__T.S.resp.size, window.__sb.maiorPagina]);
     return n === 1500 && maior === 1000 && maior <= 1000 ? true : `viu ${n}, maior página ${maior}`;

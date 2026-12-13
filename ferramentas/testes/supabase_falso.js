@@ -8,7 +8,11 @@
   for (const b of bancos) for (let n = 1; n <= 150; n++) linhas.set(`respostas/${b}__${n}`, { colecao: 'respostas', id: `${b}__${n}`, dados: { banco: b, n, tema: 'T', subtema: '', marcada: 'A', gabarito: 'A', acertou: n % 3 !== 0, primeira: true, tentativas: 1, acertos: 1, em } });
   for (let g = 0; g < 30; g++) for (let n = 1; n <= 10; n++) linhas.set(`respostas/pdf-x${g}__${n}`, { colecao: 'respostas', id: `pdf-x${g}__${n}`, dados: { banco: 'pdf-x' + g, n, acertou: true, em } });
   let sessao = sessionStorage.getItem('sb-falso') ? JSON.parse(sessionStorage.getItem('sb-falso')) : null;
-  const S = window.__sb = { linhas, arquivos, pedidos: 0, maiorPagina: 0 };
+  const S = window.__sb = { linhas, arquivos, pedidos: 0, maiorPagina: 0, acessos: new Map(JSON.parse(sessionStorage.getItem('sb-acessos') || '[]')) };
+  S.liberar = (email, extra = {}) => { S.acessos.set(email, { ativo: true, papel: 'aluno', ...extra }); sessionStorage.setItem('sb-acessos', JSON.stringify([...S.acessos])); };
+  const tabelaAcessos = () => ({
+    select: () => ({ maybeSingle: async () => ({ data: sessao ? S.acessos.get(sessao.user.email) || null : null, error: null }) }),
+  });
   const tabela = () => {
     const f = []; let de = 0, ate = Infinity; let op = 'select', valor = null;
     const q = {
@@ -39,9 +43,12 @@
           return { data: { session: sessao }, error: null };
         },
         signUp: async () => ({ data: {}, error: null }),
+        resetPasswordForEmail: async () => ({ data: {}, error: null }),
+        updateUser: async () => ({ data: {}, error: null }),
+        onAuthStateChange: () => ({ data: { subscription: { unsubscribe() {} } } }),
         signOut: async () => { sessao = null; sessionStorage.removeItem('sb-falso'); },
       },
-      from: () => tabela(),
+      from: (t) => (t === 'acessos' ? tabelaAcessos() : tabela()),
       storage: { from: () => ({
         upload: async (id, file) => { arquivos.set(id, file); return { data: { path: id }, error: null }; },
         remove: async (ids) => { ids.forEach((i) => arquivos.delete(i)); return { data: null, error: null }; },

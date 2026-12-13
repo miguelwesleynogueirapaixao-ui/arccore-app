@@ -4,13 +4,42 @@
   "outputDirectory": "dist-site",
   "framework": null,
   "functions": {
-    "api/ia.js": { "maxDuration": 300 }
+    "api/ia.js": {
+      "maxDuration": 300
+    },
+    "api/banco.js": {
+      "includeFiles": "{bancos,apostilas}/**",
+      "maxDuration": 30
+    }
   },
   "rewrites": [
-    { "source": "/_blob/:id", "destination": "/api/blob?id=:id" }
+    {
+      "source": "/_blob/:id",
+      "destination": "/api/blob?id=:id"
+    }
   ],
   "headers": [
-    { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "same-origin" }] },
-    { "source": "/index.html", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "same-origin"
+        }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
   ]
 }

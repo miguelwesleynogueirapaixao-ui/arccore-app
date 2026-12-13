@@ -1,19 +1,12 @@
 // Função do servidor (Vercel) que gera texto com o Claude para o Quiz de PDF, a Engenharia Reversa,
 // a Revisão rápida e a importação de Classificações. A chave da Anthropic fica só aqui, no servidor.
-// Só atende quem está logado no site (token do Supabase) e, se ARCCORE_EMAILS estiver definida, só esses e-mails.
+// Só atende quem está logado, com acesso ativo e, se ARCCORE_EMAILS estiver definida, só esses e-mails.
 // Resposta: uma linha JSON por evento -> {"t":"pedaço de texto"} ... {"fim":true,"uso":{...}} ou {"erro":"codigo","mensagem":"..."}
 import Anthropic from '@anthropic-ai/sdk';
+import { quemEsta } from './_acesso.js';
 
 const MODELO = process.env.ARCCORE_MODELO || 'claude-opus-5-5';
 const ESFORCO = process.env.ARCCORE_ESFORCO || 'medium';
-
-async function quemEsta(req) {
-  const tok = String(req.headers.authorization || '').replace(/^Bearer\s+/i, '');
-  if (!tok) return null;
-  const r = await fetch(`${process.env.SUPABASE_URL}/auth/v1/user`, { headers: { apikey: process.env.SUPABASE_PUBLISHABLE_KEY, authorization: `Bearer ${tok}` } });
-  if (!r.ok) return null;
-  return r.json();
-}
 
 function codigoDoErro(e) {
   if (e instanceof Anthropic.APIUserAbortError) return ['cancelled', 'cancelado'];
@@ -30,9 +23,11 @@ export default async function handler(req, res) {
   if (req.method !== 'POST') { res.status(405).json({ erro: 'metodo' }); return; }
   if (!process.env.ANTHROPIC_API_KEY) { res.status(503).json({ erro: 'api_key', mensagem: 'Falta a chave da Anthropic na Vercel.' }); return; }
   const u = await quemEsta(req).catch(() => null);
-  if (!u?.email) { res.status(401).json({ erro: 'unauthorized', mensagem: 'Entre no site de novo.' }); return; }
+  if (!u) { res.status(401).json({ erro: 'unauthorized', mensagem: 'Entre no site de novo.' }); return; }
+  if (!u.ativo) { res.status(403).json({ erro: 'sem_acesso', mensagem: 'Seu acesso não está ativo.' }); return; }
+  // Enquanto não houver limite por aluno, a IA fica só para os e-mails de ARCCORE_EMAILS (se a variável existir).
   const permitidos = String(process.env.ARCCORE_EMAILS || '').toLowerCase().split(/[\s,;]+/).filter(Boolean);
-  if (permitidos.length && !permitidos.includes(u.email.toLowerCase())) { res.status(403).json({ erro: 'unauthorized', mensagem: 'Este e-mail não pode usar a IA.' }); return; }
+  if (permitidos.length && !permitidos.includes(u.email)) { res.status(403).json({ erro: 'unauthorized', mensagem: 'A geração por IA ainda não está liberada para a sua conta.' }); return; }
 
   const { prompt, imagens = [] } = req.body || {};
   if (typeof prompt !== 'string' || !prompt.trim()) { res.status(400).json({ erro: 'invalid_request', mensagem: 'pedido vazio' }); return; }
