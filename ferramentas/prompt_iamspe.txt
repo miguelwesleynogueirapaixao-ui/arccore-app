@@ -481,7 +481,6 @@ Após o gabarito comentado, apresente uma síntese final contendo:
 * Classificações relevantes, quando pertinentes.
 * Valores numéricos indispensáveis.
 * Indicações e contraindicações importantes.
-* Dez flashcards de recuperação ativa.
 * Possíveis tendências de cobrança fundamentadas nas provas disponíveis.
 
 Utilize tabelas comparativas sempre que facilitarem a diferenciação e a memorização de conceitos semelhantes.
