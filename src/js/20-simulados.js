@@ -50,9 +50,9 @@
     return { pools, N, disp, quota };
   }
 
-  function criarSim(cfg, itensFixos, segPorQuestao, estiloFixo) {
+  function criarSim(cfg, itensFixos, segPorQuestao, estiloFixo, extra) {
     let itens;
-    if (itensFixos) itens = shuffle([...itensFixos]);
+    if (itensFixos) itens = extra?.manterOrdem ? [...itensFixos] : shuffle([...itensFixos]);
     else {
       const pl = planejar(cfg);
       itens = shuffle(pl.pools.flatMap((x) => shuffle([...x.pool]).slice(0, pl.quota.get(x.b.id)).map((q) => ({ b: x.b.id, n: q.n }))));
@@ -68,6 +68,7 @@
       status: 'andamento', fim: null, acertos: 0, total: itens.length,
       estilo: (estiloFixo || cfg.estilo) === 'estudo' ? 'estudo' : 'real', reveladas: [],
     };
+    if (extra) { const { manterOrdem, ...resto } = extra; Object.assign(sim, resto); }
     SIM.atual = sim; SIM.modo = 'prova'; SIM.idx = 0; SIM.armed = false;
     salvarSim(sim);
     if (S.view !== 'simulados') go('simulados'); else renderSim();
@@ -210,7 +211,7 @@
       fModo, fBancos, fTemas, fQtd, fFonte, fDist, fTempo, plano, el('div', { class: 'actions' }, iniciar));
 
     const todos = [...SIM.lista.values()].sort(byCriadoDesc);
-    const andamento = todos.filter((s) => s.status === 'andamento');
+    const andamento = todos.filter((s) => s.status === 'andamento' && s.id !== simDiaId()); // o de hoje fica no cartão próprio
     const feitos = todos.filter((s) => s.status === 'entregue');
     const lado = el('div', { style: 'display:grid;gap:16px;min-width:0' });
     if (andamento.length) lado.append(el('div', { class: 'card' }, el('h2', { text: 'Em andamento' }), el('div', { class: 'hist' }, andamento.map((s) => {
@@ -231,6 +232,7 @@
 
     v.replaceChildren(
       el('div', { class: 'hello' }, el('span', { class: 'eyebrow', text: 'Simulados' }), el('h1', { text: 'Monte uma prova com questões de todos os seus bancos.' })),
+      cartaoSimDia(),
       el('div', { class: 'sim' }, form, lado));
   }
 

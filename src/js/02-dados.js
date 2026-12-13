@@ -136,6 +136,7 @@
           else SIM.lista.set(ch.doc.id, ch.doc.data());
         }
         if (S.view === 'simulados' && SIM.modo !== 'prova') renderSim();
+        else if (S.view === 'inicio') safeRender(); // v69: faixa do simulado do dia
       }, falhaOuvir('simulados'));
     } catch {
       S.db = null;

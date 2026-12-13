@@ -21,6 +21,7 @@ js/17-classificacoes.js
 js/18-classificacoes-anexadas.js
 js/19-iamspe.js
 js/20-simulados.js
+js/20b-simulado-do-dia.js
 js/21-apostilas.js
 js/22-design-proximo-passo-tour.js
 js/23-conclusao.js
