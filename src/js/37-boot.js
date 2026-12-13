@@ -6,7 +6,7 @@
     if (/^revisao/.test(h0)) { go('cronograma', false); abrirRevisaoLink(h0); }
     else if (/^resumo/.test(h0)) { RZ.aba = 'resumo'; go('pdfquiz', false); abrirResumoLink(h0); }
     else go(h0, false);
-    connectDb(); prepararCaps(); prepararSample();
+    connectDb(); carregarDetalhes(); prepararCaps(); prepararSample();
     let visto = '1'; try { visto = localStorage.getItem(LT); } catch {}
     if (!visto) setTimeout(() => abrirTour(0), 500);
   })();

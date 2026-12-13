@@ -11,6 +11,26 @@ def montar():
     ordem = [l.strip() for l in open(os.path.join(SRC, 'ordem.txt'), encoding='utf-8') if l.strip()]
     return '\n'.join(open(os.path.join(SRC, p), encoding='utf-8').read() for p in ordem)
 
+# v64: cada banco vira dois arquivos em dist/bancos/: <id>.leve.json (o que a primeira tela precisa) e
+# <id>.detalhes.json (os comentários, que o app busca logo depois). O bancos/<id>.json completo continua sendo a fonte.
+DETALHES = ['raciocinio', 'analise', 'perola', 'resumo', 'apostila', 'evidencias', 'pegadinhas']
+
+def gerar_bancos():
+    import json
+    origem = os.path.join(RAIZ, 'bancos'); destino = os.path.join(RAIZ, 'dist', 'bancos')
+    os.makedirs(destino, exist_ok=True)
+    idx = json.load(open(os.path.join(origem, 'index.json'), encoding='utf-8'))
+    compacto = dict(ensure_ascii=False, separators=(',', ':'))
+    for b in idx['bancos']:
+        qs = json.load(open(os.path.join(RAIZ, b['arquivo']), encoding='utf-8'))
+        leve = [{k: v for k, v in q.items() if k not in DETALHES} for q in qs]
+        det = [{'n': q['n'], **{k: q[k] for k in DETALHES if k in q}} for q in qs]
+        b['leve'] = f"bancos/{b['id']}.leve.json"; b['detalhes'] = f"bancos/{b['id']}.detalhes.json"
+        json.dump(leve, open(os.path.join(RAIZ, 'dist', b['leve']), 'w', encoding='utf-8'), **compacto)
+        json.dump(det, open(os.path.join(RAIZ, 'dist', b['detalhes']), 'w', encoding='utf-8'), **compacto)
+    json.dump(idx, open(os.path.join(destino, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return len(idx['bancos'])
+
 if __name__ == '__main__':
     html = montar()
     if len(sys.argv) > 2 and sys.argv[1] == '--conferir':
@@ -21,3 +41,4 @@ if __name__ == '__main__':
     destino = os.path.join(RAIZ, 'dist', 'index.html')
     open(destino, 'w', encoding='utf-8').write(html)
     print('gerado', destino, len(html.encode('utf-8')), 'bytes')
+    print('bancos divididos em leve + detalhes:', gerar_bancos())

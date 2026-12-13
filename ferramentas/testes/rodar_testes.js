@@ -12,7 +12,8 @@ const RELOGIO = new Date('2026-12-13T15:00:00-03:00');
 function servidor(porta) {
   return http.createServer((q, r) => {
     let u = decodeURIComponent(q.url.split('?')[0]);
-    const f = u === '/' ? path.join(RAIZ, 'dist', 'index.html') : path.join(RAIZ, u);
+    const naDist = path.join(RAIZ, 'dist', u);
+    const f = u === '/' ? path.join(RAIZ, 'dist', 'index.html') : fs.existsSync(naDist) && !fs.statSync(naDist).isDirectory() ? naDist : path.join(RAIZ, u);
     if (!f.startsWith(RAIZ) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end(); }
     const tipo = f.endsWith('.html') ? 'text/html; charset=utf-8' : f.endsWith('.json') ? 'application/json; charset=utf-8' : 'application/octet-stream';
     r.writeHead(200, { 'content-type': tipo }); fs.createReadStream(f).pipe(r);
@@ -75,7 +76,7 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
   // 3) um banco de questões com defeito não derruba o app
   {
     const { ctx, p, erros } = await novaPagina(browser);
-    await p.route('**/bancos/vias-biliares.json', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{ isto não é json' }));
+    await p.route(/bancos\/vias-biliares(\.leve|\.detalhes)?\.json/, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{ isto não é json' }));
     await p.goto('http://localhost:8790/'); await esperarBancos(p);
     await p.waitForTimeout(2000);
     const r = await p.evaluate(() => ({ n: window.__T.S.bancos.length, ids: window.__T.S.bancos.map((b) => b.id), toast: document.querySelector('#toast').textContent }));
@@ -85,6 +86,43 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
       { nome: 'O app avisa qual banco não abriu', ok: /Vias Biliares/.test(r.toast), erro: r.toast },
       { nome: 'Sem erro de JavaScript com um banco quebrado', ok: !erros.length, erro: erros.join(' | ') },
     ]);
+    await ctx.close();
+  }
+
+  // 5) comentários chegam depois da primeira tela (v64)
+  {
+    const { ctx, p, erros } = await novaPagina(browser);
+    let liberar; const segura = new Promise((ok) => { liberar = ok; });
+    await p.route(/\.detalhes\.json/, async (r) => { await segura; r.continue(); });
+    await p.goto('http://localhost:8790/'); await esperarBancos(p);
+    const casos = [];
+    const caso = (nome, cond, info) => casos.push({ nome, ok: !!cond, erro: JSON.stringify(info) });
+    const antes = await p.evaluate(() => ({ leve: window.__T.S.bancos.every((b) => b.semDetalhes), temRac: !!window.__T.S.bancos[0].questoes[0].raciocinio, banks: document.querySelectorAll('#banks .bank:not(.skbank)').length }));
+    caso('A tela inicial abre só com a parte leve dos bancos', antes.leve && !antes.temRac && antes.banks >= 8, antes);
+    await p.click('#grp-estudar'); await p.waitForTimeout(300);
+    await p.evaluate(() => { const b = window.__T.S.bancos[0]; const q = b.questoes[0]; return window.__T.gravar(q, q.gabarito, b.id, 'certeza'); });
+    await p.evaluate(() => window.__T.S.view && document.querySelector('#grp-estudar').click()); await p.waitForTimeout(400);
+    const txt1 = await p.evaluate(() => document.querySelector('#v-quiz').innerText);
+    caso('Questão respondida antes dos comentários mostra "Carregando o comentário…"', /Carregando o coment/.test(txt1), txt1.slice(0, 200));
+    const rac0 = await p.evaluate(() => window.__T.S.bancos[0].questoes[0].raciocinio === undefined);
+    liberar();
+    await p.waitForFunction(() => window.__T.S.bancos.every((b) => !b.semDetalhes), null, { timeout: 15000 }).catch(() => {});
+    await p.waitForTimeout(500);
+    const txt2 = await p.evaluate(() => { const e = document.querySelector('#v-quiz .expl'); return e ? e.innerText : '(sem .expl)'; });
+    caso('Quando os comentários chegam, a explicação aparece sozinha', /coment[áa]rio/i.test(txt2) && !/Carregando o coment/.test(txt2), txt2.slice(0, 200));
+    const tudo = await p.evaluate(() => window.__T.S.bancos.every((b) => b.questoes.every((q) => q.raciocinio || q.analise)));
+    caso('Todas as questões de todos os bancos recebem os comentários', tudo, tudo);
+    caso('Sem erro de JavaScript na carga em duas partes', !erros.length, erros);
+    junta('Abertura rápida', casos);
+    await ctx.close();
+  }
+  {
+    const { ctx, p, erros } = await novaPagina(browser);
+    await p.route(/\.detalhes\.json/, (r) => r.fulfill({ status: 500, body: 'erro' }));
+    await p.goto('http://localhost:8790/'); await esperarBancos(p);
+    await p.waitForFunction(() => window.__T.S.bancos.every((b) => !b.semDetalhes), null, { timeout: 20000 }).catch(() => {});
+    const ok = await p.evaluate(() => window.__T.S.bancos.every((b) => !b.semDetalhes && b.questoes[0].raciocinio !== undefined || b.questoes[0].analise));
+    junta('Abertura rápida', [{ nome: 'Se o arquivo de comentários falhar, o app busca o banco completo', ok, erro: String(ok) }, { nome: 'Sem erro de JavaScript nessa falha', ok: !erros.length, erro: erros.join(' | ') }]);
     await ctx.close();
   }
 

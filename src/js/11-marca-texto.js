@@ -266,7 +266,15 @@
     const box = el('details', { class: 'block nota', open: aberta || !!atual }, el('summary', {}, el('span', { text: 'Caderno de erros' }), el('span', { class: 'nota-st2', text: atual ? '1 anotação' : 'Anotar' })), ta, st);
     return box;
   }
+  // v64: várias leituras do banco chegam juntas na abertura; em vez de redesenhar a cada uma, redesenha uma vez por quadro
+  let renderAgendado = 0;
+  const ocupadoDigitando = () => document.activeElement?.classList?.contains('nota-in') || HL.ocupado();
   function safeRender() {
-    if (document.activeElement?.classList?.contains('nota-in') || HL.ocupado()) { S.pendente = true; return; }
-    renderAll();
+    if (ocupadoDigitando()) { S.pendente = true; return; }
+    if (renderAgendado) return;
+    renderAgendado = requestAnimationFrame(() => {
+      renderAgendado = 0;
+      if (ocupadoDigitando()) { S.pendente = true; return; }
+      renderAll();
+    });
   }

@@ -125,6 +125,7 @@
   }
   function buildExpl(q, marcada, bId, notaAberta, dL = (L) => L) {
       const ex = el('div', { class: 'expl' });
+      if (bId && !detalhesProntos(banco(bId))) { ex.append(el('p', { class: 'muted carregando-expl', text: 'Carregando o comentário…' })); return ex; }
       // o comentário vem logo abaixo das alternativas; caderno e apostila ficam depois da explicação
       if (q.raciocinio) ex.append(el('div', { class: 'block' }, el('h3', { text: 'Comentário' }), hz(rich(q.raciocinio), 'rac')));
       if (q.perola) ex.append(el('div', { class: 'block pearl' }, el('h3', { text: 'Pérola' }), hz(rich(q.perola), 'perola')));

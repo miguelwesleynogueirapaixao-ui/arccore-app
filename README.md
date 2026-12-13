@@ -17,6 +17,14 @@ Hoje o app roda como um artifact do Claude (banco de dados e IA vêm do próprio
 | `ferramentas/` | `montar.py`, `validar_bancos.py`, os parsers de PDF e o prompt IAMSPE |
 | `relatorio/` | Script do relatório semanal por e-mail |
 
+## Adicionar um banco novo
+
+1. Salvar o JSON completo em `bancos/<id>.json` e acrescentar a entrada em `bancos/index.json` (`id`, `titulo`, `pdf`, `arquivo`, `total`).
+2. Rodar `python3 ferramentas/verificar.py`. O `montar.py` gera sozinho, em `dist/bancos/`, a parte leve e a parte de comentários de cada banco e um `index.json` que aponta para elas.
+3. Publicar `dist/index.html`, todo o `dist/bancos/` e o `bancos/<id>.json` completo (o app usa o completo como reserva).
+
+Se alguém publicar um `index.json` sem os campos `leve` e `detalhes`, o app continua funcionando: só abre mais devagar, porque baixa os bancos completos.
+
 ## Publicar uma versão nova
 
 1. `python3 ferramentas/verificar.py` — confere os bancos, monta `dist/index.html`, checa a sintaxe e roda os 48 testes automáticos. Só siga se terminar com **TUDO CERTO**.

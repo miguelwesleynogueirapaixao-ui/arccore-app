@@ -6,9 +6,17 @@
     const falhos = [];
     await Promise.all(j.bancos.map(async (b) => {
       try {
-        const qr = await fetch(b.arquivo);
-        if (!qr.ok) throw new Error('HTTP ' + qr.status);
-        const qs = await qr.json();
+        // v64: se existir a versão "leve" (sem comentários), ela abre primeiro; os comentários chegam logo depois
+        let qs = null;
+        if (b.leve && b.detalhes) {
+          try { const lr = await fetch(b.leve); if (lr.ok) qs = await lr.json(); } catch (e) { registrarErro('carregar banco leve ' + b.id, e, false); }
+        }
+        if (qs) b.semDetalhes = true;
+        else {
+          const qr = await fetch(b.arquivo);
+          if (!qr.ok) throw new Error('HTTP ' + qr.status);
+          qs = await qr.json();
+        }
         if (!Array.isArray(qs) || !qs.length) throw new Error('arquivo sem questões');
         b.questoes = qs.filter((q) => q && q.n != null && q.alternativas && q.gabarito);
         b.porN = new Map(b.questoes.map((q) => [q.n, q]));
@@ -21,6 +29,25 @@
     if (falhos.length) setTimeout(() => toast(`Não consegui abrir: ${falhos.join(', ')}. Os outros bancos estão normais.`), 1500);
     if (!S.bancos.find((b) => b.id === S.bancoId)) S.bancoId = S.bancos[0]?.id;
     S.stBanco = S.bancoId;
+  }
+  // v64: comentários (raciocínio, análise, pérola, resumo, fontes, pegadinhas) chegam depois da primeira tela.
+  // São copiados para dentro das mesmas questões; a tela aberta se redesenha sozinha quando chegam.
+  const detalhesProntos = (b) => !b || !b.semDetalhes;
+  async function carregarDetalhes() {
+    await Promise.all(S.bancos.filter((b) => b.semDetalhes).map(async (b) => {
+      for (let tentativa = 0; tentativa < 3 && b.semDetalhes; tentativa++) {
+        try {
+          const r = await fetch(tentativa ? b.arquivo : b.detalhes);
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          const lista = await r.json();
+          for (const d of lista) { const q = b.porN.get(d.n); if (q) Object.assign(q, d); }
+          b.semDetalhes = false;
+        } catch (e) { registrarErro('carregar comentários ' + b.id, e, false); await new Promise((ok) => setTimeout(ok, 1500)); }
+      }
+    }));
+    const faltam = S.bancos.filter((b) => b.semDetalhes).map((b) => b.titulo);
+    if (faltam.length) toast(`Os comentários de ${faltam.join(', ')} não carregaram. Recarregue a página.`);
+    safeRender();
   }
   const banco = (id = S.bancoId) => S.bancos.find((b) => b.id === id) || S.gerados.find((b) => b.id === id);
   // bancos listados na aba Bancos, Simulados e Prova (o banco IAMSPE fica só na aba IAMSPE, pedido do Miguel em 2026-12-13)
