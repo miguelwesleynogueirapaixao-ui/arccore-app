@@ -1,0 +1,124 @@
+// Casos de teste da lógica que decide o estudo. Rodam dentro da página do app, com o relógio fixo em
+// 13/12/2026 15:00 (America/Fortaleza). T = funções internas do app expostas por js/36-ganchos-teste.js.
+// Cada caso diz em português o que o app deve fazer; se falhar, a mensagem mostra o esperado e o obtido.
+window.__casos = async (T) => {
+  const res = [];
+  const igual = (obtido, esperado, msg = '') => {
+    const a = JSON.stringify(obtido), b = JSON.stringify(esperado);
+    if (a !== b) throw new Error(`${msg} esperado ${b}, obtido ${a}`);
+  };
+  const ok = (cond, msg) => { if (!cond) throw new Error(msg); };
+  const t = async (nome, fn) => { try { await fn(); res.push({ nome, ok: true }); } catch (e) { res.push({ nome, ok: false, erro: e.message }); } };
+  const H = '2026-12-13';
+
+  // ---------- revisão espaçada ----------
+  await t('Hoje é 13/12/2026 no relógio do teste', () => igual(T.hoje(), H));
+  await t('Acerto com certeza numa questão nova não agenda revisão', () => igual(T.proximoSrs(undefined, true, 'certeza'), { srs: null, dominada: false }));
+  await t('Erro agenda revisão para amanhã', () => igual(T.proximoSrs(undefined, false, 'certeza').srs, { etapa: 0, proxima: '2026-12-14' }));
+  await t('Acerto no chute volta ao início, como um erro', () => igual(T.proximoSrs(undefined, true, 'chute').srs, { etapa: 0, proxima: '2026-12-14' }));
+  await t('Acerto com dúvida agenda revisão em 3 dias', () => igual(T.proximoSrs(undefined, true, 'duvida').srs, { etapa: 1, proxima: '2026-12-16' }));
+  await t('Revisão vencida e acertada sobe um degrau (7 → 15 dias)', () => igual(T.proximoSrs({ srs: { etapa: 2, proxima: H } }, true, 'certeza').srs, { etapa: 3, proxima: '2026-12-28' }));
+  await t('Acertar antes do vencimento não mexe na agenda', () => igual(T.proximoSrs({ srs: { etapa: 2, proxima: '2026-12-20' } }, true, 'certeza').srs, { etapa: 2, proxima: '2026-12-20' }));
+  await t('Errar uma revisão avançada volta ao início', () => igual(T.proximoSrs({ srs: { etapa: 4, proxima: H } }, false, 'certeza').srs, { etapa: 0, proxima: '2026-12-14' }));
+  await t('Passar na revisão de 30 dias marca a questão como dominada (próxima em 60)', () => {
+    const r = T.proximoSrs({ srs: { etapa: 4, proxima: H } }, true, 'certeza');
+    igual(r, { srs: { etapa: 5, proxima: '2027-02-11' }, dominada: true });
+  });
+  await t('Depois do último degrau a revisão repete a cada 120 dias', () => igual(T.proximoSrs({ srs: { etapa: 6, proxima: H } }, true, 'certeza').srs, { etapa: 6, proxima: '2027-04-12' }));
+  await t('Resposta antiga errada, sem agenda, vence no dia seguinte ao erro', () => igual(T.srsDe({ acertou: false, em: '2026-12-10T15:00:00Z' }), { etapa: 0, proxima: '2026-12-11' }));
+  await t('Resposta antiga certa, sem agenda, não entra na revisão', () => igual(T.srsDe({ acertou: true, em: '2026-12-10T15:00:00Z' }), null));
+  await t('Dominada antiga volta 60 dias depois da última resposta', () => igual(T.srsDe({ srs: null, dominada: true, em: '2026-12-01T15:00:00Z' }), { etapa: 5, proxima: '2027-01-30' }));
+
+  // ---------- refazer no mesmo dia ----------
+  const b = T.S.bancos[0]; const q = b.questoes[0];
+  const errada = ['A', 'B', 'C', 'D', 'E'].find((L) => L !== q.gabarito && q.alternativas[L]);
+  T.S.resp.clear(); T.S.dias.clear();
+  await t('Errar grava o erro e agenda revisão para amanhã', async () => {
+    await T.gravar(q, errada, b.id, 'certeza');
+    const r = T.getResp(b.id, q.n);
+    igual([r.acertou, r.marcada, r.tentativas, r.srs], [false, errada, 1, { etapa: 0, proxima: '2026-12-14' }]);
+  });
+  await t('Acertar a mesma questão no mesmo dia não apaga o erro', async () => {
+    await T.gravar(q, q.gabarito, b.id, 'certeza');
+    const r = T.getResp(b.id, q.n);
+    igual([r.acertou, r.tentativas, r.acertos, r.refeita?.acertou, r.srs?.proxima], [false, 2, 1, true, '2026-12-14']);
+  });
+  await t('A refação não conta duas vezes na meta do dia', () => igual(T.S.dias.get(H)?.feitas, 1));
+
+  // ---------- meta acumulada ----------
+  const cfg0 = { ...T.S.cfgG };
+  await t('O que faltou nos dias anteriores soma na meta de hoje; dia acima da meta abate', () => {
+    T.S.dias.clear();
+    Object.assign(T.S.cfgG, { metaDiaria: 20, acumuloDesde: '2026-12-10', parcela: null });
+    T.S.dias.set('2026-12-10', { feitas: 10 }); T.S.dias.set('2026-12-11', { feitas: 30 }); T.S.dias.set('2026-12-12', { feitas: 0 });
+    // 10/12 faltaram 10; 11/12 fez 10 a mais e zerou; 12/12 faltaram 20 → atraso 20, meta de hoje 40
+    igual([T.atrasoMeta(), T.metaHoje()], [20, 40]);
+  });
+  await t('O atraso nunca fica negativo', () => {
+    T.S.dias.clear(); T.S.dias.set('2026-12-10', { feitas: 100 }); T.S.dias.set('2026-12-11', { feitas: 20 }); T.S.dias.set('2026-12-12', { feitas: 20 });
+    igual(T.atrasoMeta(), 0);
+  });
+  await t('"Colocar em dias" espalha 10 questões em 3 dias como 4, 3 e 3', () => {
+    T.S.cfgG.parcela = { total: 10, dias: 3, ini: H };
+    igual(['2026-12-12', H, '2026-12-14', '2026-12-15', '2026-12-16'].map(T.parcelaDe), [0, 4, 3, 3, 0]);
+  });
+  await t('A parcela de hoje entra na meta de hoje', () => igual(T.metaHoje(), 24));
+  for (const k of Object.keys(T.S.cfgG)) delete T.S.cfgG[k];
+  Object.assign(T.S.cfgG, cfg0); T.S.dias.clear();
+
+  // ---------- previsão de nota ----------
+  await t('Valor de cada resposta: erro 0, chute 0,35, dúvida 0,75, certeza 1', () => igual(
+    [T.valorResp(undefined), T.valorResp({ acertou: false }), T.valorResp({ acertou: true, conf: 'chute' }), T.valorResp({ acertou: true, conf: 'duvida' }), T.valorResp({ acertou: true, conf: 'certeza' })],
+    [null, 0, 0.35, 0.75, 1]));
+  await t('Acerto com revisão vencida perde 20% (esquecimento)', () => igual(T.valorResp({ acertou: true, conf: 'certeza', srs: { etapa: 2, proxima: '2026-12-01' } }), 0.8));
+  await t('Sem nenhuma resposta, a nota prevista fica em 60% com faixa ao redor', () => {
+    T.S.resp.clear();
+    const e = T.estimar({ bancos: [b.id] });
+    ok(Math.abs(e.nota - 0.6) < 1e-9, 'nota ' + e.nota); ok(e.lo < e.nota && e.nota < e.hi, 'faixa'); igual(e.cobertura, 0);
+  });
+  await t('Banco todo certo com certeza dá nota acima de 97% e cobertura 100%', () => {
+    for (const x of b.questoes) T.S.resp.set(T.key(b.id, x.n), { banco: b.id, n: x.n, acertou: true, conf: 'certeza', em: '2026-12-12T15:00:00Z' });
+    const e = T.estimar({ bancos: [b.id] });
+    ok(e.nota > 0.97 && e.nota <= 1, 'nota ' + e.nota); igual(e.cobertura, 1);
+  });
+  await t('Banco todo errado dá nota abaixo de 5%', () => {
+    for (const x of b.questoes) T.S.resp.set(T.key(b.id, x.n), { banco: b.id, n: x.n, acertou: false, em: '2026-12-12T15:00:00Z' });
+    const e = T.estimar({ bancos: [b.id] });
+    ok(e.nota < 0.05 && e.lo >= 0, 'nota ' + e.nota);
+  });
+  T.S.resp.clear();
+
+  // ---------- cronograma ----------
+  const I = [1, 7, 30];
+  await t('Revisões de um tema estudado em 01/12 vencem em 02/12, 08/12 e 31/12', () => igual(T.revsDe({ dia: '2026-12-01', revs: [] }, I).map((r) => r.vence), ['2026-12-02', '2026-12-08', '2026-12-31']));
+  await t('Revisão feita com atraso empurra as seguintes a partir do dia em que foi feita', () => igual(T.revsDe({ dia: '2026-12-01', revs: ['2026-12-05'] }, I).map((r) => r.vence), ['2026-12-02', '2026-12-11', '2027-01-03']));
+  await t('Adiar uma revisão move ela e as seguintes', () => igual(T.revsDe({ dia: '2026-12-01', revs: [], adia: { k: 0, dia: '2026-12-04' } }, I).map((r) => r.vence), ['2026-12-04', '2026-12-10', '2027-01-02']));
+  await t('Próximo tema novo vem 2 dias depois do último estudado', () => igual(T.proximoTema({ cadencia: 2, temas: [{ dia: '2026-12-10' }, { dia: '2026-12-05' }, { dia: null }] }), '2026-12-12'));
+  await t('Sem tema estudado, o primeiro tema é para hoje', () => igual(T.proximoTema({ cadencia: 2, temas: [{ dia: null }] }), H));
+  await t('Painel do cronograma: 2 revisões hoje (1 atrasada) e tema novo amanhã', () => {
+    const c = { intervalos: I, cadencia: 2, temas: [{ id: 'a', nome: 'A', dia: '2026-12-11', revs: [] }, { id: 'b', nome: 'B', dia: '2026-12-12', revs: [] }, { id: 'c', nome: 'C', dia: null, revs: [] }] };
+    const h = T.cronoHoje(c);
+    igual([h.revs.map((x) => x.t.id), h.atrasadas, h.novo, h.novoDevido], [['a', 'b'], 1, '2026-12-14', false]);
+  });
+
+  // ---------- ordem mista ----------
+  for (const bb of T.S.bancos.filter((x) => !x.gerado).slice(0, 8)) {
+    await t(`Ordem mista de "${bb.titulo}" usa todas as questões, sempre na mesma ordem, e espalha os temas`, () => {
+      const ns = bb.questoes.map((x) => x.n);
+      const r1 = T.intercalar(bb, ns), r2 = T.intercalar(bb, ns);
+      igual(r1, r2, 'ordem mudou entre duas chamadas:');
+      igual([...r1].sort((a, z) => a - z), [...ns].sort((a, z) => a - z), 'não é a mesma lista:');
+      const temas = new Set(bb.questoes.map((x) => x.tema.split(' — ')[0].trim()));
+      const vistos = new Set(r1.slice(0, Math.ceil(r1.length * 0.6)).map((n) => bb.porN.get(n).tema.split(' — ')[0].trim()));
+      ok(vistos.size === temas.size, `só ${vistos.size} de ${temas.size} temas nos primeiros 60%`);
+    });
+  }
+
+  // ---------- erros visíveis ----------
+  await t('Falha ao salvar fica registrada e aparece na tela', () => {
+    T.registrarErro('salvar teste', { code: 'unavailable' }, true);
+    igual(T.ERROS[T.ERROS.length - 1].onde, 'salvar teste');
+    ok(/Não consegui salvar/.test(document.querySelector('#toast').textContent), 'toast: ' + document.querySelector('#toast').textContent);
+  });
+  return res;
+};

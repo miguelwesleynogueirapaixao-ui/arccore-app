@@ -47,7 +47,7 @@
         if (!btn.classList.contains('armed')) { btn.classList.add('armed'); btn.textContent = `Confirmar: apagar ${feitas} respostas`; setTimeout(() => { btn.classList.remove('armed'); btn.textContent = 'Zerar estatísticas deste banco'; }, 5000); return; }
         const id = S.stBanco; const ks = [...S.resp.keys()].filter((k) => k.startsWith(id + '__'));
         ks.forEach((k) => S.resp.delete(k));
-        if (S.db) { for (const k of ks) { try { await S.db.doc('respostas/' + k).delete(); } catch {} } } else saveLocal();
+        if (S.db) { for (const k of ks) { try { await S.db.doc('respostas/' + k).delete(); } catch (e) { registrarErro('apagar respostas', e, false); } } } else saveLocal();
         toast('Estatísticas zeradas.'); renderAll(false);
       });
       dz.append(btn, el('span', { text: 'Apaga só as respostas deste banco. As questões continuam disponíveis.' }));

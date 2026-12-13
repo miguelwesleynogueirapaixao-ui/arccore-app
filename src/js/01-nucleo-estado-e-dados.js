@@ -55,4 +55,12 @@
   const saveLocal = () => { try { localStorage.setItem(LR, JSON.stringify(Object.fromEntries(S.resp))); } catch {} };
 
   const toast = (msg) => { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => (t.hidden = true), 2600); };
+  // v62: falhas não ficam mais caladas. Ficam no console e numa lista (ERROS) e, quando a falha perde algo seu, aparecem na tela.
+  const ERROS = [];
+  function registrarErro(onde, e, avisar = false) {
+    ERROS.push({ onde, erro: e?.code || String(e?.message || e), em: new Date().toISOString() });
+    if (ERROS.length > 50) ERROS.shift();
+    console.warn('[ARCCORE] ' + onde + ':', e?.code || e);
+    if (avisar) toast(typeof avisar === 'string' ? avisar : e?.code === 'quota_exceeded' ? 'Limite de armazenamento atingido.' : `Não consegui ${onde.split(' ')[0]} agora (${onde.split(' ').slice(1).join(' ')}). Verifique a conexão.`);
+  }
   const setSync = (on, txt) => { const s = $('#sync'); s.dataset.s = on ? 'on' : 'off'; s.lastElementChild.textContent = txt; };

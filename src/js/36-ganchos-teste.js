@@ -1,0 +1,9 @@
+  // ---------- v62: ganchos para os testes automáticos (ferramentas/testes) ----------
+  // Só faz algo quando a página de teste define window.__ARCCORE_TESTE__ antes de carregar o app. No uso normal não existe.
+  if (typeof window.__ARCCORE_TESTE__ === 'function') {
+    window.__ARCCORE_TESTE__({
+      S, ERROS, INTERVALOS, ETAPA_RETIDA, hoje, addDias, difDias, diaLocal, key, getResp,
+      srsDe, proximoSrs, gravar, atrasoMeta, parcelaDe, metaHoje,
+      valorResp, estimar, revsDe, proxRev, proximoTema, cronoHoje, intercalar, registrarErro,
+    });
+  }

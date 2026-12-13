@@ -139,7 +139,7 @@ Responda SOMENTE com um array JSON (pode ser [] se não houver questão completa
     try {
       if (ns.length) await S.db.doc('climports/' + imp).set({ id: imp, nome, em: new Date().toISOString(), total: ns.length, ns, status: erro ? 'parcial' : 'pronto' });
       else await S.db.doc('climports/' + imp).delete();
-    } catch {}
+    } catch (e) { registrarErro('salvar climports', e, true); }
     CLX.job = null; montarClx();
     const extra = [job.fora ? `${job.fora} não tratavam de classificação e ficaram de fora` : '', job.repetidas ? `${job.repetidas} já estavam no banco` : ''].filter(Boolean).join('; ');
     if (job.feitos && !erro) { CLX.aviso = `${job.feitos} ${job.feitos === 1 ? 'questão entrou' : 'questões entraram'} no banco.${extra ? ' ' + extra[0].toUpperCase() + extra.slice(1) + '.' : ''}`; CLX.arquivo = null; CLX.texto = ''; }
@@ -152,12 +152,12 @@ Responda SOMENTE com um array JSON (pode ser [] se não houver questão completa
     const ns = new Set(m.ns || []);
     for (const [k, q] of [...CLX.qs]) if (q.imp === imp || ns.has(q.n)) {
       CLX.qs.delete(k);
-      try { await S.db.doc('clquestoes/' + k).delete(); } catch {}
-      if (S.resp.has(k)) { S.resp.delete(k); try { await S.db.doc('respostas/' + k).delete(); } catch {} }
-      if (S.notas.has(k)) { S.notas.delete(k); try { await S.db.doc('notas/' + k).delete(); } catch {} }
-      if (S.hl.has(k)) { S.hl.delete(k); try { await S.db.doc('destaques/' + k).delete(); } catch {} }
+      try { await S.db.doc('clquestoes/' + k).delete(); } catch (e) { registrarErro('apagar clquestoes', e, false); }
+      if (S.resp.has(k)) { S.resp.delete(k); try { await S.db.doc('respostas/' + k).delete(); } catch (e) { registrarErro('apagar respostas', e, false); } }
+      if (S.notas.has(k)) { S.notas.delete(k); try { await S.db.doc('notas/' + k).delete(); } catch (e) { registrarErro('apagar notas', e, false); } }
+      if (S.hl.has(k)) { S.hl.delete(k); try { await S.db.doc('destaques/' + k).delete(); } catch (e) { registrarErro('apagar destaques', e, false); } }
     }
-    try { await S.db.doc('climports/' + imp).delete(); } catch {}
+    try { await S.db.doc('climports/' + imp).delete(); } catch (e) { registrarErro('apagar climports', e, false); }
     CLX.imps.delete(imp); CLX.armado = null; montarClx(); toast('Importação excluída.'); safeRender();
   }
   function cardAnexar() {

@@ -347,7 +347,7 @@
     del.addEventListener('click', async () => {
       if (!del.classList.contains('armed')) { del.classList.add('armed'); del.textContent = 'Confirmar exclusão'; setTimeout(() => { if (del.isConnected) { del.classList.remove('armed'); del.textContent = 'Excluir do histórico'; } }, 5000); return; }
       SIM.lista.delete(sim.id);
-      if (S.db) { try { await S.db.doc('simulados/' + sim.id).delete(); } catch {} } else saveSimLocal();
+      if (S.db) { try { await S.db.doc('simulados/' + sim.id).delete(); } catch (e) { registrarErro('apagar simulados', e, false); } } else saveSimLocal();
       SIM.modo = 'montar'; renderSim(); toast('Simulado excluído. As estatísticas dos bancos não mudam.');
     });
     v.replaceChildren(

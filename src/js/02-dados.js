@@ -2,14 +2,23 @@
   async function loadBancos() {
     const r = await fetch('bancos/index.json');
     const j = await r.json();
-    S.bancos = j.bancos;
-    await Promise.all(S.bancos.map(async (b) => {
-      const qr = await fetch(b.arquivo);
-      b.questoes = await qr.json();
-      b.porN = new Map(b.questoes.map((q) => [q.n, q]));
-      b.temas = [...new Set(b.questoes.map(temaDe))];
-      b.total = b.questoes.length;
+    // v62: cada banco carrega por conta própria; um arquivo com erro fica de fora e avisa, em vez de derrubar o app inteiro
+    const falhos = [];
+    await Promise.all(j.bancos.map(async (b) => {
+      try {
+        const qr = await fetch(b.arquivo);
+        if (!qr.ok) throw new Error('HTTP ' + qr.status);
+        const qs = await qr.json();
+        if (!Array.isArray(qs) || !qs.length) throw new Error('arquivo sem questões');
+        b.questoes = qs.filter((q) => q && q.n != null && q.alternativas && q.gabarito);
+        b.porN = new Map(b.questoes.map((q) => [q.n, q]));
+        b.temas = [...new Set(b.questoes.map(temaDe))];
+        b.total = b.questoes.length;
+      } catch (e) { b.falhou = true; falhos.push(b.titulo || b.id); registrarErro('carregar banco ' + b.id, e, false); }
     }));
+    S.bancos = j.bancos.filter((b) => !b.falhou);
+    if (!S.bancos.length) throw new Error('nenhum banco carregou');
+    if (falhos.length) setTimeout(() => toast(`Não consegui abrir: ${falhos.join(', ')}. Os outros bancos estão normais.`), 1500);
     if (!S.bancos.find((b) => b.id === S.bancoId)) S.bancoId = S.bancos[0]?.id;
     S.stBanco = S.bancoId;
   }
@@ -134,7 +143,7 @@
       conf: conf || null, srs: agenda.srs, dominada: agenda.dominada, refeita: null,
     };
     S.resp.set(k, reg);
-    if (!mesmoDia) { try { gmResposta(q, b, acertou, ant); } catch {} contarDia(b, acertou, conf); }
+    if (!mesmoDia) { try { gmResposta(q, b, acertou, ant); } catch (e) { registrarErro('recompensas', e, false); } contarDia(b, acertou, conf); }
     if (S.db) {
       try { await S.db.doc('respostas/' + k).set(reg); }
       catch (e) { toast(e?.code === 'quota_exceeded' ? 'Limite de armazenamento atingido.' : 'Não consegui salvar esta resposta. Tente de novo.'); }

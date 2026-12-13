@@ -218,7 +218,7 @@ Responda SOMENTE com um objeto JSON, sem texto antes ou depois:
   async function salvarImpIam(job, status) {
     const rec = { id: job.imp, em: job.em, tema: job.tema, subtema: job.subtema, original: job.original || {}, plano: job.plano || [], base: job.base, coment: job.coment, revisao: job.revisao || null,
       ns: job.ns, imagens: job.imgIds || [], texto: job.texto || '', status, atualizado: new Date().toISOString() };
-    try { await S.db.doc('iamimports/' + job.imp).set(rec); } catch {}
+    try { await S.db.doc('iamimports/' + job.imp).set(rec); } catch (e) { registrarErro('salvar iamimports', e, true); }
     IAM.imps.set(job.imp, rec);
   }
   async function salvarQuestoesIam(job) {
@@ -228,14 +228,14 @@ Responda SOMENTE com um objeto JSON, sem texto antes ou depois:
       if (!n) { n = proxNIam(job.ns.filter(Boolean)); job.ns[q.numero - 1] = n; }
       const reg = iamQuestaoBanco(job, q, n);
       IAM.qs.set(`${IAM.id}__${n}`, reg);
-      try { await S.db.doc(`iamquestoes/${IAM.id}__${n}`).set(reg); } catch {}
+      try { await S.db.doc(`iamquestoes/${IAM.id}__${n}`).set(reg); } catch (e) { registrarErro('salvar iamquestoes', e, true); }
     }
     montarIam();
   }
   // registra a última falha (para diagnóstico) e devolve a mensagem para a tela
   async function logIam(job, etapa, e) {
     const reg = { em: new Date().toISOString(), etapa, code: String(e?.code || ''), message: String(e?.message || e?.msgUser || e || '').slice(0, 500), trecho: String(e?.text || '').slice(0, 1500), imp: job?.imp || '' };
-    try { await S.db?.doc('iamlog/ultimo').set(reg); } catch {}
+    try { await S.db?.doc('iamlog/ultimo').set(reg); } catch (e) { registrarErro('salvar iamlog', e, true); }
     return reg;
   }
   function erroIam(e) {
@@ -306,7 +306,7 @@ Responda SOMENTE com um objeto JSON, sem texto antes ou depois:
     let erro = null;
     try {
       if (AP.cap.assets && IAM.imagens.length) {
-        for (const x of IAM.imagens) { try { const r = await AP.cap.assets.upload(x.file); if (r?.id) job.imgIds.push(r.id); } catch {} }
+        for (const x of IAM.imagens) { try { const r = await AP.cap.assets.upload(x.file); if (r?.id) job.imgIds.push(r.id); } catch (e) { registrarErro('enviar imagem IAMSPE', e, false); } }
       }
       const obj = await iamSample(promptIamPlano(job), job, files.length ? { images: files } : {}, 'plano');
       if (obj && obj.legivel === false) throw { msgUser: 'O Claude não conseguiu ler a questão: ' + (iamTxt(obj.pedido_esclarecimento) || 'a imagem está ilegível.') + ' Envie um print mais nítido ou cole o texto.' };
@@ -351,13 +351,13 @@ Responda SOMENTE com um objeto JSON, sem texto antes ou depois:
     const ns = new Set(m.ns || []);
     for (const [k, q] of [...IAM.qs]) if (q.imp === imp || ns.has(q.n)) {
       IAM.qs.delete(k);
-      try { await S.db.doc('iamquestoes/' + k).delete(); } catch {}
-      if (S.resp.has(k)) { S.resp.delete(k); try { await S.db.doc('respostas/' + k).delete(); } catch {} }
-      if (S.notas.has(k)) { S.notas.delete(k); try { await S.db.doc('notas/' + k).delete(); } catch {} }
-      if (S.hl.has(k)) { S.hl.delete(k); try { await S.db.doc('destaques/' + k).delete(); } catch {} }
+      try { await S.db.doc('iamquestoes/' + k).delete(); } catch (e) { registrarErro('apagar iamquestoes', e, false); }
+      if (S.resp.has(k)) { S.resp.delete(k); try { await S.db.doc('respostas/' + k).delete(); } catch (e) { registrarErro('apagar respostas', e, false); } }
+      if (S.notas.has(k)) { S.notas.delete(k); try { await S.db.doc('notas/' + k).delete(); } catch (e) { registrarErro('apagar notas', e, false); } }
+      if (S.hl.has(k)) { S.hl.delete(k); try { await S.db.doc('destaques/' + k).delete(); } catch (e) { registrarErro('apagar destaques', e, false); } }
     }
-    if (AP.cap.assets) for (const id of m.imagens || []) { try { await AP.cap.assets.delete(id); } catch {} }
-    try { await S.db.doc('iamimports/' + imp).delete(); } catch {}
+    if (AP.cap.assets) for (const id of m.imagens || []) { try { await AP.cap.assets.delete(id); } catch (e) { registrarErro('apagar arquivo', e, false); } }
+    try { await S.db.doc('iamimports/' + imp).delete(); } catch (e) { registrarErro('apagar iamimports', e, false); }
     IAM.imps.delete(imp); IAM.armado = null; if (IAM.ver === imp) IAM.ver = null;
     montarIam(); toast('Questão original e suas 10 questões excluídas.'); safeRender(); renderIam();
   }

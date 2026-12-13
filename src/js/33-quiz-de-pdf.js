@@ -44,7 +44,7 @@
       montarBancoGerado(meta, snap.docs.map((d) => d.data()));
       safeRender();
       if (S.view === 'pdfquiz') renderPdfQuiz();
-    } catch {}
+    } catch (e) { registrarErro('carregar questões do Quiz de PDF', e, 'Não consegui carregar as questões de um Quiz de PDF. Recarregue a página.'); }
   }
   function ouvirGerados(db) {
     db.collection('gerados').limit(200).onSnapshot((snap) => {
@@ -218,7 +218,7 @@ Responda SOMENTE com um array JSON de ${l.k} ${l.k === 1 ? 'objeto' : 'objetos'}
           const rec = { banco: id, assetId: r.id, nome: arquivo.name, titulo, tamanho: r.sizeBytes || arquivo.size, em: meta.em };
           AP.uploads.set(id, rec); AP.docKey = null;
           await S.db.doc('apostilas/' + id).set(rec);
-        } catch {}
+        } catch (e) { registrarErro('guardar PDF do Quiz de PDF', e, false); }
       }
       const pend = meta.pendentes || [];
       const base = Math.max(0, ...job.qs.map((q) => q.n), ...pend.map((x) => x.inicio + x.k - 1)) + 1;
@@ -242,7 +242,7 @@ Responda SOMENTE com um array JSON de ${l.k} ${l.k === 1 ? 'objeto' : 'objetos'}
     if (meta && S.db) {
       meta.pendentes = (meta.pendentes || []).concat(falhas).sort((a, z) => a.inicio - z.inicio);
       meta.total = job.qs.length; meta.status = meta.pendentes.length ? 'parcial' : 'pronto';
-      if (novo && !meta.total) { try { await S.db.doc('gerados/' + id).delete(); } catch {} if (meta.pdfAsset) { try { await S.db.doc('apostilas/' + id).delete(); await AP.cap.assets?.delete(meta.pdfAsset); } catch {} AP.uploads.delete(id); } }
+      if (novo && !meta.total) { try { await S.db.doc('gerados/' + id).delete(); } catch (e) { registrarErro('apagar gerados', e, false); } if (meta.pdfAsset) { try { await S.db.doc('apostilas/' + id).delete(); await AP.cap.assets?.delete(meta.pdfAsset); } catch (e) { registrarErro('apagar PDF do Quiz de PDF', e, false); } AP.uploads.delete(id); } }
       else await salvarMetaGQ(job, meta);
     }
     const feitos = job.feitos;
@@ -258,11 +258,11 @@ Responda SOMENTE com um array JSON de ${l.k} ${l.k === 1 ? 'objeto' : 'objetos'}
     try {
       const snap = await S.db.collection('gquestoes').where('banco', '==', id).limit(1000).get();
       for (const d of snap.docs) await S.db.doc('gquestoes/' + d.id).delete();
-      for (const k of [...S.resp.keys()]) if (k.startsWith(id + '__')) { S.resp.delete(k); try { await S.db.doc('respostas/' + k).delete(); } catch {} }
-      for (const k of [...S.notas.keys()]) if (k.startsWith(id + '__')) { S.notas.delete(k); try { await S.db.doc('notas/' + k).delete(); } catch {} }
-      for (const k of [...S.hl.keys()]) if (k.startsWith(id + '__')) { S.hl.delete(k); try { await S.db.doc('destaques/' + k).delete(); } catch {} }
-      if (AP.uploads.has(id)) { AP.uploads.delete(id); try { await S.db.doc('apostilas/' + id).delete(); } catch {} }
-      if (meta?.pdfAsset && AP.cap.assets) { try { await AP.cap.assets.delete(meta.pdfAsset); } catch {} }
+      for (const k of [...S.resp.keys()]) if (k.startsWith(id + '__')) { S.resp.delete(k); try { await S.db.doc('respostas/' + k).delete(); } catch (e) { registrarErro('apagar respostas', e, false); } }
+      for (const k of [...S.notas.keys()]) if (k.startsWith(id + '__')) { S.notas.delete(k); try { await S.db.doc('notas/' + k).delete(); } catch (e) { registrarErro('apagar notas', e, false); } }
+      for (const k of [...S.hl.keys()]) if (k.startsWith(id + '__')) { S.hl.delete(k); try { await S.db.doc('destaques/' + k).delete(); } catch (e) { registrarErro('apagar destaques', e, false); } }
+      if (AP.uploads.has(id)) { AP.uploads.delete(id); try { await S.db.doc('apostilas/' + id).delete(); } catch (e) { registrarErro('apagar apostilas', e, false); } }
+      if (meta?.pdfAsset && AP.cap.assets) { try { await AP.cap.assets.delete(meta.pdfAsset); } catch (e) { registrarErro('apagar arquivo', e, false); } }
       await S.db.doc('gerados/' + id).delete();
       GQ.metas.delete(id); removerBancoGerado(id); GQ.armado = null;
       toast('Quiz excluído.'); safeRender(); renderPdfQuiz();

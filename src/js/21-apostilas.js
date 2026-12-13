@@ -47,7 +47,7 @@
       const rec = { banco: b.id, assetId: r.id, nome: file.name, titulo: file.name.replace(/\.pdf$/i, ''), tamanho: r.sizeBytes || file.size, em: new Date().toISOString() };
       AP.uploads.set(b.id, rec);
       if (S.db) await S.db.doc('apostilas/' + b.id).set(rec);
-      if (anterior?.assetId) { try { await assets.delete(anterior.assetId); } catch {} }
+      if (anterior?.assetId) { try { await assets.delete(anterior.assetId); } catch (e) { registrarErro('apagar arquivo', e, false); } }
       AP.docKey = null; toast('Apostila adicionada.'); renderApostilas();
     } catch (e) {
       toast(e?.code === 'quota_exceeded' ? 'Sem espaço para mais arquivos neste app.' : e?.code === 'unsupported_type' ? 'Este tipo de arquivo não é aceito. Use PDF.' : 'Não consegui enviar a apostila. Tente de novo.');
@@ -56,8 +56,8 @@
   async function removerEnvio(b) {
     const up = AP.uploads.get(b.id); if (!up) return;
     AP.uploads.delete(b.id);
-    if (S.db) { try { await S.db.doc('apostilas/' + b.id).delete(); } catch {} }
-    if (AP.cap.assets && up.assetId) { try { await AP.cap.assets.delete(up.assetId); } catch {} }
+    if (S.db) { try { await S.db.doc('apostilas/' + b.id).delete(); } catch (e) { registrarErro('apagar apostilas', e, false); } }
+    if (AP.cap.assets && up.assetId) { try { await AP.cap.assets.delete(up.assetId); } catch (e) { registrarErro('apagar arquivo', e, false); } }
     AP.docKey = null; toast(b.apostila ? 'Voltou para a apostila padrão do bloco.' : 'Apostila removida.'); renderApostilas();
   }
   async function baixarApostila(a) {

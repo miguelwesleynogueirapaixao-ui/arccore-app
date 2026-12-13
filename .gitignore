@@ -5,3 +5,4 @@ __pycache__/
 *.jks
 *.apk
 .env
+node_modules/

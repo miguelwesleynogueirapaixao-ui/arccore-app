@@ -19,9 +19,23 @@ Hoje o app roda como um artifact do Claude (banco de dados e IA vêm do próprio
 
 ## Publicar uma versão nova
 
-1. `python3 ferramentas/validar_bancos.py` (tem que terminar com 0 erros)
-2. `python3 ferramentas/montar.py` (gera `dist/index.html`)
-3. Publicar `dist/index.html` + `bancos/` + `apostilas/` no artifact
-4. Registrar a mudança no `CHANGELOG.md` e fazer o commit
+1. `python3 ferramentas/verificar.py` — confere os bancos, monta `dist/index.html`, checa a sintaxe e roda os 48 testes automáticos. Só siga se terminar com **TUDO CERTO**.
+2. Publicar `dist/index.html` (e `bancos/` ou `apostilas/` se mudaram) no artifact.
+3. Registrar a mudança no `CHANGELOG.md` e fazer o commit.
 
 Nunca edite `dist/index.html` direto: ele é refeito a partir de `src/` a cada montagem.
+
+## Testes automáticos
+
+Ficam em `ferramentas/testes/`. Eles abrem o app de verdade num Chrome sem janela, com o relógio parado em 13/12/2026, e conferem:
+
+- revisão espaçada (cada degrau, chute, dúvida, dominada, respostas antigas);
+- refazer no mesmo dia (não apaga o erro nem conta duas vezes);
+- meta acumulada e "Colocar em dias";
+- previsão de nota;
+- cronograma (vencimentos, atrasos, adiamento, próximo tema);
+- ordem mista de todos os bancos;
+- mais de 1.000 respostas, Baixar backup e Restaurar backup;
+- um banco de questões com defeito não derruba o app.
+
+Quando mudar uma regra de propósito, atualize o teste correspondente em `ferramentas/testes/casos.js` no mesmo commit.

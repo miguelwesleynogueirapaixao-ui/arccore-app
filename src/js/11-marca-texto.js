@@ -234,7 +234,7 @@
     else if (x.feitas % 15 === 0) setTimeout(() => aviso15(x), 500);
     if (x.feitas % 10 === 0) setTimeout(() => { try { gmBloco(x); } catch (e) { console.warn(e); } }, x.feitas === meta || marco ? 2200 : 650);
     atualizarChama(); atualizarDiaBtn(marco);
-    if (S.db) { try { await S.db.doc('dias/' + d).set(x); } catch {} } else saveLocalMap(LD, S.dias);
+    if (S.db) { try { await S.db.doc('dias/' + d).set(x); } catch (e) { registrarErro('salvar dias', e, true); } } else saveLocalMap(LD, S.dias);
   }
   function sequencia() {
     let d = hoje(); if (!(S.dias.get(d)?.feitas > 0)) d = addDias(d, -1);
@@ -243,13 +243,13 @@
   }
   async function salvarMeta(v) {
     S.cfgG.metaDiaria = v;
-    if (S.db) { try { await S.db.doc('config/geral').set({ ...S.cfgG }); } catch {} } else { try { localStorage.setItem(LC, JSON.stringify(S.cfgG)); } catch {} }
+    if (S.db) { try { await S.db.doc('config/geral').set({ ...S.cfgG }); } catch (e) { registrarErro('salvar config', e, true); } } else { try { localStorage.setItem(LC, JSON.stringify(S.cfgG)); } catch {} }
   }
 
   // caderno de erros
   async function salvarNota(bId, q, texto) {
     const k = key(bId, q.n);
-    if (!texto) { S.notas.delete(k); if (S.db) { try { await S.db.doc('notas/' + k).delete(); } catch {} } else saveLocalMap(LN, S.notas); return; }
+    if (!texto) { S.notas.delete(k); if (S.db) { try { await S.db.doc('notas/' + k).delete(); } catch (e) { registrarErro('apagar notas', e, false); } } else saveLocalMap(LN, S.notas); return; }
     const rec = { banco: bId, n: q.n, tema: temaDe(q), subtema: subDe(q), texto, em: new Date().toISOString() };
     S.notas.set(k, rec);
     if (S.db) { try { await S.db.doc('notas/' + k).set(rec); } catch { toast('Não consegui salvar a anotação. Tente de novo.'); } } else saveLocalMap(LN, S.notas);

@@ -92,7 +92,7 @@
     const x = JSON.parse(JSON.stringify(S.dias.get(d) || { dia: d, feitas: 0, certas: 0, conf: {}, porBanco: {} }));
     x.uso = (x.uso || 0) + USO.pend; x.usoRev = (x.usoRev || 0) + USO.pendRev; USO.pend = 0; USO.pendRev = 0;
     S.dias.set(d, x);
-    if (S.db) { try { await S.db.doc('dias/' + d).set(x); } catch {} } else saveLocalMap(LD, S.dias);
+    if (S.db) { try { await S.db.doc('dias/' + d).set(x); } catch (e) { registrarErro('salvar dias', e, true); } } else saveLocalMap(LD, S.dias);
   }
   setInterval(() => {
     if (document.hidden) return;

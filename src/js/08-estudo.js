@@ -53,9 +53,9 @@
     return Math.floor(p.total / p.dias) + (i < p.total % p.dias ? 1 : 0);
   }
   const metaHoje = () => (S.cfgG.metaDiaria || 20) + atrasoMeta();
-  async function salvarCfg() { if (S.db) { try { await S.db.doc('config/geral').set({ ...S.cfgG }); } catch {} } else { try { localStorage.setItem(LC, JSON.stringify(S.cfgG)); } catch {} } }
+  async function salvarCfg() { if (S.db) { try { await S.db.doc('config/geral').set({ ...S.cfgG }); } catch (e) { registrarErro('salvar config', e, true); } } else { try { localStorage.setItem(LC, JSON.stringify(S.cfgG)); } catch {} } }
   async function zerarAtraso() {
     S.cfgG.acumuloDesde = hoje(); S.cfgG.parcela = null;
-    if (S.db) { try { await S.db.doc('config/geral').set({ ...S.cfgG }); } catch {} } else { try { localStorage.setItem(LC, JSON.stringify(S.cfgG)); } catch {} }
+    if (S.db) { try { await S.db.doc('config/geral').set({ ...S.cfgG }); } catch (e) { registrarErro('salvar config', e, true); } } else { try { localStorage.setItem(LC, JSON.stringify(S.cfgG)); } catch {} }
     toast('Atraso zerado. A meta de hoje voltou ao normal.'); renderInicio();
   }

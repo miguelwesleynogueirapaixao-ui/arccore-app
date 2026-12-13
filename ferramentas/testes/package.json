@@ -1,0 +1,7 @@
+{
+  "name": "arccore-testes",
+  "private": true,
+  "description": "Testes automáticos do ARCCORE R+ (rodam o app num Chrome sem janela)",
+  "scripts": { "test": "node rodar_testes.js" },
+  "dependencies": { "playwright-core": "^1.49.0" }
+}

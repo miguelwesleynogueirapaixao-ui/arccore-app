@@ -176,7 +176,7 @@ Responda SOMENTE com um objeto JSON: {"titulo":"Tema do material inteiro","subti
     } catch (e) { erro = e; }
     RZ.job = null;
     if (erro) {
-      if (meta) { try { await S.db.doc('resumos/' + id).delete(); } catch {} RZ.metas.delete(id); }
+      if (meta) { try { await S.db.doc('resumos/' + id).delete(); } catch (e) { registrarErro('apagar resumos', e, false); } RZ.metas.delete(id); }
       RZ.erro = erro.code === 'invalid_json' ? 'O Claude não devolveu a revisão no formato esperado. Tente de novo.' : erroGeracao(erro).replace('Algumas etapas falharam. O que ficou pronto foi salvo.', 'A geração falhou. Tente de novo.').replace(' O que já estava pronto foi salvo.', '');
     } else { RZ.arquivos = []; RZ.titulo = ''; RZ.cron = ''; RZ.quiz = null; RZ.temaQ = null; toast('Revisão pronta. Ela já está no Cronograma e vai no e-mail das revisões.'); abrirResumo(id); }
     renderPdfQuiz();
@@ -190,14 +190,14 @@ Responda SOMENTE com um objeto JSON: {"titulo":"Tema do material inteiro","subti
       const r = await AP.cap.assets.upload(new File([blob], nomePdfRz(meta), { type: 'application/pdf' }), { type: 'application/pdf' });
       meta.pdfAsset = r.id; meta.pdfNome = nomePdfRz(meta); meta.pdfEm = new Date().toISOString();
       await S.db.doc('resumos/' + meta.id).set({ ...meta });
-    } catch {} finally { RZ.subindo.delete(meta.id); }
+    } catch (e) { registrarErro('guardar PDF da revisão rápida', e, false); } finally { RZ.subindo.delete(meta.id); }
   }
   const nomePdfRz = (m) => `ARCCORE Revisão rápida - ${String(m.titulo || 'tema').replace(/[\\/:*?"<>|]+/g, ' ').slice(0, 70).trim()}.pdf`;
   async function excluirResumo(id) {
     const m = RZ.metas.get(id); if (!m) return;
     try {
       await S.db.doc('resumos/' + id).delete();
-      if (m.pdfAsset && AP.cap.assets) { try { await AP.cap.assets.delete(m.pdfAsset); } catch {} }
+      if (m.pdfAsset && AP.cap.assets) { try { await AP.cap.assets.delete(m.pdfAsset); } catch (e) { registrarErro('apagar arquivo', e, false); } }
       RZ.metas.delete(id); RZ.armado = null; toast('Revisão excluída.'); renderPdfQuiz();
     } catch { toast('Não consegui excluir agora. Tente de novo.'); }
   }
@@ -297,7 +297,7 @@ Responda SOMENTE com um objeto JSON: {"titulo":"Tema do material inteiro","subti
     }
     let vfImg = null; let vfPag = 0;
     if (c.vf) {
-      try { vfImg = rzInvertido(`Resposta do V ou F: ${c.vf.v ? 'VERDADEIRO' : 'FALSO'}.${c.vf.e ? ' ' + c.vf.e : ''}`); } catch {}
+      try { vfImg = rzInvertido(`Resposta do V ou F: ${c.vf.v ? 'VERDADEIRO' : 'FALSO'}.${c.vf.e ? ' ' + c.vf.e : ''}`); } catch (e) { registrarErro('desenhar resposta V ou F', e, false); }
       conteudo.push({ ...rzCaixa('DESAFIO · VERDADEIRO OU FALSO', C.acc, C.accSoft, [
         { text: c.vf.a, bold: true, fontSize: 10.5, color: C.ink, margin: [0, 0, 0, 6] },
         { text: [{ text: '(   ) Verdadeiro     (   ) Falso', bold: true, color: C.acc }, { text: vfImg ? '     Resposta de cabeça para baixo no rodapé desta página.' : '', italics: true, color: C.ink3, fontSize: 8.5 }], fontSize: 9.5 }]), id: 'rz-vf', unbreakable: true, margin: [0, 12, 0, 10] });
