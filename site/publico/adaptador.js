@@ -306,7 +306,9 @@ ${compra}<button type="button" class="sec" id="arc-verificar">Já comprei: verif
     } catch (e) { throw Object.assign(new Error('sem conexão'), { code: opts.signal?.aborted ? 'cancelled' : 'upstream_error' }); }
     if (!r.ok) {
       let j = {}; try { j = await r.json(); } catch {}
-      throw Object.assign(new Error(j.mensagem || 'erro ' + r.status), { code: j.erro || (r.status === 413 ? 'prompt_too_large' : r.status === 401 || r.status === 403 ? 'unauthorized' : 'upstream_error') });
+      const code = j.erro || (r.status === 413 ? 'prompt_too_large' : r.status === 401 || r.status === 403 ? 'unauthorized' : 'upstream_error');
+      if (code === 'sem_credito') atualizarCreditos();
+      throw Object.assign(new Error(j.mensagem || 'erro ' + r.status), { code, msgUser: MSG_PROPRIAS.includes(code) ? j.mensagem : undefined });
     }
     const leitor = r.body.getReader(); const dec = new TextDecoder();
     let resto = '', texto = '', fimOk = false, falha = null, uso = null;
@@ -326,10 +328,35 @@ ${compra}<button type="button" class="sec" id="arc-verificar">Já comprei: verif
       }
     } catch (e) { if (opts.signal?.aborted) throw Object.assign(new Error('cancelado'), { code: 'cancelled' }); throw Object.assign(new Error('conexão interrompida'), { code: 'upstream_error' }); }
     registrarUso(uso);
-    if (falha) throw Object.assign(new Error(falha.mensagem || falha.erro), { code: falha.erro });
+    atualizarCreditos();
+    if (falha) throw Object.assign(new Error(falha.mensagem || falha.erro), { code: falha.erro, msgUser: MSG_PROPRIAS.includes(falha.erro) ? falha.mensagem : undefined });
     if (!fimOk) throw Object.assign(new Error('resposta cortada'), { code: 'upstream_error' });
     return texto;
   }
+  // ---------------- créditos da Engenharia Reversa (alunos) ----------------
+  const MSG_PROPRIAS = ['sem_credito', 'so_engenharia', 'sem_acesso', 'unauthorized', 'api_sem_credito'];
+  let saldoCreditos = null;
+  async function atualizarCreditos() {
+    if (!usuario || acesso?.papel === 'admin') return;
+    const { data } = await sb.from('creditos').select('saldo').maybeSingle();
+    saldoCreditos = data?.saldo ?? 0; pintarCreditos();
+  }
+  function pintarCreditos() {
+    const alvo = document.getElementById('iam-go'); if (!alvo || acesso?.papel === 'admin' || saldoCreditos === null) return;
+    let caixa = document.getElementById('arc-creditos');
+    if (!caixa) {
+      caixa = document.createElement('p'); caixa.id = 'arc-creditos'; caixa.className = 'hint';
+      caixa.style.cssText = 'margin:10px 0 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap';
+      (alvo.parentElement || alvo).insertAdjacentElement('afterend', caixa);
+    }
+    const txt = `Seus créditos: ${saldoCreditos} · cada geração usa 1 crédito (R$ ${CFG.preco || '15'}).`;
+    if (caixa.dataset.txt === txt) return; caixa.dataset.txt = txt;
+    caixa.textContent = txt;
+    if (CFG.creditos) { const a = document.createElement('a'); a.href = CFG.creditos; a.target = '_blank'; a.rel = 'noopener'; a.className = 'btn sm'; a.textContent = 'Comprar créditos'; caixa.append(a); }
+  }
+  new MutationObserver(() => { if (document.getElementById('iam-go') && !document.getElementById('arc-creditos')) { if (saldoCreditos === null) atualizarCreditos(); else pintarCreditos(); } })
+    .observe(document.documentElement, { childList: true, subtree: true });
+
   const sample = {
     limits: async () => ({ images: { maxCount: 10 } }),
     text: (prompt, opts) => gerarTexto(prompt, opts),

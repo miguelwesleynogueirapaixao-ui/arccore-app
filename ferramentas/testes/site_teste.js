@@ -117,6 +117,12 @@ const srv = http.createServer((q, r) => {
     const id = await p.evaluate(async () => (await (await window.claude.use('assets')).upload(new File(['%PDF'], 'a.pdf', { type: 'application/pdf' }))).id);
     return await p.evaluate((i) => window.__sb.arquivos.has(i), id);
   });
+  await t('Aluno vê o saldo de créditos na Engenharia Reversa (R$ 15 por uso)', async () => {
+    await p.evaluate(() => { const b = document.querySelector('#tab-iamspe'); if (b) b.click(); else window.__T.go?.('iamspe'); });
+    await p.waitForSelector('#arc-creditos', { timeout: 8000 });
+    const txt = await p.textContent('#arc-creditos');
+    return /Seus créditos: 3/.test(txt) && /R\$ 15/.test(txt) ? true : txt;
+  });
   await t('Ao recarregar a página continua logado', async () => {
     await p.reload(); await p.waitForFunction(() => window.__T?.S?.respPronta, null, { timeout: 15000 });
     return !(await p.$('#arc-login'));

@@ -17,6 +17,14 @@ troca o que o Claude oferecia por serviços próprios.
 - Questões e apostilas não ficam soltas no site: saem só por `api/banco.js`, que confere login e acesso.
 - Liberar alguém à mão: Supabase → Table Editor → `acessos` → Insert row (e-mail em minúsculas).
 
+## Hotmart e créditos
+
+- Webhook da Hotmart (versão 2) → `https://<site>/api/hotmart`. Confere o hottok.
+- Produto de acesso: compra aprovada dá 12 meses (soma ao que faltava); reembolso ou chargeback bloqueia.
+- Produtos de créditos: cada aprovação soma a quantidade; estorno tira o que sobrou. Tudo registrado em `vendas` e `movimentos`.
+- Aluno: IA só na Engenharia Reversa. A 1ª etapa gasta 1 crédito (volta se falhar); as etapas seguintes valem por 6 h (até 8).
+- Dono (`papel = admin`): tudo liberado, sem crédito.
+
 ## Arquivos
 
 - `site/publico/adaptador.js` — a ponte e a tela de login.
@@ -35,6 +43,13 @@ troca o que o Claude oferecia por serviços próprios.
 | `ANTHROPIC_API_KEY` | Chave da API da Anthropic (`sk-ant-...`) | **sim** |
 | `ARCCORE_EMAILS` | E-mails que podem usar a IA enquanto não houver limite por aluno (separados por vírgula) | não |
 | `ARCCORE_COMPRA_URL` | Opcional. Link da página de compra mostrado a quem não tem acesso | não |
+| `SUPABASE_SECRET_KEY` | Secret key do Supabase (`sb_secret_...`), para o servidor gravar acessos e créditos | **sim** |
+| `HOTMART_HOTTOK` | Hottok da Hotmart (Ferramentas → Webhook) | **sim** |
+| `ARCCORE_HOTMART_ACESSO` | Id do produto da Hotmart que dá 12 meses de acesso | não |
+| `ARCCORE_HOTMART_CREDITOS` | Produtos de créditos: `id=quantidade`, separados por vírgula | não |
+| `ARCCORE_CREDITOS_URL` | Link de compra de créditos mostrado na Engenharia Reversa | não |
+| `ARCCORE_PRECO_CREDITO` | Preço mostrado por crédito (padrão `15`) | não |
+| `ARCCORE_MODELO_ALUNO` | Opcional. Modelo da IA para alunos (padrão: o mesmo do dono) | não |
 | `ARCCORE_MODELO` | Opcional. Padrão `claude-opus-5-5` | não |
 | `ARCCORE_ESFORCO` | Opcional. `low`, `medium` (padrão) ou `high` | não |
 

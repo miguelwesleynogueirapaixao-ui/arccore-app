@@ -13,6 +13,8 @@
   const tabelaAcessos = () => ({
     select: () => ({ maybeSingle: async () => ({ data: sessao ? S.acessos.get(sessao.user.email) || null : null, error: null }) }),
   });
+  S.saldo = 3;
+  const tabelaCreditos = () => ({ select: () => ({ maybeSingle: async () => ({ data: sessao ? { saldo: S.saldo } : null, error: null }) }) });
   const tabela = () => {
     const f = []; let de = 0, ate = Infinity; let op = 'select', valor = null;
     const q = {
@@ -48,7 +50,7 @@
         onAuthStateChange: () => ({ data: { subscription: { unsubscribe() {} } } }),
         signOut: async () => { sessao = null; sessionStorage.removeItem('sb-falso'); },
       },
-      from: (t) => (t === 'acessos' ? tabelaAcessos() : tabela()),
+      from: (t) => (t === 'acessos' ? tabelaAcessos() : t === 'creditos' ? tabelaCreditos() : tabela()),
       storage: { from: () => ({
         upload: async (id, file) => { arquivos.set(id, file); return { data: { path: id }, error: null }; },
         remove: async (ids) => { ids.forEach((i) => arquivos.delete(i)); return { data: null, error: null }; },
