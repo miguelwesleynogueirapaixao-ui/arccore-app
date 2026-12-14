@@ -40,7 +40,7 @@
     if (!bancosLista().length) return null;
     const x = estadoSimDia(); const feito = x.s?.status === 'entregue';
     return el('div', { class: 'pv-faixa-ini sd-ini' + (x.s ? '' : ' pend') + (feito ? ' feito' : '') },
-      el('span', {}, el('b', { text: 'Simulado do dia' }), ' · ', x.txt),
+      el('span', {}, el('b', { text: 'Simulado do dia' }), x.txt),
       el('span', { class: 'sd-acoes' },
         el('button', { class: 'linkbtn', id: 'sd-abrir-ini', onclick: () => abrirSimDia('real'), text: feito ? 'Ver resultado' : x.s ? 'Continuar' : 'Modo padrão' }),
         !x.s ? el('button', { class: 'linkbtn', onclick: () => abrirSimDia('estudo'), text: 'Modo tutor' }) : null));

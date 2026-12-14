@@ -235,12 +235,12 @@
   // faixa curta na tela inicial
   function faixaProva() {
     const p = S.cfgG.prova;
-    if (!p?.data) return el('div', { class: 'pv-faixa-ini vazio' }, el('span', { text: 'Tem data de prova? Veja sua nota prevista e um plano diário até lá.' }), el('button', { class: 'linkbtn', onclick: () => go('prova'), text: 'Configurar prova' }));
+    if (!p?.data) return el('div', { class: 'pv-faixa-ini pv-ini vazio' }, el('span', { text: 'Tem data de prova? Veja sua nota prevista e um plano diário até lá.' }), el('button', { class: 'linkbtn', onclick: () => go('prova'), text: 'Configurar prova' }));
     const dias = difDias(hoje(), p.data); if (dias < 0) return null;
     const est = estimar(p); const corte = corteDe(p);
     const cards = contaCardsHoje();
-    return el('div', { class: 'pv-faixa-ini' },
-      el('span', {}, el('b', { text: `${p.banca} em ${dias} ${dias === 1 ? 'dia' : 'dias'}` }), ` · nota prevista ${pctTxt(est.nota)} (corte ${pctTxt(corte)})`, cards ? ` · ${cards} flashcards hoje` : ''),
+    return el('div', { class: 'pv-faixa-ini pv-ini' },
+      el('span', {}, el('b', { text: `${p.banca} em ${dias} ${dias === 1 ? 'dia' : 'dias'}` }), `Nota prevista ${pctTxt(est.nota)} (corte ${pctTxt(corte)})`, cards ? ` · ${cards} flashcards hoje` : ''),
       el('button', { class: 'linkbtn', onclick: () => go('prova'), text: 'Ver plano de hoje' }));
   }
 

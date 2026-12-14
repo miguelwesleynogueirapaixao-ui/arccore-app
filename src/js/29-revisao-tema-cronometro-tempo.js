@@ -325,13 +325,13 @@
   // faixa curta na tela inicial
   function faixaCrono() {
     const x = cronoHoje();
-    if (!x.ativo) return el('div', { class: 'pv-faixa-ini vazio' }, el('span', { text: `Monte seu cronograma: cadastre o tema do dia e o app lembra as revisões em ${x.c.intervalos.join(', ')} dias.` }), el('button', { class: 'linkbtn', onclick: () => go('cronograma'), text: 'Abrir cronograma' }));
+    if (!x.ativo) return el('div', { class: 'pv-faixa-ini cr-ini vazio' }, el('span', { text: `Monte seu cronograma: cadastre o tema do dia e o app lembra as revisões em ${x.c.intervalos.join(', ')} dias.` }), el('button', { class: 'linkbtn', onclick: () => go('cronograma'), text: 'Abrir cronograma' }));
     const partes = [];
     if (x.revs.length) partes.push(`${x.revs.length} ${x.revs.length === 1 ? 'revisão de tema' : 'revisões de tema'} hoje${x.atrasadas ? ` (${x.atrasadas} atrasadas)` : ''}`);
     if (x.novoDevido) { const p = crFila(x.c)[0]; partes.push(x.atrasoNovo ? `tema novo atrasado ${x.atrasoNovo} ${x.atrasoNovo === 1 ? 'dia' : 'dias'}` : `hoje é dia de tema novo${p ? `: ${p.nome}` : ''}`); }
     const pend = partes.length > 0;
     return el('div', { class: 'pv-faixa-ini cr-ini' + (pend ? ' pend' : '') },
-      el('span', {}, el('b', { text: 'Cronograma' }), ' · ', pend ? partes.join(' · ') : `em dia · próximo tema novo ${fmtDia(x.novo)} (${fmtCurto(x.novo)})`),
+      el('span', {}, el('b', { text: 'Cronograma' }), pend ? partes.join(' · ') : `em dia · próximo tema novo ${fmtDia(x.novo)} (${fmtCurto(x.novo)})`),
       x.revs.length ? el('button', { class: 'linkbtn', onclick: () => escolherRevDia(), text: 'Abrir 10 questões' }) : null,
       el('button', { class: 'linkbtn', onclick: () => go('cronograma'), text: pend ? 'Ver o que fazer' : 'Abrir cronograma' }));
   }
