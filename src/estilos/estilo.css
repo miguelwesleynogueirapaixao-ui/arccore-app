@@ -1543,3 +1543,35 @@ html { background: var(--bg); } body { background: transparent !important; }
 @media (max-width: 760px) { .uso-kpis .kpi { padding-left: 0 !important; padding-right: 10px; } .uso-kpis .kpi:nth-child(even) { padding-left: 14px !important; } }
 .uso-card > .uso-kpis { min-width: 0; max-width: 100%; } .uso-kpis .sub { overflow-wrap: anywhere; }
 .uso-card { grid-template-columns: minmax(0, 1fr); }
+
+/* ==========================================================================
+   v72: cartão de cada subespecialidade com foto de capa e ícone próprio.
+   As fotos ficam em estilos/capas.css (--capa por data-banco).
+   ========================================================================== */
+.bank { position: relative; overflow: hidden; }
+.bank.com-capa { padding-top: 0 !important; }
+.bank-capa { position: relative; height: 128px; margin: 0 -24px; background: var(--capa) center / cover no-repeat; }
+.bank-capa::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, color-mix(in srgb, var(--surface) 55%, transparent) 75%, var(--surface) 100%); }
+.bank-capa::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, color-mix(in srgb, var(--cor-banco) 35%, transparent), transparent 55%); mix-blend-mode: multiply; }
+.bank-head { display: flex !important; align-items: center; gap: 14px; }
+.bank.com-capa .bank-head { margin-top: -40px; position: relative; z-index: 2; align-items: flex-end; }
+.bank-head .bank-tit { flex: 1; min-width: 0; }
+.bank-head .ring { flex: none; }
+.bank.com-capa .bank-head .ring { align-self: flex-end; }
+.bank h2 .bdot { display: none; }
+.bank-ico { flex: none; width: 56px; height: 56px; border-radius: 17px; display: grid; place-items: center; color: #fff;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--cor-banco) 82%, #fff), var(--cor-banco));
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--cor-banco) 40%, transparent), inset 0 0 0 1px rgba(255, 255, 255, .25); border: 3px solid var(--surface); }
+.bank:not(.com-capa) .bank-ico { width: 46px; height: 46px; border-radius: 14px; border: 0; }
+.bank-ico svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.bank-ico svg .ac { fill: currentColor; stroke: none; }
+.bank-ico svg .ac-s { stroke: rgba(255, 255, 255, .75); }
+.bank.com-capa h2 { text-shadow: 0 1px 10px color-mix(in srgb, var(--surface) 70%, transparent); }
+@media (max-width: 760px) { .bank-capa { height: 104px; margin: 0 -18px; } .bank-ico { width: 50px; height: 50px; border-radius: 15px; } .bank-ico svg { width: 25px; height: 25px; } }
+.bank.com-capa { padding: 0 24px 24px !important; }
+.bank-capa { height: 136px; margin: 0 -24px; }
+.bank.com-capa .bank-head { margin-top: -32px; align-items: flex-start; }
+.bank.com-capa .bank-tit { padding-top: 36px; }
+.bank.com-capa .bank-head .ring { align-self: flex-start; margin-top: 30px; }
+.bank-capa::after { background: linear-gradient(180deg, transparent 50%, color-mix(in srgb, var(--surface) 40%, transparent) 80%, color-mix(in srgb, var(--surface) 85%, transparent) 100%); }
+@media (max-width: 760px) { .bank.com-capa { padding: 0 18px 18px !important; } .bank-capa { height: 112px; margin: 0 -18px; } }
