@@ -1575,3 +1575,7 @@ html { background: var(--bg); } body { background: transparent !important; }
 .bank.com-capa .bank-head .ring { align-self: flex-start; margin-top: 30px; }
 .bank-capa::after { background: linear-gradient(180deg, transparent 50%, color-mix(in srgb, var(--surface) 40%, transparent) 80%, color-mix(in srgb, var(--surface) 85%, transparent) 100%); }
 @media (max-width: 760px) { .bank.com-capa { padding: 0 18px 18px !important; } .bank-capa { height: 112px; margin: 0 -18px; } }
+/* v73: o ícone do banco abre a apostila */
+button.bank-ico { padding: 0; cursor: pointer; font: inherit; transition: transform .15s ease, box-shadow .15s ease; }
+button.bank-ico:hover { transform: translateY(-2px) scale(1.04); box-shadow: 0 12px 26px color-mix(in srgb, var(--cor-banco) 55%, transparent), inset 0 0 0 1px rgba(255, 255, 255, .35); }
+button.bank-ico:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
