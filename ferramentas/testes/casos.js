@@ -186,5 +186,9 @@ window.__casos = async (T) => {
     igual(T.ERROS[T.ERROS.length - 1].onde, 'salvar teste');
     ok(/Não consegui salvar/.test(document.querySelector('#toast').textContent), 'toast: ' + document.querySelector('#toast').textContent);
   });
+  await t('No artifact (sem login) o botão Sair fica escondido', () => {
+    const b = document.querySelector('#btn-sair'); ok(b, 'sem botão');
+    ok(b.hidden && getComputedStyle(b).display === 'none', 'botão aparece sem login');
+  });
   return res;
 };

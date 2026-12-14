@@ -134,6 +134,17 @@ const srv = http.createServer((q, r) => {
     await p.reload(); await p.waitForFunction(() => window.__T?.S?.respPronta, null, { timeout: 15000 });
     return !(await p.$('#arc-login'));
   });
+  await t('Botão Sair fica no canto superior esquerdo, antes da logo', async () => {
+    const r = await p.evaluate(() => { const b = document.querySelector('#btn-sair'), m = document.querySelector('.top .brand'); if (!b || b.hidden) return 'sem botão'; const rb = b.getBoundingClientRect(), rm = m.getBoundingClientRect(); return rb.right <= rm.left + 1 && rb.top < 80 ? true : JSON.stringify({ rb, rm }); });
+    return r;
+  });
+  await t('Sair pede confirmação, desloga e volta para a tela de entrar', async () => {
+    let msg = ''; p.once('dialog', (d) => { msg = d.message(); d.accept(); });
+    await p.click('#btn-sair');
+    await p.waitForSelector('#arc-login', { timeout: 10000 });
+    const sessao = await p.evaluate(() => sessionStorage.getItem('sb-falso'));
+    return /Sair da conta miguel@exemplo\.com\?/.test(msg) && !sessao ? true : JSON.stringify({ msg, sessao });
+  });
   res.push({ nome: 'A página abre sem erro de JavaScript', ok: !erros.length, erro: erros.join(' | ') });
 
   let falhas = 0;

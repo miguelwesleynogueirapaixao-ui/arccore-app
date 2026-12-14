@@ -120,6 +120,7 @@ ${compra}<button type="button" class="sec" id="arc-verificar">Já comprei: verif
   window.ARCCORE_ACESSO = () => acesso;
   async function token() { const { data } = await sb.auth.getSession(); return data.session?.access_token; }
   window.ARCCORE_SAIR = async () => { await sb.auth.signOut(); location.reload(); };
+  window.ARCCORE_EMAIL = () => usuario?.email || '';
 
   // ---------------- questões e apostilas: só com login e acesso ativo ----------------
   const fetchOriginal = window.fetch.bind(window);
