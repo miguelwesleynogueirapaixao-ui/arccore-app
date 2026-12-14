@@ -10,12 +10,20 @@
     "api/banco.js": {
       "includeFiles": "{bancos,apostilas}/**",
       "maxDuration": 30
+    },
+    "api/painel.js": {
+      "includeFiles": "bancos/index.json",
+      "maxDuration": 60
     }
   },
   "rewrites": [
     {
       "source": "/_blob/:id",
       "destination": "/api/blob?id=:id"
+    },
+    {
+      "source": "/painel",
+      "destination": "/painel.html"
     }
   ],
   "headers": [
@@ -38,6 +46,19 @@
         {
           "key": "Cache-Control",
           "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/painel.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
         }
       ]
     }
