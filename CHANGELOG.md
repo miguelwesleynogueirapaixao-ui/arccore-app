@@ -4,6 +4,7 @@ Versões anteriores ao repositório, reconstruídas das anotações do projeto (
 
 | Versão | Data | Mudança |
 | --- | --- | --- |
+| v74 | 2026-12-14 | Texto do ícone do banco considera também a apostila anexada pelo usuário (antes dizia "ainda não há" em Cólon e Reto e Estômago, que têm PDF anexado); a tela inicial se refaz quando as apostilas anexadas chegam. 1 teste novo |
 | v73 | 2026-12-14 | Ícone de cada subespecialidade vira botão que **abre a apostila** daquele banco (pedido do Miguel); banco sem apostila abre a aba Apostilas nele, com a opção de anexar um PDF. 1 teste novo |
 | v72 | 2026-12-14 | **Capa e ícone por subespecialidade** (pedido do Miguel, aprovado após simulação de antes e depois): cada cartão de banco ganhou foto de capa (Unsplash, uso comercial liberado, em `estilos/capas.css`) e ícone próprio na cor do banco (`ICONE_BANCO` em js/04); bancos sem foto (Quiz de PDF etc.) mostram um ícone genérico |
 | v71 | 2026-12-14 | **Visual moderno** (pedido do Miguel, após auditoria visual): fotografia real no fundo (Unsplash, licença gratuita com uso comercial; uma para o tema escuro, outra para o claro, em `estilos/fotos.css`) com véu e desfoque por tela, mais suave no Resolver e desligada no modo foco e no leitor; cartões de vidro fosco; ícones em todas as abas no computador e nas 13 sub-abas; faixas do início viram cartões com ícone e botões; painel Hoje em 4 cartões com ícone; números em Plex Sans; alternativa errada mais leve; topo enxuto no celular. `html[data-view]` marca a tela aberta |

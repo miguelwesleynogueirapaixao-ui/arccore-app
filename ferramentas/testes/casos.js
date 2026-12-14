@@ -197,5 +197,13 @@ window.__casos = async (T) => {
     igual(T.S.view, 'apostilas'); igual(T.S.apBanco, 'cirurgia-vascular-2');
     T.go('inicio');
   });
+  await t('Ícone do banco considera a apostila anexada pelo usuário', async () => {
+    T.go('inicio'); await new Promise((r) => setTimeout(r, 50));
+    const sel = '.bank[data-banco="cirurgia-estomago"] .bank-ico';
+    ok(/ainda não há/.test(document.querySelector(sel).title), 'antes: ' + document.querySelector(sel).title);
+    T.AP.uploads.set('cirurgia-estomago', { assetId: 'x', nome: 'estomago.pdf' }); T.renderAll(); await new Promise((r) => setTimeout(r, 50));
+    igual(document.querySelector(sel).title, 'Abrir a apostila');
+    T.AP.uploads.delete('cirurgia-estomago'); T.renderAll();
+  });
   return res;
 };
