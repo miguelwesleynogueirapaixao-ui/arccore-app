@@ -116,7 +116,7 @@
       db.collection('apostilas').limit(100).onSnapshot((snap) => {
         for (const ch of snap.docChanges()) { if (ch.type === 'removed') AP.uploads.delete(ch.doc.id); else AP.uploads.set(ch.doc.id, ch.doc.data()); }
         AP.docKey = null;
-        if (S.view === 'apostilas') renderApostilas();
+        if (S.view === 'apostilas') renderApostilas(); else if (S.view === 'inicio') safeRender(); // v74: o texto do ícone do banco depende da apostila anexada
       }, falhaOuvir('apostilas'));
       db.collection('cartoes').limit(TETO).onSnapshot((snap) => {
         vigiarTeto('cartoes', snap);
