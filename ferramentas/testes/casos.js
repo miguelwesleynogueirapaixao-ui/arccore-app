@@ -190,5 +190,12 @@ window.__casos = async (T) => {
     const b = document.querySelector('#btn-sair'); ok(b, 'sem botão');
     ok(b.hidden && getComputedStyle(b).display === 'none', 'botão aparece sem login');
   });
+  await t('Ícone do banco abre a apostila desse banco', async () => {
+    T.go('inicio'); await new Promise((r) => setTimeout(r, 50));
+    const ico = document.querySelector('.bank[data-banco="cirurgia-vascular-2"] .bank-ico'); ok(ico && ico.tagName === 'BUTTON', 'ícone não é botão');
+    ico.click(); await new Promise((r) => setTimeout(r, 50));
+    igual(T.S.view, 'apostilas'); igual(T.S.apBanco, 'cirurgia-vascular-2');
+    T.go('inicio');
+  });
   return res;
 };

@@ -43,7 +43,7 @@
     const capa = !!ICONE_BANCO[b.id];
     return el('div', { class: 'bank' + (capa ? ' com-capa' : ''), 'data-banco': b.id, style: `--cor-banco:${corBanco(b.id)}` },
       capa ? el('div', { class: 'bank-capa', 'aria-hidden': 'true' }) : null,
-      el('div', { class: 'bank-head' }, el('span', { class: 'bank-ico' }, iconeBanco(b.id)),
+      el('div', { class: 'bank-head' }, el('button', { type: 'button', class: 'bank-ico', title: b.apostila ? 'Abrir a apostila' : 'Apostila (ainda não há; dá para anexar um PDF)', 'aria-label': `Abrir a apostila de ${b.titulo}`, onclick: () => abrirApostila(b.id, 1) }, iconeBanco(b.id)),
         el('div', { class: 'bank-tit' }, el('h2', {}, bdot(b.id), b.titulo), el('div', { class: 'src', text: b.pdf })), ring(s.p, s.feitas > 0)),
       (() => { const pa = b.total ? Math.round((s.feitas / b.total) * 1000) / 10 : 0; const txt = String(pa).replace('.', ',');
         return el('div', { class: 'bank-prog', title: 'Questões já respondidas ao menos uma vez' },
