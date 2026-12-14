@@ -27,7 +27,7 @@
   function go(v, push = true) {
     if (!VIEWS.includes(v)) v = 'inicio';
     if (v !== 'apostilas' && AP.leitura) alternarLeitura(false, false);
-    S.view = v;
+    S.view = v; document.documentElement.dataset.view = v;
     const pdf = v === 'pdfquiz' || (v === 'quiz' && !!banco(S.bancoId)?.gerado) || (v === 'estatisticas' && S.stPdf) || (v === 'apostilas' && S.apPdf);
     for (const x of VIEWS) { $('#v-' + x).hidden = x !== v; $('#tab-' + x).setAttribute('aria-current', pdf ? x === 'pdfquiz' : x === v); }
     $('#ctxbar').hidden = !pdf || v === 'pdfquiz';

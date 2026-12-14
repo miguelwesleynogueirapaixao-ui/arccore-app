@@ -1,5 +1,6 @@
 pagina/01-cabecalho.html
 estilos/estilo.css
+estilos/fotos.css
 pagina/02-corpo.html
 js/01-nucleo-estado-e-dados.js
 js/02-dados.js
