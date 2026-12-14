@@ -4,6 +4,7 @@ Versões anteriores ao repositório, reconstruídas das anotações do projeto (
 
 | Versão | Data | Mudança |
 | --- | --- | --- |
+| site-7 | 2026-12-14 | **Tela de entrar com visual moderno** (pedido do Miguel): foto cirúrgica de fundo com véu verde, logo do bisturi, chamada e 3 destaques do produto à esquerda (no celular só a marca e a chamada), cartão de vidro fosco com ícones nos campos, botão de mostrar senha e animação de entrada. Vale também para "Acesso não ativo" e "Senha nova". Ids dos campos mantidos |
 | v74 | 2026-12-14 | Texto do ícone do banco considera também a apostila anexada pelo usuário (antes dizia "ainda não há" em Cólon e Reto e Estômago, que têm PDF anexado); a tela inicial se refaz quando as apostilas anexadas chegam. 1 teste novo |
 | v73 | 2026-12-14 | Ícone de cada subespecialidade vira botão que **abre a apostila** daquele banco (pedido do Miguel); banco sem apostila abre a aba Apostilas nele, com a opção de anexar um PDF. 1 teste novo |
 | v72 | 2026-12-14 | **Capa e ícone por subespecialidade** (pedido do Miguel, aprovado após simulação de antes e depois): cada cartão de banco ganhou foto de capa (Unsplash, uso comercial liberado, em `estilos/capas.css`) e ícone próprio na cor do banco (`ICONE_BANCO` em js/04); bancos sem foto (Quiz de PDF etc.) mostram um ícone genérico |
