@@ -14,31 +14,81 @@
   let usuario = null;
 
   // ---------------- login ----------------
+  // v75: tela de entrar com o mesmo visual moderno do app (foto cirúrgica de fundo, vidro fosco, logo do bisturi).
   function estiloLogin() {
     let css = document.getElementById('arc-login-css'); if (css) return css;
     css = document.createElement('style'); css.id = 'arc-login-css';
-    css.textContent = `#arc-login{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:var(--bg,#f6f7f5);font-family:'IBM Plex Sans',system-ui,sans-serif;padding:20px}
-#arc-login form{width:100%;max-width:360px;background:var(--card,#fff);border:1px solid var(--line,#dfe3df);border-radius:16px;padding:28px;box-shadow:0 10px 40px rgba(0,0,0,.08);color:var(--ink,#1b2420)}
-#arc-login h1{font-size:22px;margin:0 0 4px}#arc-login p{margin:0 0 18px;color:var(--ink-2,#5b6660);font-size:14px}
-#arc-login label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
-#arc-login input{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid var(--line,#cfd5d0);border-radius:10px;font-size:16px;background:transparent;color:inherit}
-#arc-login button{width:100%;margin-top:18px;padding:12px;border:0;border-radius:999px;background:var(--accent,#1f7a5a);color:#fff;font-size:15px;font-weight:600;cursor:pointer}
-#arc-login button.sec{background:transparent;color:var(--accent,#1f7a5a);margin-top:8px}
-#arc-login .msg{min-height:20px;margin-top:12px;font-size:13px;color:var(--bad,#b3261e)}#arc-login .msg.ok{color:var(--accent,#1f7a5a)}`;
+    css.textContent = `#arc-login{position:fixed;inset:0;z-index:99999;overflow:auto;display:flex;align-items:center;justify-content:center;gap:56px;padding:max(24px,env(safe-area-inset-top)) 24px max(24px,env(safe-area-inset-bottom));font-family:'IBM Plex Sans',system-ui,sans-serif;color:#eef4f1;background:#0d1513;isolation:isolate}
+#arc-login::before{content:"";position:fixed;inset:-16px;z-index:-2;background:var(--foto-escuro,none) center 35%/cover no-repeat,#0d1513;filter:blur(2px) saturate(1.05);transform:scale(1.02)}
+#arc-login::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(1200px 700px at 15% 20%,rgba(31,122,90,.38),transparent 60%),linear-gradient(110deg,rgba(6,12,10,.88) 0%,rgba(6,12,10,.62) 48%,rgba(6,12,10,.80) 100%)}
+#arc-login .arc-hero{max-width:440px;animation:arcSobe .6s ease both}
+#arc-login .arc-marca{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+#arc-login .arc-marca svg{width:48px;height:48px;padding:8px;border-radius:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-sizing:border-box}
+#arc-login .arc-marca b{display:block;font-size:20px;letter-spacing:.14em;font-weight:700}#arc-login .arc-marca span{font-size:13px;color:rgba(238,244,241,.72);letter-spacing:.04em}
+#arc-login .arc-hero h2{font-family:'Fraunces','IBM Plex Serif',Georgia,serif;font-weight:600;font-size:38px;line-height:1.12;margin:0 0 14px;letter-spacing:-.01em}
+#arc-login .arc-hero h2 em{font-style:normal;color:#7fe0cc}
+#arc-login .arc-hero>p{font-size:16px;line-height:1.55;color:rgba(238,244,241,.78);margin:0 0 24px}
+#arc-login .arc-lista{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+#arc-login .arc-lista li{display:flex;align-items:center;gap:12px;font-size:14.5px;color:rgba(238,244,241,.9)}
+#arc-login .arc-lista svg{flex:0 0 34px;width:34px;height:34px;padding:7px;box-sizing:border-box;border-radius:10px;background:rgba(127,224,204,.14);color:#7fe0cc;border:1px solid rgba(127,224,204,.25)}
+#arc-login form{width:100%;max-width:390px;box-sizing:border-box;padding:32px 30px 26px;border-radius:22px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.15);backdrop-filter:blur(22px) saturate(1.3);-webkit-backdrop-filter:blur(22px) saturate(1.3);color:#f3f7f5;animation:arcSobe .6s .08s ease both}
+#arc-login h1{font-size:24px;font-weight:650;margin:0 0 6px;letter-spacing:-.01em}#arc-login form>p{margin:0 0 20px;color:rgba(243,247,245,.75);font-size:14.5px;line-height:1.5}
+#arc-login label{display:block;font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:rgba(243,247,245,.75);margin:14px 0 7px}
+#arc-login .arc-campo{position:relative}
+#arc-login .arc-campo>svg{position:absolute;left:13px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:rgba(243,247,245,.55);pointer-events:none}
+#arc-login input{width:100%;box-sizing:border-box;padding:13px 44px 13px 42px;border:1px solid rgba(255,255,255,.22);border-radius:12px;font-size:16px;background:rgba(0,0,0,.28);color:#fff;outline:none;transition:border-color .15s,box-shadow .15s,background .15s}
+#arc-login input::placeholder{color:rgba(243,247,245,.4)}
+#arc-login input:focus{border-color:#7fe0cc;box-shadow:0 0 0 4px rgba(127,224,204,.2);background:rgba(0,0,0,.36)}
+#arc-login input:-webkit-autofill{-webkit-text-fill-color:#fff;-webkit-box-shadow:0 0 0 40px #1c2b27 inset;caret-color:#fff}
+#arc-login .arc-olho{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;margin:0;padding:8px;border-radius:9px;background:transparent;color:rgba(243,247,245,.6);box-shadow:none}
+#arc-login .arc-olho:hover{background:rgba(255,255,255,.08);color:#fff;transform:translateY(-50%)}
+#arc-login .arc-olho svg{width:20px;height:20px}
+#arc-login button{width:100%;margin-top:20px;padding:13px 16px;border:0;border-radius:999px;background:linear-gradient(135deg,#2a9d7c,#1f7a5a);color:#fff;font:inherit;font-size:15.5px;font-weight:650;cursor:pointer;box-shadow:0 10px 24px rgba(31,122,90,.45);transition:transform .15s,box-shadow .15s,filter .15s}
+#arc-login button:hover{transform:translateY(-1px);filter:brightness(1.07);box-shadow:0 14px 30px rgba(31,122,90,.55)}
+#arc-login button:focus-visible{outline:2px solid #7fe0cc;outline-offset:3px}
+#arc-login button.sec{background:transparent;box-shadow:none;color:#bdf0e4;font-weight:550;font-size:14.5px;margin-top:6px;padding:10px}
+#arc-login button.sec:hover{background:rgba(255,255,255,.07);transform:none}
+#arc-login .arc-sep{display:flex;align-items:center;gap:10px;margin:18px 0 4px;color:rgba(243,247,245,.45);font-size:12px}#arc-login .arc-sep::before,#arc-login .arc-sep::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.16)}
+#arc-login .msg{min-height:20px;margin-top:12px;font-size:13.5px;color:#ffb4ab;text-align:center}#arc-login .msg.ok{color:#9ff0dc}#arc-login .msg:empty{min-height:0;margin:0}
+#arc-login b{color:#fff}
+#arc-login .arc-rodape{margin-top:14px;font-size:12px;color:rgba(243,247,245,.5);text-align:center}
+@keyframes arcSobe{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (max-width:900px){#arc-login{flex-direction:column;justify-content:flex-start;gap:22px;padding-top:max(36px,env(safe-area-inset-top))}#arc-login .arc-hero{max-width:390px;width:100%}#arc-login .arc-hero h2{font-size:26px}#arc-login .arc-hero>p,#arc-login .arc-lista{display:none}#arc-login .arc-marca{margin-bottom:14px}}
+@media (max-width:420px){#arc-login{padding-left:16px;padding-right:16px}#arc-login form{padding:26px 20px 20px;border-radius:20px}}
+@media (prefers-reduced-motion:reduce){#arc-login .arc-hero,#arc-login form{animation:none}}`;
     document.head.append(css); return css;
   }
+  // Moldura comum das telas de entrar, acesso não ativo e senha nova: lado esquerdo com a marca, à direita o cartão.
+  const ICO = {
+    email: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>',
+    senha: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>',
+    olho: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+    fechado: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.6 6.6A17 17 0 0 0 2 12s3.6 7 10 7a9.6 9.6 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>',
+  };
+  const LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><g transform="rotate(-40 16 15)"><rect x="0.5" y="14" width="17" height="3" rx="1.5" fill="#f3f7f5"/><rect x="16.6" y="14.2" width="1.8" height="2.6" rx=".5" fill="#b9c6c0"/><path d="M18.2 14 L31.2 13.7 C30 16.9 25.8 18 18.2 17 Z" fill="#7fe0cc"/></g><path d="M6 28 Q16 25 26 28" fill="none" stroke="#ff8a80" stroke-width="1.8" stroke-linecap="round"/></svg>';
+  const item = (d, t) => `<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>${t}</li>`;
+  const HERO = `<aside class="arc-hero"><div class="arc-marca">${LOGO}<div><b>ARCCORE</b><span>R+ de Cirurgia</span></div></div>
+<h2>Treino de alto desempenho para o <em>R+ de Cirurgia</em>.</h2>
+<p>Questões inéditas por subespecialidade, comentadas alternativa por alternativa, com revisão que mostra exatamente o que você ainda não domina.</p>
+<ul class="arc-lista">${item('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 12 3 3 5-6"/>', 'Comentário, pérola e pegadinhas em cada questão')}${item('<path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/>', 'Revisão espaçada guiada pela sua certeza')}${item('<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', 'Simulados, ponto fraco e previsão de nota')}</ul></aside>`;
+  const moldura = (box, form) => { box.innerHTML = HERO + form; };
+  const campo = (id, tipo, rotulo, auto, extra = '') => `<label for="${id}">${rotulo}</label><div class="arc-campo">${tipo === 'email' ? ICO.email : ICO.senha}<input id="${id}" type="${tipo}" autocomplete="${auto}" ${extra} required>${tipo === 'password' ? `<button type="button" class="arc-olho" data-alvo="${id}" aria-label="Mostrar senha" title="Mostrar senha">${ICO.olho}</button>` : ''}</div>`;
+  const ligarOlhos = (box) => box.querySelectorAll('.arc-olho').forEach((b) => {
+    b.onclick = () => { const i = box.querySelector('#' + b.dataset.alvo); const ver = i.type === 'password'; i.type = ver ? 'text' : 'password'; b.innerHTML = ver ? ICO.fechado : ICO.olho; b.setAttribute('aria-label', ver ? 'Esconder senha' : 'Mostrar senha'); b.title = b.getAttribute('aria-label'); };
+  });
   const corpoPronto = () => new Promise((ok) => (document.body ? ok() : document.addEventListener('DOMContentLoaded', () => ok(), { once: true })));
   async function telaLogin() {
     await corpoPronto();
     return new Promise((resolve) => {
       const css = estiloLogin();
       const box = document.createElement('div'); box.id = 'arc-login';
-      box.innerHTML = `<form><h1>ARCCORE R+</h1><p>Entre para ver o seu progresso.</p>
-<label for="arc-email">E-mail</label><input id="arc-email" type="email" autocomplete="email" required>
-<label for="arc-senha">Senha</label><input id="arc-senha" type="password" autocomplete="current-password" minlength="8" required>
-<button type="submit">Entrar</button><button type="button" class="sec" id="arc-criar">Primeiro acesso: criar conta</button><button type="button" class="sec" id="arc-esqueci">Esqueci minha senha</button>
-<div class="msg" id="arc-msg"></div></form>`;
-      document.body.append(box);
+      moldura(box, `<form><h1>Bem-vindo de volta</h1><p>Entre para continuar de onde parou.</p>
+${campo('arc-email', 'email', 'E-mail', 'email', 'placeholder="voce@email.com"')}
+${campo('arc-senha', 'password', 'Senha', 'current-password', 'minlength="8" placeholder="Mínimo 8 caracteres"')}
+<button type="submit">Entrar</button><button type="button" class="sec" id="arc-esqueci">Esqueci minha senha</button>
+<div class="arc-sep">ainda não tem conta?</div><button type="button" class="sec" id="arc-criar">Primeiro acesso: criar conta</button>
+<div class="msg" id="arc-msg" role="status"></div></form>`);
+      document.body.append(box); ligarOlhos(box);
       const msg = (t, ok) => { const m = box.querySelector('#arc-msg'); m.textContent = t; m.className = 'msg' + (ok ? ' ok' : ''); };
       const dados = () => ({ email: box.querySelector('#arc-email').value.trim(), password: box.querySelector('#arc-senha').value });
       const fim = (s) => { box.remove(); resolve(s); };
@@ -78,10 +128,10 @@
     return new Promise((resolve) => {
       estiloLogin(); const box = document.createElement('div'); box.id = 'arc-login';
       const compra = CFG.compra ? `<button type="button" id="arc-comprar">Comprar acesso</button>` : '';
-      box.innerHTML = `<form><h1>Acesso não ativo</h1><p>A conta <b></b> ainda não tem acesso ao ARCCORE. Se você já comprou, use o mesmo e-mail da compra; a liberação pode levar alguns minutos.</p>
+      moldura(box, `<form><h1>Acesso não ativo</h1><p>A conta <b></b> ainda não tem acesso ao ARCCORE. Se você já comprou, use o mesmo e-mail da compra; a liberação pode levar alguns minutos.</p>
 ${compra}<button type="button" class="sec" id="arc-verificar">Já comprei: verificar de novo</button><button type="button" class="sec" id="arc-sair">Sair e entrar com outro e-mail</button>
-<div class="msg" id="arc-msg"></div></form>`;
-      box.querySelector('b').textContent = email;
+<div class="msg" id="arc-msg" role="status"></div></form>`);
+      box.querySelector('form b').textContent = email;
       document.body.append(box);
       if (CFG.compra) box.querySelector('#arc-comprar').onclick = () => { location.href = CFG.compra; };
       box.querySelector('#arc-sair').onclick = () => window.ARCCORE_SAIR();
@@ -97,10 +147,10 @@ ${compra}<button type="button" class="sec" id="arc-verificar">Já comprei: verif
     if (evento !== 'PASSWORD_RECOVERY') return;
     corpoPronto().then(() => {
       estiloLogin(); const box = document.createElement('div'); box.id = 'arc-login'; box.style.zIndex = 100000;
-      box.innerHTML = `<form><h1>Senha nova</h1><p>Escolha a nova senha (mínimo 8 caracteres).</p>
-<label for="arc-nova">Senha nova</label><input id="arc-nova" type="password" autocomplete="new-password" minlength="8" required>
-<button type="submit">Salvar senha</button><div class="msg" id="arc-msg"></div></form>`;
-      document.body.append(box);
+      moldura(box, `<form><h1>Senha nova</h1><p>Escolha a nova senha (mínimo 8 caracteres).</p>
+${campo('arc-nova', 'password', 'Senha nova', 'new-password', 'minlength="8"')}
+<button type="submit">Salvar senha</button><div class="msg" id="arc-msg" role="status"></div></form>`);
+      document.body.append(box); ligarOlhos(box);
       box.querySelector('form').onsubmit = async (e) => {
         e.preventDefault(); const m = box.querySelector('#arc-msg');
         const { error } = await sb.auth.updateUser({ password: box.querySelector('#arc-nova').value });
