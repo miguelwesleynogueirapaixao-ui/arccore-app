@@ -38,4 +38,6 @@ const idx = JSON.parse(fs.readFileSync(path.join(RAIZ, 'bancos', 'index.json'), 
 
 // 3) arquivos do site (adaptador, supabase-js, ícone)
 fs.cpSync(path.join(RAIZ, 'site', 'publico'), SAIDA, { recursive: true });
+// 4) configuração pública (URL e chave publishable do Supabase) para o painel do gestor (/painel)
+fs.writeFileSync(path.join(SAIDA, 'config.js'), `window.ARCCORE_SITE = ${JSON.stringify({ url, key: chave })};\n`);
 console.log(`site montado em dist-site/ (${idx.bancos.length} bancos, página com ${Math.round(Buffer.byteLength(topo + app) / 1024)} KB)`);

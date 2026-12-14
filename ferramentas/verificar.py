@@ -31,4 +31,5 @@ os.environ.setdefault('SUPABASE_URL', 'https://teste.supabase.co'); os.environ.s
 passo('5. Montar o site próprio (dist-site/)', ['node', 'site/montar-site.mjs'])
 passo('6. Testes do site próprio (login, acesso pago, Supabase, IA)', ['node', 'ferramentas/testes/site_teste.js'])
 passo('7. Testes do servidor (quem pode baixar questões e usar a IA)', ['node', 'ferramentas/testes/api_teste.mjs'])
+passo('8. Testes do painel do gestor (turmas, relatórios, quem vê o quê)', ['node', 'ferramentas/testes/painel_teste.mjs'])
 print('\nTUDO CERTO: pode publicar dist/index.html.')

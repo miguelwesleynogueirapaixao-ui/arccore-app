@@ -29,6 +29,26 @@ troca o que o Claude oferecia por serviços próprios.
   - `GET /api/ia` devolve o saldo do aluno ({creditos, questoes}).
 - Dono (`papel = admin`): tudo liberado, sem crédito.
 
+## Painel do gestor (`/painel`)
+
+Relatórios de desempenho para vender a turmas (faculdades, cursos). Abre em `https://<site>/painel`, com o mesmo login do app.
+
+- **Dono** (`papel = admin` em `acessos`): vê todas as turmas e "Todos os assinantes"; em **Gerenciar turmas** cria turmas,
+  cola os e-mails dos alunos e indica os **gestores** (quem pode ver os relatórios daquela turma).
+- **Gestor** (e-mail em `turma_gestores`): vê só as turmas dele, sem mudar nada. Precisa de uma conta no site com esse e-mail
+  (Supabase → Authentication → Add user, ou "Primeiro acesso"); não precisa de acesso pago.
+- **Relatório da turma**: alunos, quem estudou nos últimos 7 dias, questões, acerto (geral e na 1ª tentativa), tempo de estudo,
+  evolução por semana, desempenho por banco, temas que a turma mais erra e mais acerta, lista de alunos com situação
+  ("Sem estudar há N dias", "Acerto abaixo de 60%", "Ainda não começou"). Baixar planilha (CSV para Excel) e Imprimir/PDF.
+- **Relatório individual**: os mesmos números do aluno ao lado da média da turma, constância dos últimos 60 dias,
+  evolução por semana, desempenho por banco (traço = média da turma) e temas a reforçar.
+- Período: 30 dias, 90 dias, 1 ano ou tudo.
+- De onde vêm os números: `dias/<dia>` (questões resolvidas, certas e tempo, todas as tentativas) e `respostas` (a última resposta
+  de cada questão: questões diferentes, acerto de primeira, temas). As questões geradas por IA aparecem juntas como "Quiz de PDF" e
+  "Engenharia Reversa".
+- Tabelas `turmas`, `turma_alunos`, `turma_gestores` e funções `painel_docs`/`painel_contas` (parte 4 do `supabase.sql`):
+  só o servidor (chave secreta) lê e grava. Arquivos: `api/painel.js`, `api/_relatorio.js`, `site/publico/painel.*`.
+
 ## Arquivos
 
 - `site/publico/adaptador.js` — a ponte e a tela de login.

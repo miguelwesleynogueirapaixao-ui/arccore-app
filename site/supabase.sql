@@ -123,3 +123,60 @@ begin
 end $$;
 revoke all on function public.mover_creditos(text, integer, text, text) from public, anon, authenticated;
 grant execute on function public.mover_creditos(text, integer, text, text) to service_role;
+
+-- ---------------------------------------------------------------------------------------------
+-- Parte 4 (painel do gestor): turmas, alunos de cada turma e quem pode ver os relatórios.
+-- O dono (papel 'admin' em acessos) vê todas as turmas e todos os assinantes e monta as turmas pelo /painel.
+-- O gestor (e-mail em turma_gestores) vê só as turmas dele. Só o servidor (chave secreta) lê e grava aqui.
+create table if not exists public.turmas (
+  id          uuid primary key default gen_random_uuid(),
+  nome        text not null,
+  instituicao text,
+  criado      timestamptz not null default now()
+);
+create table if not exists public.turma_alunos (
+  turma_id uuid not null references public.turmas (id) on delete cascade,
+  email    text not null check (email = lower(email)),
+  criado   timestamptz not null default now(),
+  primary key (turma_id, email)
+);
+create table if not exists public.turma_gestores (
+  turma_id uuid not null references public.turmas (id) on delete cascade,
+  email    text not null check (email = lower(email)),
+  criado   timestamptz not null default now(),
+  primary key (turma_id, email)
+);
+create index if not exists turma_gestores_email on public.turma_gestores (email);
+alter table public.turmas enable row level security;
+alter table public.turma_alunos enable row level security;
+alter table public.turma_gestores enable row level security;
+grant all on public.turmas, public.turma_alunos, public.turma_gestores to service_role;
+
+-- Respostas e dias de estudo dos alunos pedidos (por e-mail), em linhas enxutas, para os relatórios.
+-- Só o servidor chama (a página /painel pede ao servidor, que confere se quem pede é dono ou gestor da turma).
+create or replace function public.painel_docs(p_emails text[], p_desde timestamptz default null)
+returns table (email text, colecao text, id text, dados jsonb)
+language sql stable security definer set search_path = public as $$
+  select lower(u.email)::text, d.colecao, d.id,
+         case when d.colecao = 'respostas'
+              then jsonb_build_object('banco', d.dados->'banco', 'n', d.dados->'n', 'tema', d.dados->'tema', 'acertou', d.dados->'acertou',
+                                      'primeira', d.dados->'primeira', 'tentativas', d.dados->'tentativas', 'em', d.dados->'em', 'dominada', d.dados->'dominada')
+              else jsonb_build_object('feitas', d.dados->'feitas', 'certas', d.dados->'certas', 'uso', d.dados->'uso', 'porBanco', d.dados->'porBanco') end
+    from docs d join auth.users u on u.id = d.user_id
+   where lower(u.email) = any (p_emails)
+     and d.colecao in ('respostas', 'dias')
+     and (p_desde is null or (d.colecao = 'respostas' and d.dados->>'em' >= to_char(p_desde at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS'))
+                          or (d.colecao = 'dias' and d.id >= to_char(p_desde, 'YYYY-MM-DD')))
+   order by 1, 2, 3
+$$;
+revoke all on function public.painel_docs(text[], timestamptz) from public, anon, authenticated;
+grant execute on function public.painel_docs(text[], timestamptz) to service_role;
+
+-- Quando cada aluno criou a conta e entrou pela última vez (para o painel).
+create or replace function public.painel_contas(p_emails text[])
+returns table (email text, criado timestamptz, ultimo_login timestamptz)
+language sql stable security definer set search_path = public as $$
+  select lower(u.email)::text, u.created_at, u.last_sign_in_at from auth.users u where lower(u.email) = any (p_emails)
+$$;
+revoke all on function public.painel_contas(text[]) from public, anon, authenticated;
+grant execute on function public.painel_contas(text[]) to service_role;
