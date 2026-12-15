@@ -18,9 +18,10 @@
   function estiloLogin() {
     let css = document.getElementById('arc-login-css'); if (css) return css;
     css = document.createElement('style'); css.id = 'arc-login-css';
-    css.textContent = `#arc-login{position:fixed;inset:0;z-index:99999;overflow:auto;display:flex;align-items:center;justify-content:center;gap:56px;padding:max(24px,env(safe-area-inset-top)) 24px max(24px,env(safe-area-inset-bottom));font-family:'IBM Plex Sans',system-ui,sans-serif;color:#eef4f1;background:#0d1513;isolation:isolate}
-#arc-login::before{content:"";position:fixed;inset:-16px;z-index:-2;background:var(--foto-escuro,none) center 35%/cover no-repeat,#0d1513;filter:blur(2px) saturate(1.05);transform:scale(1.02)}
-#arc-login::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(1200px 700px at 15% 20%,rgba(31,122,90,.38),transparent 60%),linear-gradient(110deg,rgba(6,12,10,.88) 0%,rgba(6,12,10,.62) 48%,rgba(6,12,10,.80) 100%)}
+    css.textContent = `html:has(#arc-login),html:has(#arc-login) body{overflow:visible!important;height:auto!important;min-height:0!important;position:static!important}html:has(#arc-login) body>:not(#arc-login){display:none!important}
+#arc-login{position:absolute;top:0;left:0;width:100%;min-height:100vh;min-height:100dvh;box-sizing:border-box;z-index:99999;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:56px;padding:max(24px,env(safe-area-inset-top)) 24px max(24px,env(safe-area-inset-bottom));font-family:'IBM Plex Sans',system-ui,sans-serif;color:#eef4f1;background:#0d1513;isolation:isolate}
+#arc-login::before{content:"";position:absolute;inset:-16px;z-index:-2;background:var(--foto-escuro,none) center 35%/cover no-repeat,#0d1513;filter:blur(2px) saturate(1.05);transform:scale(1.02)}
+#arc-login::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(1200px 700px at 15% 20%,rgba(31,122,90,.38),transparent 60%),linear-gradient(110deg,rgba(6,12,10,.88) 0%,rgba(6,12,10,.62) 48%,rgba(6,12,10,.80) 100%)}
 #arc-login .arc-hero{max-width:440px;animation:arcSobe .6s ease both}
 #arc-login .arc-marca{display:flex;align-items:center;gap:12px;margin-bottom:28px}
 #arc-login .arc-marca svg{width:48px;height:48px;padding:8px;border-radius:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-sizing:border-box}
