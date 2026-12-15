@@ -1579,3 +1579,19 @@ html { background: var(--bg); } body { background: transparent !important; }
 button.bank-ico { padding: 0; cursor: pointer; font: inherit; transition: transform .15s ease, box-shadow .15s ease; }
 button.bank-ico:hover { transform: translateY(-2px) scale(1.04); box-shadow: 0 12px 26px color-mix(in srgb, var(--cor-banco) 55%, transparent), inset 0 0 0 1px rgba(255, 255, 255, .35); }
 button.bank-ico:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+/* v76: no celular o vidro fosco da folha da questão saiu do próprio .sheet (backdrop-filter "prendia" a barra fixa
+   Certeza/Dúvida/Chute dentro da folha, e ela aparecia por cima das alternativas). O desfoque vai para uma camada atrás. */
+.sheet { position: relative; isolation: isolate; background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+.sheet::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; background: var(--vidro);
+  -webkit-backdrop-filter: saturate(1.3) blur(14px); backdrop-filter: saturate(1.3) blur(14px); }
+/* v76: "Voltar para Quiz de PDF" vira um botão de verdade, numa linha só */
+.ctxbar .linkbtn { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; padding: 7px 14px 7px 11px; border: 1px solid var(--vidro-borda, var(--line)); border-radius: 999px;
+  background: var(--vidro, var(--surface)); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: var(--accent); font-size: 13.5px; font-weight: 600; text-decoration: none; }
+.ctxbar .linkbtn:hover { background: var(--accent-soft); color: var(--accent); }
+.ctxbar .linkbtn svg { width: 16px; height: 16px; flex: none; }
+@media (max-width: 760px) {
+  .navrow:has(.ctxbar:not([hidden])) { flex-wrap: wrap; row-gap: 10px; }
+  .navrow .subtabs { flex: 1 1 0; min-width: 0; }
+  .navrow .ctxbar { flex: 1 0 100%; order: -1; }
+  .ctxbar .linkbtn { padding: 8px 14px 8px 11px; }
+}
