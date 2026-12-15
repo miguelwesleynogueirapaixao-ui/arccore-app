@@ -134,8 +134,8 @@ const srv = http.createServer((q, r) => {
     await p.reload(); await p.waitForFunction(() => window.__T?.S?.respPronta, null, { timeout: 15000 });
     return !(await p.$('#arc-login'));
   });
-  await t('Botão Sair fica no canto superior esquerdo, antes da logo', async () => {
-    const r = await p.evaluate(() => { const b = document.querySelector('#btn-sair'), m = document.querySelector('.top .brand'); if (!b || b.hidden) return 'sem botão'; const rb = b.getBoundingClientRect(), rm = m.getBoundingClientRect(); return rb.right <= rm.left + 1 && rb.top < 80 ? true : JSON.stringify({ rb, rm }); });
+  await t('Botão Sair fica no canto superior direito, depois do contador do dia', async () => {
+    const r = await p.evaluate(() => { const b = document.querySelector('#btn-sair'), d = document.querySelector('#dia-btn'); if (!b || b.hidden) return 'sem botão'; const rb = b.getBoundingClientRect(), rd = d.getBoundingClientRect(); return rb.left >= rd.right - 1 && rb.right <= innerWidth + 1 && rb.right > innerWidth - 80 && rb.top < 80 ? true : JSON.stringify({ rb, rd, w: innerWidth }); });
     return r;
   });
   await t('Sair pede confirmação, desloga e volta para a tela de entrar', async () => {
