@@ -1351,14 +1351,14 @@ body.rz-aberto { overflow: hidden; }
 #v-simulados .sd-card { margin-bottom: 16px; }
 .refazer-modo { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
-/* Botão Sair (site próprio): canto superior esquerdo, antes da logo */
+/* Botão Sair (site próprio): canto superior direito, depois do contador do dia */
 .sair-btn { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--ink-2); font: 600 13px var(--font-ui); cursor: pointer; flex: none; }
 .sair-btn[hidden] { display: none; }
 .sair-btn svg { width: 18px; height: 18px; }
 .sair-btn:hover { color: var(--bad); border-color: var(--bad); }
 .sair-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.top .wrap .sair-btn + .brand { margin-left: -12px; }
-@media (max-width: 760px) { .sair-btn span { display: none; } .sair-btn { padding: 0 7px; } .top .wrap .sair-btn + .brand { margin-left: 0; } }
+.top .wrap .dia-btn + .sair-btn { margin-left: -12px; }
+@media (max-width: 760px) { .sair-btn span { display: none; } .sair-btn { padding: 0 7px; } .top .wrap .dia-btn + .sair-btn { margin-left: 2px; } }
 body.foco .sair-btn, body.leitura .sair-btn { display: none; }
 
 /* ==========================================================================
