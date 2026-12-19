@@ -102,7 +102,8 @@
     // as respostas do simulado também entram nas estatísticas de cada banco
     for (const [i, it] of sim.itens.entries()) {
       const m = sim.marcadas[i]; const q = banco(it.b)?.porN.get(it.n);
-      if (m && q) await gravar(q, m, it.b, (sim.confs || {})[i] || null);
+      // na revisão do dia, questão de dúvida/chute sem certeza marcada continua como estava (não sai da fila)
+      if (m && q) await gravar(q, m, it.b, (sim.confs || {})[i] || (sim.revDiaria && it.dc ? confUltima(getResp(it.b, it.n)) : null));
     }
   }
   const simCortes = () => { const sim = SIM.atual; sim.cortes = sim.cortes || {}; return sim.cortes[SIM.idx] || (sim.cortes[SIM.idx] = []); };
@@ -147,6 +148,7 @@
   function renderSim() {
     const v = $('#v-simulados');
     setTimeout(estadoCorpo, 0);
+    setTimeout(() => { if (S.view === 'simulados') marcarGrupo('simulados'); }, 0);
     if (!S.bancos.length) return;
     if (SIM.modo !== 'resultado') delete v.dataset.res;
     if (SIM.modo === 'prova' && SIM.atual) return renderProva(v);
@@ -259,7 +261,7 @@
       SIM.armed = false; entregar(false);
     });
     const head = el('div', { class: 'examhead' },
-      el('div', {}, el('span', { class: 'eyebrow', text: simEstudo(sim) ? 'Simulado · modo tutor' : 'Simulado · modo padrão' }), el('h1', { text: sim.titulo })),
+      el('div', {}, el('span', { class: 'eyebrow', text: sim.revDiaria ? `Revisão do dia · ${sim.dc || 0} de ${N} com dúvida ou chute` : simEstudo(sim) ? 'Simulado · modo tutor' : 'Simulado · modo padrão' }), el('h1', { text: sim.titulo })),
       el('span', { class: 'meta num', text: `${resp}/${N} respondidas` }),
       el('span', { class: 'timer', id: 'sim-timer' }),
       el('button', { class: 'btn', onclick: () => { salvarSim(sim); SIM.atual = null; SIM.modo = 'montar'; renderSim(); toast('Simulado pausado. O cronômetro parou.'); }, text: 'Pausar' }),

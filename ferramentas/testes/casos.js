@@ -149,6 +149,75 @@ window.__casos = async (T) => {
   });
 
 
+  // ---------- v79: revisão do dia (20 questões; dúvidas e chutes sobem aos poucos até 50%) ----------
+  {
+    const limparRevd = () => { for (const k of [...T.SIM.lista.keys()]) if (k.startsWith('sim-revd-')) T.SIM.lista.delete(k); };
+    const dcs = [];
+    for (const bb of bRev) for (const x of bb.questoes.slice(0, 6)) dcs.push([bb, x]);
+    await t('Revisão do dia sem dúvidas/chutes: 20 questões, sem repetir, cada uma de um tema diferente', () => {
+      T.S.resp.clear(); limparRevd();
+      const { itens, dc } = T.itensRevDiaria(H);
+      igual([itens.length, dc], [20, 0]);
+      igual(new Set(itens.map((x) => x.b + '#' + x.n)).size, 20, 'repetidas:');
+      ok(itens.every((x) => bRev.some((bb) => bb.id === x.b)), 'entrou banco que não é revisado');
+      const temas = new Set(itens.map((x) => x.b + '|' + bRev.find((bb) => bb.id === x.b).porN.get(x.n).tema));
+      igual(temas.size, 20, 'temas distintos:');
+      igual(T.itensRevDiaria(H), T.itensRevDiaria(H), 'mudou no mesmo dia:');
+    });
+    await t('Dúvidas e chutes começam com 2 de 20 e sobem 1 por revisão entregue, até 10 (50%)', () => {
+      T.S.resp.clear(); limparRevd();
+      dcs.forEach(([bb, x], i) => T.S.resp.set(T.key(bb.id, x.n), { banco: bb.id, n: x.n, acertou: i % 2 === 0, conf: i % 3 ? 'duvida' : 'chute', em: '2026-12-1' + (i % 3) + 'T15:00:00Z' }));
+      const conta = () => { const r = T.itensRevDiaria(H); ok(r.itens.length === 20, 'total ' + r.itens.length); return r.itens.filter((x) => x.dc).length; };
+      igual(conta(), 2, 'primeiro dia:');
+      for (let d = 1; d <= 3; d++) T.SIM.lista.set('sim-revd-2026-12-0' + d, { id: 'sim-revd-2026-12-0' + d, revDiaria: true, status: 'entregue', dia: '2026-12-0' + d });
+      igual(conta(), 5, 'depois de 3 entregues:');
+      T.SIM.lista.set('sim-revd-2026-11-30', { id: 'sim-revd-2026-11-30', revDiaria: true, status: 'andamento', dia: '2026-11-30' });
+      igual(conta(), 5, 'revisão não entregue não conta:');
+      for (let d = 10; d <= 29; d++) T.SIM.lista.set('sim-revd-2026-11-' + d, { id: 'sim-revd-2026-11-' + d, revDiaria: true, status: 'entregue', dia: '2026-11-' + d });
+      igual(conta(), 10, 'teto de 50%:');
+      const r = T.itensRevDiaria(H);
+      ok(r.itens.filter((x) => x.dc).every((x) => ['duvida', 'chute'].includes(T.getResp(x.b, x.n)?.conf)), 'entrou questão que não foi dúvida/chute');
+      ok(r.itens.filter((x) => x.dc).every((x) => T.getResp(x.b, x.n).conf === 'chute'), 'chutes deveriam vir antes das dúvidas');
+    });
+    await t('Revisão do dia: poucas dúvidas/chutes entram todas e o resto completa as 20', () => {
+      T.S.resp.clear(); limparRevd();
+      for (let d = 10; d <= 29; d++) T.SIM.lista.set('sim-revd-2026-11-' + d, { id: 'sim-revd-2026-11-' + d, revDiaria: true, status: 'entregue', dia: '2026-11-' + d });
+      dcs.slice(0, 3).forEach(([bb, x]) => T.S.resp.set(T.key(bb.id, x.n), { banco: bb.id, n: x.n, acertou: true, conf: 'duvida', em: '2026-12-10T15:00:00Z' }));
+      const r = T.itensRevDiaria(H);
+      igual([r.itens.length, r.dc], [20, 3]);
+    });
+    await t('Subtópico Revisão do dia abre sozinho as 20 questões em modo tutor e fica aceso', async () => {
+      T.S.resp.clear(); limparRevd(); T.SIM.atual = null; T.go('quiz');
+      document.querySelector('#sub-revdiaria').click();
+      const s = T.SIM.atual;
+      igual([s.id, s.revDiaria, s.estilo, s.limiteSeg, s.itens.length], [T.revdId(H), true, 'estudo', 0, 20]);
+      igual([T.S.view, document.querySelector('#sub-revdiaria').getAttribute('aria-current'), document.querySelector('#tab-simulados').getAttribute('aria-current')], ['simulados', 'true', 'false']);
+      ok(!document.querySelector('#sub-revdiaria').hidden, 'subtópico escondido');
+      ok(document.querySelector('#v-simulados .examhead'), 'não abriu as questões');
+      document.querySelector('#v-simulados .alts .alt').click();
+      await new Promise((r) => setTimeout(r, 30));
+      document.querySelector('#tab-simulados').click();
+      igual([T.SIM.modo, T.SIM.atual, document.querySelector('#tab-simulados').getAttribute('aria-current'), document.querySelector('#sub-revdiaria').getAttribute('aria-current')], ['montar', null, 'true', 'false']);
+      document.querySelector('#sub-revdiaria').click();
+      igual([T.SIM.atual.id, Object.keys(T.SIM.atual.marcadas).length, [...T.SIM.lista.keys()].filter((k) => k.startsWith('sim-revd-')).length], [T.revdId(H), 1, 1]);
+    });
+    await t('Ao entregar, dúvida/chute sem certeza marcada continua na fila; com certeza marcada sai', async () => {
+      T.S.resp.clear(); limparRevd(); T.SIM.atual = null;
+      dcs.slice(0, 2).forEach(([bb, x]) => T.S.resp.set(T.key(bb.id, x.n), { banco: bb.id, n: x.n, acertou: true, conf: 'chute', em: '2026-12-10T15:00:00Z' }));
+      T.abrirRevDiaria();
+      const s = T.SIM.atual; const idx = s.itens.map((x, i) => (x.dc ? i : -1)).filter((i) => i >= 0);
+      igual(idx.length, 2);
+      for (const i of idx) { const it = s.itens[i]; s.marcadas[i] = bRev.find((bb) => bb.id === it.b).porN.get(it.n).gabarito; }
+      s.confs = { [idx[1]]: 'certeza' };
+      await T.entregarSim();
+      igual([T.getResp(s.itens[idx[0]].b, s.itens[idx[0]].n).conf, T.getResp(s.itens[idx[1]].b, s.itens[idx[1]].n).conf], ['chute', 'certeza']);
+      document.querySelector('#sub-revdiaria').click();
+      igual([T.SIM.modo, T.SIM.ver], ['resultado', T.revdId(H)], 'entregue deve abrir o resultado:');
+      T.S.resp.clear(); limparRevd(); T.SIM.atual = null; T.SIM.modo = 'montar'; T.go('inicio');
+    });
+  }
+
+
   // ---------- v70: modo tutor e correção que não fecha sozinha ----------
   await t('Modo tutor: ao marcar, o gabarito e o comentário aparecem na hora', async () => {
     T.SIM.lista.delete(T.simDiaId(H)); T.SIM.atual = null;

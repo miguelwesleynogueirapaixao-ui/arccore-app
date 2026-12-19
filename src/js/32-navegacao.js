@@ -15,7 +15,7 @@
     const g = pdf ? 'gerar' : grupoDe(v);
     if (g && !pdf) { ultimoNoGrupo[g] = v; try { localStorage.setItem(LG, JSON.stringify(ultimoNoGrupo)); } catch {} }
     document.querySelectorAll('.tab.grp').forEach((x) => x.setAttribute('aria-current', x.dataset.grupo === g));
-    document.querySelectorAll('.subtab').forEach((x) => { x.hidden = x.dataset.grupo !== g; x.setAttribute('aria-current', pdf ? x.dataset.go === 'pdfquiz' : x.dataset.go === v); });
+    document.querySelectorAll('.subtab').forEach((x) => { x.hidden = x.dataset.grupo !== g; x.setAttribute('aria-current', pdf ? x.dataset.go === 'pdfquiz' : x.id === 'sub-revdiaria' ? emRevDiaria() : x.dataset.go === v && !(v === 'simulados' && emRevDiaria())); });
     $('#subtabs').hidden = !g;
   }
   function abrirGrupo(g) {
@@ -63,9 +63,12 @@
     if (v === 'quiz' && banco(S.bancoId)?.gerado) { S.bancoId = S.bancoMain || S.bancos[0]?.id; S.lista = []; }
     if (v === 'estatisticas' && S.stPdf) { S.stPdf = false; S.stBanco = '*'; }
     if (v === 'apostilas' && S.apPdf) { S.apPdf = false; S.apBanco = null; }
+    // v79: tocar em Simulados durante a revisão do dia guarda a revisão (continua depois) e mostra a lista de simulados
+    if (v === 'simulados' && emRevDiaria()) { if (SIM.atual) salvarSim(SIM.atual); SIM.atual = null; SIM.modo = 'montar'; }
     go(v, push);
   }
   document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => irAba(b.dataset.go)));
+  $('#sub-revdiaria')?.addEventListener('click', () => { if (!S.bancos.length) return; abrirRevDiaria(); });
   $('.brand').addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); irAba('inicio'); } });
   window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (/^revisao/.test(h)) abrirRevisaoLink(h); else if (/^resumo/.test(h)) { RZ.aba = 'resumo'; go('pdfquiz', false); abrirResumoLink(h); } else irAba(h, false); });
   $('#f-banco').addEventListener('change', (e) => { S.bancoId = e.target.value; S.lista = []; montarLista(false); savePrefs(); renderAll(); });
