@@ -164,6 +164,9 @@ ${campo('arc-nova', 'password', 'Senha nova', 'new-password', 'minlength="8"')}
   const pronto = (async () => {
     const { data } = await sb.auth.getSession();
     const s = data.session || await telaLogin();
+    // Quem acabou de entrar pela tela de login começa na página inicial, não na última tela (ex.: #quiz).
+    // Links de revisão e de resumo (vindos do e-mail) continuam abrindo onde apontam.
+    if (!data.session && !/^#(revisao|resumo)/.test(location.hash)) { try { history.replaceState(null, '', location.pathname + location.search + '#inicio'); } catch {} }
     usuario = s.user;
     acesso = await acessoAtivo() || await telaSemAcesso(usuario.email);
     return s;
