@@ -41,9 +41,9 @@ const srv = http.createServer((q, r) => {
   const p = await ctx.newPage(); const erros = [];
   p.on('pageerror', (e) => erros.push(e.message));
   await p.addInitScript(() => { try { localStorage.setItem('questr-tour', '1'); } catch {} window.__ARCCORE_TESTE__ = (api) => { window.__T = api; }; });
-  const res = []; const t = async (nome, fn) => { try { const x = await fn(); res.push({ nome, ok: x !== false, erro: typeof x === 'string' ? x : '' }); } catch (e) { res.push({ nome, ok: false, erro: e.message }); } };
+  const res = []; const t = async (nome, fn) => { try { const x = await fn(); res.push({ nome, ok: x !== false && typeof x !== 'string', erro: typeof x === 'string' ? x : '' }); } catch (e) { res.push({ nome, ok: false, erro: e.message }); } };
 
-  await p.goto('http://localhost:8791/');
+  await p.goto('http://localhost:8791/#quiz'); // simula quem saiu estando no Resolver
   await t('Sem login, aparece a tela de entrar', async () => { await p.waitForSelector('#arc-login', { timeout: 10000 }); return true; });
   await t('"Esqueci minha senha" envia o link', async () => {
     await p.fill('#arc-email', 'miguel@exemplo.com'); await p.click('#arc-esqueci');
@@ -69,6 +69,10 @@ const srv = http.createServer((q, r) => {
     await p.click('#arc-verificar');
     await p.waitForFunction(() => !document.querySelector('#arc-login') && window.__T?.S?.db && window.__T.S.respPronta && window.__T.S.bancos.length, null, { timeout: 15000 });
     return true;
+  });
+  await t('Depois de entrar pela tela de login, abre a página inicial (não o Resolver)', async () => {
+    const r = await p.evaluate(() => [window.__T.S.view, location.hash]);
+    return r[0] === 'inicio' && r[1] === '#inicio' ? true : JSON.stringify(r);
   });
   await t('Os 8 bancos chegam pela /api/banco com o login (index, leve e comentários)', async () => {
     await p.waitForFunction(() => window.__T.S.bancos.filter((b) => b.questoes?.length === 150).length >= 8, null, { timeout: 15000 });
