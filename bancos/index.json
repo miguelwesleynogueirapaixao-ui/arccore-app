@@ -9,7 +9,7 @@
    "apostila": {
     "arquivo": "apostilas/cirurgia-vascular-2.pdf",
     "titulo": "Apostila de Cirurgia Vascular II",
-    "paginas": 28,
+    "paginas": 25,
     "capitulos": [
      {
       "num": 1,
@@ -23,44 +23,44 @@
       "titulo": "Isquemia arterial aguda dos membros",
       "de": 36,
       "ate": 60,
-      "pagina": 9
+      "pagina": 8
      },
      {
       "num": 3,
       "titulo": "Doença carotídea extracraniana",
       "de": 61,
       "ate": 82,
-      "pagina": 12
+      "pagina": 11
      },
      {
       "num": 4,
       "titulo": "Doença venosa crônica e trombose venosa superficial",
       "de": 83,
       "ate": 104,
-      "pagina": 15
+      "pagina": 14
      },
      {
       "num": 5,
       "titulo": "Trombose venosa profunda e tromboembolismo venoso",
       "de": 105,
       "ate": 140,
-      "pagina": 19
+      "pagina": 18
      },
      {
       "num": 6,
       "titulo": "Tromboangeíte obliterante (doença de Buerger)",
       "de": 141,
       "ate": 150,
-      "pagina": 24
+      "pagina": 22
      }
     ],
     "sumario": [
      {
-      "t": "Como usar esta edição",
+      "t": "Sumário",
       "p": 2
      },
      {
-      "t": "1. Doença arterial periférica e isquemia crônica ameaçadora do membro (CLTI)",
+      "t": "1. Doença arterial periférica e CLTI",
       "p": 3,
       "q": "Q01–Q35",
       "sub": [
@@ -69,15 +69,15 @@
         "p": 3
        },
        {
-        "t": "1.2 Quadro clínico: dor ao caminhar, pulsos e sinais tróficos",
+        "t": "1.2 Quadro clínico e localização da obstrução",
         "p": 3
        },
        {
-        "t": "1.3 Úlceras de membro inferior",
+        "t": "1.3 Úlceras e classificações da DAP",
         "p": 4
        },
        {
-        "t": "1.4 CLTI e estadiamento do membro ameaçado (WIfI, GLASS, PLAN)",
+        "t": "1.4 CLTI: WIfI, GLASS, PLAN e TASC",
         "p": 4
        },
        {
@@ -85,35 +85,35 @@
         "p": 5
        },
        {
-        "t": "1.6 Tratamento clínico: risco cardiovascular e sintomas",
+        "t": "1.6 Tratamento clínico: risco e sintomas",
         "p": 6
        },
        {
-        "t": "1.7 Revascularização: quando, como e com o quê",
-        "p": 6
+        "t": "1.7 Revascularização: indicação, técnica e conduto",
+        "p": 7
        },
        {
-        "t": "1.8 Pegadinhas que mudam o gabarito",
+        "t": "1.8 Integração: raciocínio na DAP",
         "p": 7
        }
       ]
      },
      {
-      "t": "2. Isquemia arterial aguda dos membros",
-      "p": 9,
+      "t": "2. Isquemia arterial aguda",
+      "p": 8,
       "q": "Q36–Q60",
       "sub": [
        {
-        "t": "2.1 Etiologia: embolia × trombose",
-        "p": 9
+        "t": "2.1 Etiologia: embolia versus trombose",
+        "p": 8
        },
        {
-        "t": "2.2 Quadro clínico, tolerância tecidual e diagnóstico diferencial",
-        "p": 9
+        "t": "2.2 Quadro clínico e Rutherford da isquemia aguda",
+        "p": 8
        },
        {
         "t": "2.3 Conduta inicial e papel da imagem",
-        "p": 10
+        "p": 9
        },
        {
         "t": "2.4 Revascularização conforme causa e categoria",
@@ -124,22 +124,22 @@
         "p": 10
        },
        {
-        "t": "2.6 Prevenção secundária",
+        "t": "2.6 Prevenção secundária após isquemia aguda",
         "p": 11
        }
       ]
      },
      {
       "t": "3. Doença carotídea extracraniana",
-      "p": 12,
+      "p": 11,
       "q": "Q61–Q82",
       "sub": [
        {
-        "t": "3.1 Anatomia e fisiopatologia",
-        "p": 12
+        "t": "3.1 Anatomia e fisiopatologia carotídea",
+        "p": 11
        },
        {
-        "t": "3.2 Quadro clínico: o que é “sintomático”",
+        "t": "3.2 O que define uma carótida sintomática?",
         "p": 12
        },
        {
@@ -147,7 +147,7 @@
         "p": 12
        },
        {
-        "t": "3.4 Tratamento clínico otimizado (best medical treatment)",
+        "t": "3.4 Tratamento clínico e indicação de intervenção",
         "p": 13
        },
        {
@@ -155,111 +155,121 @@
         "p": 13
        },
        {
-        "t": "3.6 Endarterectomia × stent: dois eixos anatômicos",
-        "p": 13
+        "t": "3.6 Endarterectomia, stent e anatomia",
+        "p": 14
        }
       ]
      },
      {
-      "t": "4. Doença venosa crônica e trombose venosa superficial",
-      "p": 15,
+      "t": "4. Doença venosa crônica e TVS",
+      "p": 14,
       "q": "Q83–Q104",
       "sub": [
        {
-        "t": "4.1 Anatomia aplicada",
+        "t": "4.1 Anatomia venosa aplicada",
+        "p": 14
+       },
+       {
+        "t": "4.2 Fisiopatologia, clínica e CEAP",
         "p": 15
        },
        {
-        "t": "4.2 Fisiopatologia, quadro clínico e diagnóstico diferencial",
+        "t": "4.3 Diagnóstico: dúplex de refluxo",
         "p": 15
-       },
-       {
-        "t": "4.3 Diagnóstico",
-        "p": 16
        },
        {
         "t": "4.4 Tratamento conservador e compressão",
         "p": 16
        },
        {
-        "t": "4.5 Tratamento intervencionista",
+        "t": "4.5 Tratamento intervencionista das varizes",
         "p": 16
        },
        {
         "t": "4.6 Úlcera venosa",
         "p": 17
+       },
+       {
+        "t": "4.7 Trombose venosa superficial",
+        "p": 17
        }
       ]
      },
      {
-      "t": "5. Trombose venosa profunda e tromboembolismo venoso",
-      "p": 19,
+      "t": "5. Trombose venosa profunda e TEV",
+      "p": 18,
       "q": "Q105–Q140",
       "sub": [
        {
-        "t": "5.1 Conceitos e classificação",
-        "p": 19
+        "t": "5.1 Conceitos e classificação do TEV",
+        "p": 18
        },
        {
-        "t": "5.2 Quadro clínico e semiologia",
-        "p": 19
+        "t": "5.2 Quadro clínico, semiologia e flegmasias",
+        "p": 18
        },
        {
         "t": "5.3 Escore de Wells para TVP",
-        "p": 20
+        "p": 19
        },
        {
         "t": "5.4 Algoritmo diagnóstico",
+        "p": 19
+       },
+       {
+        "t": "5.5 Escolha do anticoagulante e doses usuais",
         "p": 20
        },
        {
-        "t": "5.5 Escolha do anticoagulante por cenário",
-        "p": 21
-       },
-       {
         "t": "5.6 Duração da anticoagulação",
-        "p": 21
+        "p": 20
        },
        {
         "t": "5.7 TVP distal isolada",
-        "p": 22
+        "p": 21
        },
        {
-        "t": "5.8 Situações especiais",
-        "p": 22
+        "t": "5.8 Situações especiais: HIT, filtro, recorrência e intervenções",
+        "p": 21
        }
       ]
      },
      {
-      "t": "6. Tromboangeíte obliterante (doença de Buerger)",
-      "p": 24,
+      "t": "6. Tromboangeíte obliterante (Buerger)",
+      "p": 22,
       "q": "Q141–Q150",
       "sub": [
        {
-        "t": "6.1 Epidemiologia e patogênese",
-        "p": 24
+        "t": "6.1 Epidemiologia e patogênese de Buerger",
+        "p": 22
        },
        {
-        "t": "6.2 Quadro clínico",
-        "p": 24
+        "t": "6.2 Quadro clínico de Buerger",
+        "p": 22
        },
        {
         "t": "6.3 Diagnóstico: critérios e exclusão",
-        "p": 24
+        "p": 23
        },
        {
         "t": "6.4 Tratamento e prognóstico",
+        "p": 23
+       }
+      ]
+     },
+     {
+      "t": "7. Revisão integrada",
+      "p": 24,
+      "sub": [
+       {
+        "t": "7.1 Conceitos clássicos e condutas atuais",
         "p": 24
        }
       ]
      },
      {
-      "t": "Conceito clássico de prova × recomendação atual",
-      "p": 26
-     },
-     {
-      "t": "Referências e rastreabilidade",
-      "p": 27
+      "t": "Referências científicas selecionadas",
+      "p": 25
      }
     ]
    }
