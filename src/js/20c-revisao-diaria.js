@@ -56,7 +56,8 @@
   function abrirRevDiaria() {
     const s = revdDoDia();
     if (s && s.status === 'entregue') { SIM.ver = s.id; SIM.modo = 'resultado'; SIM.filtro = 'todas'; if (S.view !== 'simulados') go('simulados'); else renderSim(); window.scrollTo({ top: 0 }); return; }
-    if (s) { if (S.view !== 'simulados') go('simulados'); continuarSim(s); return; }
+    // a revisão do dia é sempre no modo tutor (pedido do Miguel), mesmo se uma revisão antiga tiver sido salva de outro jeito
+    if (s) { if (S.view !== 'simulados') go('simulados'); continuarSim({ ...s, estilo: 'estudo', limiteSeg: 0 }); return; }
     const { itens, dc } = itensRevDiaria();
     if (!itens.length) { toast('Nenhum banco carregado para montar a revisão do dia.'); return; }
     criarSim(cfgPadrao(), itens, 0, 'estudo', { manterOrdem: true, id: revdId(), titulo: 'Revisão do dia · ' + fmtCurto(hoje()), dia: hoje(), revDiaria: true, dc });
