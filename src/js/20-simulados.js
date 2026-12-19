@@ -111,11 +111,13 @@
   const simRevelada = (sim, i) => simEstudo(sim) && (sim.reveladas || []).includes(i);
   function simVerResposta() { const sim = SIM.atual; if (!simEstudo(sim) || simRevelada(sim, SIM.idx)) return; sim.reveladas = sim.reveladas || []; sim.reveladas.push(SIM.idx); salvarSimDepois(); renderSim(); }
   function simMarcar(L) { const sim = SIM.atual; if (!sim || simRevelada(sim, SIM.idx)) return; const c = simCortes(); if (c.includes(L)) c.splice(c.indexOf(L), 1); sim.marcadas[SIM.idx] = L;
-    if (simEstudo(sim)) { sim.reveladas = sim.reveladas || []; sim.reveladas.push(SIM.idx); } // v70: modo tutor mostra gabarito e comentário logo após responder
+    if (simEstudo(sim) && !sim.revDiaria) { sim.reveladas = sim.reveladas || []; sim.reveladas.push(SIM.idx); } // v70: modo tutor mostra gabarito e comentário logo após responder
     salvarSimDepois(); renderSim(); }
   function simCortar(L) { const sim = SIM.atual; if (!sim || simRevelada(sim, SIM.idx)) return; const c = simCortes(); if (c.includes(L)) c.splice(c.indexOf(L), 1); else { c.push(L); if (sim.marcadas[SIM.idx] === L) delete sim.marcadas[SIM.idx]; } salvarSimDepois(); renderSim(); }
   function simIr(j) { const sim = SIM.atual; if (!sim || j < 0 || j >= sim.itens.length) return; SIM.idx = j; renderSim(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
-  function simConf(c) { const sim = SIM.atual; if (!sim || !sim.marcadas[SIM.idx]) return; sim.confs = sim.confs || {}; if (sim.confs[SIM.idx] === c) delete sim.confs[SIM.idx]; else sim.confs[SIM.idx] = c; salvarSimDepois(); renderSim(); }
+  function simConf(c) { const sim = SIM.atual; if (!sim || !sim.marcadas[SIM.idx]) return; sim.confs = sim.confs || {};
+    // v81: na revisão do dia funciona como no Resolver: marca, escolhe Certeza/Dúvida/Chute e só então vê a resposta
+    if (sim.revDiaria) { if (simRevelada(sim, SIM.idx)) return; sim.confs[SIM.idx] = c; sim.reveladas = sim.reveladas || []; sim.reveladas.push(SIM.idx); salvarSimDepois(); renderSim(); return; } if (sim.confs[SIM.idx] === c) delete sim.confs[SIM.idx]; else sim.confs[SIM.idx] = c; salvarSimDepois(); renderSim(); }
   function simFlag() { const sim = SIM.atual; if (!sim) return; const k = sim.flags.indexOf(SIM.idx); k >= 0 ? sim.flags.splice(k, 1) : sim.flags.push(SIM.idx); salvarSimDepois(); renderSim(); }
   function simKey(e) {
     if (SIM.modo !== 'prova' || !SIM.atual || e.metaKey || e.ctrlKey || e.altKey) return;
@@ -283,15 +285,23 @@
       else body.append(el('div', { class: 'alts', role: 'radiogroup', 'aria-label': 'Alternativas' }, LETRAS.filter((L) => q.alternativas[L]).map((L) =>
         altComCorte(altEl({ class: 'alt' + (L === marcada ? ' sel' : ''), role: 'radio', 'aria-checked': String(L === marcada), onclick: () => simMarcar(L) },
           el('span', { class: 'L', text: L }), el('span', { class: 'T', 'data-hl': 'alt-' + L, text: q.alternativas[L] })), L, cortadas.includes(L), () => simCortar(L)))));
-      if (simEstudo(sim) && !revelada) body.append(el('div', { class: 'simver' },
+      if (simEstudo(sim) && !revelada && !(sim.revDiaria && marcada)) body.append(el('div', { class: 'simver' },
         el('button', { class: 'btn' + (marcada ? ' primary' : ''), id: 'sim-ver', onclick: simVerResposta, title: 'Atalho: V', text: 'Ver resposta sem marcar' }),
-        el('span', { class: 'sub', text: 'Ao marcar, o gabarito e o comentário aparecem logo abaixo. Ver sem marcar conta como em branco.' })));
+        el('span', { class: 'sub', text: sim.revDiaria ? 'Marque a alternativa e escolha Certeza, Dúvida ou Chute para ver o gabarito e o comentário. Ver sem marcar conta como em branco.' : 'Ao marcar, o gabarito e o comentário aparecem logo abaixo. Ver sem marcar conta como em branco.' })));
       if (revelada) {
         const ok = marcada === q.gabarito;
+        if (sim.revDiaria && marcada) { const cf = (sim.confs || {})[i]; body.append(el('p', { class: 'sub rd-conf-feita', style: 'margin:14px 0 0', text: cf ? `Sua certeza: ${CONF_NOME[cf]}.` : 'Sem certeza marcada.' })); }
         body.append(el('p', { class: 'simveredito ' + (ok ? 'ok' : 'bad'), text: !marcada ? `Em branco. Gabarito: ${q.gabarito}.` : ok ? `Você acertou: ${q.gabarito}.` : `Você marcou ${marcada}. Gabarito: ${q.gabarito}.` }));
         body.append(buildExpl(q, marcada, b.id, !ok));
       }
-      if (marcada && (!revelada || simEstudo(sim))) {
+      if (sim.revDiaria && marcada && !revelada) {
+        body.append(el('div', { class: 'confbar simconf rd-conf', role: 'group', 'aria-label': 'Quanta certeza você tem nesta resposta?' },
+          el('span', { class: 'eyebrow', text: 'Confirme com a sua certeza' }),
+          CONF.map(([c, label, tecla]) => el('button', { class: 'btn conf conf-' + c + (c === 'certeza' ? ' primary' : ''), id: 'rd-conf-' + c, title: `Atalho: ${tecla}`, onclick: () => simConf(c) }, lbl(label, CONF_NOME[c]))),
+          el('span', { class: 'sub', text: 'A resposta e o comentário aparecem depois que você escolher.' })));
+      } else if (sim.revDiaria) {
+        // na revisão do dia a certeza já foi escolhida antes da resposta (aparece junto do veredito)
+      } else if (marcada && (!revelada || simEstudo(sim))) {
         const cf = (sim.confs || {})[i];
         body.append(el('div', { class: 'confbar simconf', role: 'group', 'aria-label': 'Quanta certeza você tem nesta resposta?' },
           el('span', { class: 'eyebrow', text: 'Sua certeza' }),

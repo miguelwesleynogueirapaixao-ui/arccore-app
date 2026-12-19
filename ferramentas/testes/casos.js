@@ -196,7 +196,12 @@ window.__casos = async (T) => {
       ok(document.querySelector('#v-simulados .examhead'), 'não abriu as questões');
       document.querySelector('#v-simulados .alts .alt').click();
       await new Promise((r) => setTimeout(r, 30));
-      ok(T.SIM.atual.reveladas.includes(0) && document.querySelector('#v-simulados .alts .alt.right'), 'modo tutor: gabarito não apareceu ao marcar');
+      ok(!T.SIM.atual.reveladas.includes(0) && !document.querySelector('#v-simulados .alts .alt.right'), 'a resposta apareceu no clique, antes da certeza');
+      ok(document.querySelector('#rd-conf-certeza') && document.querySelector('#rd-conf-duvida') && document.querySelector('#rd-conf-chute'), 'sem botões Certeza/Dúvida/Chute');
+      document.querySelector('#rd-conf-duvida').click();
+      ok(T.SIM.atual.reveladas.includes(0) && document.querySelector('#v-simulados .alts .alt.right'), 'depois da certeza o gabarito não apareceu');
+      igual(T.SIM.atual.confs[0], 'duvida');
+      ok(/Sua certeza: Dúvida/.test(document.querySelector('#v-simulados .rd-conf-feita')?.textContent || ''), 'não mostra a certeza escolhida');
       ok(/modo tutor/i.test(document.querySelector('#v-simulados .examhead').textContent), 'cabeçalho não diz modo tutor');
       document.querySelector('#tab-simulados').click();
       igual([T.SIM.modo, T.SIM.atual, document.querySelector('#tab-simulados').getAttribute('aria-current'), document.querySelector('#sub-revdiaria').getAttribute('aria-current')], ['montar', null, 'true', 'false']);
