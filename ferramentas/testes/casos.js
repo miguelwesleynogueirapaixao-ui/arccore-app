@@ -196,10 +196,16 @@ window.__casos = async (T) => {
       ok(document.querySelector('#v-simulados .examhead'), 'não abriu as questões');
       document.querySelector('#v-simulados .alts .alt').click();
       await new Promise((r) => setTimeout(r, 30));
+      ok(T.SIM.atual.reveladas.includes(0) && document.querySelector('#v-simulados .alts .alt.right'), 'modo tutor: gabarito não apareceu ao marcar');
+      ok(/modo tutor/i.test(document.querySelector('#v-simulados .examhead').textContent), 'cabeçalho não diz modo tutor');
       document.querySelector('#tab-simulados').click();
       igual([T.SIM.modo, T.SIM.atual, document.querySelector('#tab-simulados').getAttribute('aria-current'), document.querySelector('#sub-revdiaria').getAttribute('aria-current')], ['montar', null, 'true', 'false']);
       document.querySelector('#sub-revdiaria').click();
       igual([T.SIM.atual.id, Object.keys(T.SIM.atual.marcadas).length, [...T.SIM.lista.keys()].filter((k) => k.startsWith('sim-revd-')).length], [T.revdId(H), 1, 1]);
+      // revisão salva de outro jeito (modo padrão) reabre no modo tutor
+      const salva = T.SIM.lista.get(T.revdId(H)); T.SIM.lista.set(T.revdId(H), { ...salva, estilo: 'real', limiteSeg: 2400 }); T.SIM.atual = null; T.SIM.modo = 'montar';
+      document.querySelector('#sub-revdiaria').click();
+      igual([T.SIM.atual.estilo, T.SIM.atual.limiteSeg], ['estudo', 0], 'reabriu fora do modo tutor:');
     });
     await t('Ao entregar, dúvida/chute sem certeza marcada continua na fila; com certeza marcada sai', async () => {
       T.S.resp.clear(); limparRevd(); T.SIM.atual = null;

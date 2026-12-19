@@ -261,7 +261,7 @@
       SIM.armed = false; entregar(false);
     });
     const head = el('div', { class: 'examhead' },
-      el('div', {}, el('span', { class: 'eyebrow', text: sim.revDiaria ? `Revisão do dia · ${sim.dc || 0} de ${N} com dúvida ou chute` : simEstudo(sim) ? 'Simulado · modo tutor' : 'Simulado · modo padrão' }), el('h1', { text: sim.titulo })),
+      el('div', {}, el('span', { class: 'eyebrow', text: sim.revDiaria ? `Revisão do dia · modo tutor · ${sim.dc || 0} de ${N} com dúvida ou chute` : simEstudo(sim) ? 'Simulado · modo tutor' : 'Simulado · modo padrão' }), el('h1', { text: sim.titulo })),
       el('span', { class: 'meta num', text: `${resp}/${N} respondidas` }),
       el('span', { class: 'timer', id: 'sim-timer' }),
       el('button', { class: 'btn', onclick: () => { salvarSim(sim); SIM.atual = null; SIM.modo = 'montar'; renderSim(); toast('Simulado pausado. O cronômetro parou.'); }, text: 'Pausar' }),
