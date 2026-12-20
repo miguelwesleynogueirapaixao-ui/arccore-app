@@ -15,7 +15,7 @@
   }
   function renderInicio() {
     $('#hero').replaceChildren(heroInicio());
-    $('#hoje').replaceChildren(...[faixaSimDia(), faixaProva(), faixaCrono(), painelHoje()].filter(Boolean));
+    $('#hoje').replaceChildren(...[faixaRevd(), faixaSimDia(), faixaProva(), faixaCrono(), painelHoje()].filter(Boolean));
     const box = $('#banks'); box.replaceChildren();
     for (const b of bancosLista()) box.append(cartaoBanco(b));
   }

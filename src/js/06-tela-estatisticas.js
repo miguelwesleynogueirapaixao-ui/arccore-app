@@ -10,6 +10,8 @@
     $('#st-title').textContent = S.stBanco === '*' ? 'Todos os bancos revisados' : bs[0]?.titulo || 'Estatísticas';
     renderEvol(bs); renderFracos(bs); renderConfianca(bs);
     { const ev = $('#evol'); document.querySelector('#v-estatisticas .uso-card')?.remove(); if (ev && !S.stPdf) ev.before(cardUso()); }
+    // v82: estatística à parte da Revisão do dia (sequência, pontos e histórico), logo depois da Evolução
+    { const ev = $('#evol'); const ab = document.querySelector('#rd-stats details.rd-regras')?.open; document.querySelector('#v-estatisticas .rd-stats')?.remove(); if (ev && !S.stPdf) { const c = cartaoRevdStats(); if (ab) c.querySelector('details.rd-regras').open = true; ev.after(c); } }
     let total = 0, feitas = 0, certas = 0, primeira = 0, tent = 0;
     const porTema = new Map(); const erradas = [];
     for (const b of bs) for (const q of b.questoes) {

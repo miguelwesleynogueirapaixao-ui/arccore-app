@@ -55,7 +55,7 @@
     if (S.view === 'iamspe') renderIam();
     if (S.view === 'apostilas' && nav) renderApostilas(); // dados de respostas não mudam o leitor
     if (S.view === 'pdfquiz' && nav) renderPdfQuiz();
-    estadoCorpo(); atualizarEmDiaBtn(); atualizarChama(); atualizarDiaBtn(); atualizarCronoBadge();
+    estadoCorpo(); atualizarEmDiaBtn(); atualizarChama(); atualizarDiaBtn(); atualizarCronoBadge(); atualizarRevdBadge();
   }
 
   // abas: sair do contexto do Quiz de PDF ao tocar numa aba principal

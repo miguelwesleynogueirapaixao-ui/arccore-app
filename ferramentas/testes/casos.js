@@ -224,6 +224,71 @@ window.__casos = async (T) => {
       igual([T.getResp(s.itens[idx[0]].b, s.itens[idx[0]].n).conf, T.getResp(s.itens[idx[1]].b, s.itens[idx[1]].n).conf], ['chute', 'certeza']);
       document.querySelector('#sub-revdiaria').click();
       igual([T.SIM.modo, T.SIM.ver], ['resultado', T.revdId(H)], 'entregue deve abrir o resultado:');
+      ok(document.querySelector('.tour.rd-fim'), 'entregar a revisão do dia deveria mostrar os pontos');
+      document.querySelectorAll('.tour-bg').forEach((x) => x.remove());
+      T.S.resp.clear(); limparRevd(); T.SIM.atual = null; T.SIM.modo = 'montar'; T.go('inicio');
+    });
+
+    // ---------- v82: histórico, estatística e pontuação da revisão do dia ----------
+    const rv = (dia, extra = {}) => T.SIM.lista.set('sim-revd-' + dia, { id: 'sim-revd-' + dia, revDiaria: true, status: 'entregue', dia, criado: dia + 'T08:00:00-03:00', fim: dia + 'T15:00:00-03:00', acertos: 10, total: 20, itens: [], marcadas: {}, gastoSeg: 600, ...extra });
+    await t('Pontos da revisão do dia: +10 no dia, +1 por acerto, bônus de +5 por dia seguido e marca de 3 dias (+20)', () => {
+      T.S.resp.clear(); limparRevd();
+      rv('2026-12-09', { fim: '2026-12-10T15:00:00-03:00' }); // entregue depois do dia: só os acertos, fora da sequência
+      rv('2026-12-11'); rv('2026-12-12'); rv(H);
+      const h = T.revdHistorico();
+      igual(h.itens.map((x) => [x.dia, x.noDia, x.seq, x.pontos]), [['2026-12-09', false, 0, 10], ['2026-12-11', true, 1, 25], ['2026-12-12', true, 2, 30], [H, true, 3, 55]]);
+      igual([h.pontos, h.melhor], [120, 3]);
+      const r = T.revdResumo(H); igual([r.seq, r.feitaHoje, r.viva], [3, true, true]);
+    });
+    await t('Sequência da revisão do dia: pular um dia zera; feita ontem continua viva até o fim de hoje', () => {
+      T.S.resp.clear(); limparRevd();
+      rv('2026-12-10'); rv('2026-12-11'); rv(H);
+      igual(T.revdHistorico().itens.map((x) => x.seq), [1, 2, 1], 'pulou o dia 12:');
+      limparRevd(); rv('2026-12-11'); rv('2026-12-12');
+      let r = T.revdResumo(H); igual([r.seq, r.feitaHoje, r.viva, r.seqHoje, r.bonusHoje], [2, false, true, 3, 45]);
+      limparRevd(); rv('2026-12-11');
+      r = T.revdResumo(H); igual([r.seq, r.viva, r.seqHoje, r.bonusHoje], [0, false, 1, 15]);
+      limparRevd(); rv('2026-12-12', { status: 'andamento' });
+      igual(T.revdResumo(H).seq, 0, 'revisão não entregue não conta:');
+    });
+    await t('Dúvida ou chute que vira acerto na revisão do dia vale +1 extra', () => {
+      T.S.resp.clear(); limparRevd();
+      const bb = bRev[0]; const q1 = bb.questoes[0], q2 = bb.questoes[1];
+      const errada = 'ABCDE'.split('').find((L) => L !== q2.gabarito);
+      rv(H, { acertos: 1, total: 2, itens: [{ b: bb.id, n: q1.n, dc: 1 }, { b: bb.id, n: q2.n, dc: 1 }], marcadas: { 0: q1.gabarito, 1: errada } });
+      const x = T.revdHistorico().itens[0];
+      igual([x.dc, x.p, x.pontos], [{ t: 2, a: 1 }, { concluir: 10, acertos: 1, dc: 1, seq: 5, marco: 0 }, 17]);
+    });
+    await t('Estatísticas mostram a revisão do dia à parte: sequência, pontos, calendário e histórico que abre a correção', async () => {
+      T.S.resp.clear(); limparRevd(); T.SIM.atual = null; T.SIM.modo = 'montar';
+      rv('2026-12-11'); rv('2026-12-12');
+      T.go('estatisticas');
+      const c = document.querySelector('#v-estatisticas #rd-stats'); ok(c, 'sem o cartão da revisão do dia');
+      ok(c.previousElementSibling?.id === 'evol', 'o cartão deveria vir logo depois da Evolução');
+      ok(/2 dias seguidos/.test(c.querySelector('h2').textContent), 'título sem a sequência: ' + c.querySelector('h2').textContent);
+      igual(c.querySelector('.rd-kpis .rd-kpi b').textContent, '55', 'pontos:');
+      igual([c.querySelectorAll('.rd-cal .rd-d').length, c.querySelectorAll('.rd-cal .rd-d.lvl-mid').length, c.querySelectorAll('.rd-hist .hrow').length], [30, 2, 2]);
+      ok(/45/.test(c.querySelector('.rd-hoje').textContent), 'não diz quanto vale a revisão de hoje');
+      ok(document.querySelector('#sub-revdiaria .rd-badge')?.textContent === '2', 'subtópico sem a chama com a sequência');
+      c.querySelector('.rd-hist .hrow').click();
+      igual([T.S.view, T.SIM.modo, T.SIM.ver], ['simulados', 'resultado', 'sim-revd-2026-12-12']);
+      ok(document.querySelector('#v-simulados .rd-res'), 'resultado sem os pontos da revisão');
+      T.go('inicio');
+      ok(/Revisão do dia/.test(document.querySelector('#hoje .rd-ini')?.textContent || ''), 'sem a faixa da revisão do dia no início');
+      T.SIM.modo = 'montar'; limparRevd();
+    });
+    await t('Entregar a revisão do dia mostra os pontos ganhos e a sequência', async () => {
+      T.S.resp.clear(); limparRevd(); T.SIM.atual = null;
+      document.querySelectorAll('.tour-bg').forEach((x) => x.remove()); // janela deixada pelo caso anterior
+      rv('2026-12-11'); rv('2026-12-12');
+      T.abrirRevDiaria();
+      const s = T.SIM.atual; s.itens.forEach((it, i) => { s.marcadas[i] = bRev.find((bb) => bb.id === it.b).porN.get(it.n).gabarito; });
+      await T.entregarSim();
+      const m = document.querySelector('.tour.rd-fim'); ok(m, 'sem a janela de conclusão');
+      igual(m.querySelector('.marco-n').textContent, '+65'); // 10 + 20 acertos + 15 de sequência + 20 da marca de 3 dias
+      ok(/3 dias seguidos/.test(m.textContent), 'não fala da marca de 3 dias');
+      document.querySelector('#rd-fim-ok').click();
+      ok(!document.querySelector('.tour.rd-fim'), 'a janela não fechou');
       T.S.resp.clear(); limparRevd(); T.SIM.atual = null; T.SIM.modo = 'montar'; T.go('inicio');
     });
   }
