@@ -202,22 +202,6 @@
   "evidencias": "[1] Baveno VII. Renewing consensus in portal hypertension. J Hepatol. 2022;76:959-974. https://doi.org/10.1016/j.jhep.2021.12.022\n[6] EASL. Clinical Practice Guidelines on liver transplantation. J Hepatol. 2024;81:1040-1086. https://doi.org/10.1016/j.jhep.2024.07.032"
  },
  {
-  "n": 17,
-  "n_original": 17,
-  "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Paciente com cirrose e história de uso nocivo de álcool. Julgue: o antecedente de álcool dispensa investigação de hepatites virais, doenças autoimunes e metabólicas quando clinicamente indicada.",
-  "alternativas": {
-   "A": "Certo",
-   "B": "Errado"
-  },
-  "gabarito": "B",
-  "tema": "Cirrose hepática — Manifestações e descompensação da cirrose",
-  "raciocinio": "Etiologias podem coexistir e acelerar progressão da fibrose. História alcoólica não exclui hepatites virais, doenças autoimunes, Wilson ou hemocromatose; investigar conforme contexto.",
-  "id_original": "227383",
-  "adaptada": true,
-  "evidencias": "[10] EASL. Clinical Practice Guidelines on management of HBV infection. J Hepatol. 2025;83:502-583. https://doi.org/10.1016/j.jhep.2025.03.018\n[12] AASLD-IDSA. HCV Guidance: Recommendations for Testing, Managing, and Treating Hepatitis C. https://www.hcvguidelines.org/\n[14] EASL-EASD-EASO. Clinical Practice Guidelines on MASLD. J Hepatol. 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/\n[15] ACG. Clinical Guideline: Alcohol-Associated Liver Disease. Am J Gastroenterol. 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/\n[16] EASL-ERN. Clinical Practice Guidelines on Wilson’s disease. J Hepatol. 2025;82:690-728. https://doi.org/10.1016/j.jhep.2024.11.007\n[17] EASL. Clinical Practice Guidelines on haemochromatosis. J Hepatol. 2022. https://easl.eu/wp-content/uploads/2022/06/PIIS01688278220021121.pdf"
- },
- {
   "n": 18,
   "n_original": 18,
   "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
@@ -515,24 +499,6 @@
   "raciocinio": "Calcular com bilirrubina, albumina, INR/tempo de protrombina, ascite e encefalopatia: A = 5-6; B = 7-9; C = 10-15. Creatinina, plaquetas e transaminases não integram esse escore. Compensação e descompensação são definidas por eventos clínicos, não exclusivamente pela classe Child.",
   "id_original": "22993",
   "evidencias": "[1] Baveno VII. Renewing consensus in portal hypertension. J Hepatol. 2022;76:959-974. https://doi.org/10.1016/j.jhep.2021.12.022\n[6] EASL. Clinical Practice Guidelines on liver transplantation. J Hepatol. 2024;81:1040-1086. https://doi.org/10.1016/j.jhep.2024.07.032"
- },
- {
-  "n": 35,
-  "n_original": 35,
-  "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Dentre as assertivas abaixo, a que não causa cirrose e/ou hepatopatia crônica é:",
-  "alternativas": {
-   "A": "deficiência de alfa-1-antitripsina.",
-   "B": "esquistossomose.",
-   "C": "doença de Wilson.",
-   "D": "hemocromatose.",
-   "E": "mononucleose infecciosa."
-  },
-  "gabarito": "E",
-  "tema": "Cirrose hepática — Manifestações e descompensação da cirrose",
-  "raciocinio": "Distinguir insuficiência da síntese hepática (albumina e INR), lesão hepatocelular (aminotransferases) e hipertensão portal. A ascite, hemorragia varicosa ou encefalopatia manifesta definem descompensação; hiponatremia e disfunção renal agravam o prognóstico. Não interpretar INR como medida isolada de risco hemorrágico.",
-  "id_original": "10664",
-  "evidencias": "[1] Baveno VII. Renewing consensus in portal hypertension. J Hepatol. 2022;76:959-974. https://doi.org/10.1016/j.jhep.2021.12.022\n[2] AASLD. Diagnosis, Evaluation and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome. Hepatology. 2021. https://doi.org/10.1002/hep.31884\n[19] AASLD. Malnutrition, Frailty, and Sarcopenia in Patients With Cirrhosis. Hepatology. 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC9134787/"
  },
  {
   "n": 36,
@@ -2134,24 +2100,6 @@
   "evidencias": "[1] Baveno VII. Renewing consensus in portal hypertension. J Hepatol. 2022;76:959-974. https://doi.org/10.1016/j.jhep.2021.12.022\n[2] AASLD. Diagnosis, Evaluation and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome. Hepatology. 2021. https://doi.org/10.1002/hep.31884"
  },
  {
-  "n": 128,
-  "n_original": 128,
-  "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Paciente cirrótico apresenta hematêmese volumosa e choque hipovolêmico, com suspeita de ruptura de varizes. Qual estratégia inicial é mais adequada?",
-  "alternativas": {
-   "A": "Proteger via aérea se necessário, restaurar perfusão de forma individualizada, iniciar vasoativo e antibiótico e programar EDA urgente após estabilização.",
-   "B": "Inserir balão de tamponamento como primeira medida em todos os casos.",
-   "C": "Administrar plasma até normalizar o INR e somente depois iniciar vasoativo.",
-   "D": "Administrar betabloqueador oral durante o choque."
-  },
-  "gabarito": "A",
-  "tema": "Hemorragia digestiva varicosa — Reanimação, transfusão e hemostasia",
-  "raciocinio": "O controle exige reanimação, vasoativo e antibiótico precoces e endoscopia. Transfundir conforme perfusão, hemoglobina, sangramento e comorbidades; alvo usual de Hb 7-8 g/dL. Balão ou stent são medidas de ponte em sangramento refratário, e plasma não é rotina para corrigir apenas INR.",
-  "id_original": "107904",
-  "adaptada": true,
-  "evidencias": "[1] Baveno VII. Renewing consensus in portal hypertension. J Hepatol. 2022;76:959-974. https://doi.org/10.1016/j.jhep.2021.12.022"
- },
- {
   "n": 129,
   "n_original": 129,
   "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
@@ -2632,24 +2580,6 @@
   "evidencias": "[1] Baveno VII. Renewing consensus in portal hypertension. J Hepatol. 2022;76:959-974. https://doi.org/10.1016/j.jhep.2021.12.022"
  },
  {
-  "n": 157,
-  "n_original": 157,
-  "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Paciente cirrótico apresenta hematêmese volumosa e choque hipovolêmico, com suspeita de ruptura de varizes. Qual estratégia inicial é mais adequada?",
-  "alternativas": {
-   "A": "Proteger via aérea se necessário, restaurar perfusão de forma individualizada, iniciar vasoativo e antibiótico e programar EDA urgente após estabilização.",
-   "B": "Inserir balão de tamponamento como primeira medida em todos os casos.",
-   "C": "Administrar plasma até normalizar o INR e somente depois iniciar vasoativo.",
-   "D": "Administrar betabloqueador oral durante o choque."
-  },
-  "gabarito": "A",
-  "tema": "Hemorragia digestiva varicosa — Reanimação, transfusão e hemostasia",
-  "raciocinio": "O controle exige reanimação, vasoativo e antibiótico precoces e endoscopia. Transfundir conforme perfusão, hemoglobina, sangramento e comorbidades; alvo usual de Hb 7-8 g/dL. Balão ou stent são medidas de ponte em sangramento refratário, e plasma não é rotina para corrigir apenas INR.",
-  "id_original": "85817",
-  "adaptada": true,
-  "evidencias": "[1] Baveno VII. Renewing consensus in portal hypertension. J Hepatol. 2022;76:959-974. https://doi.org/10.1016/j.jhep.2021.12.022"
- },
- {
   "n": 158,
   "n_original": 158,
   "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
@@ -3092,24 +3022,6 @@
   "evidencias": "[1] Baveno VII. Renewing consensus in portal hypertension. J Hepatol. 2022;76:959-974. https://doi.org/10.1016/j.jhep.2021.12.022\n[18] EASL. Clinical Practice Guidelines on vascular diseases of the liver. 2025. https://pubmed.ncbi.nlm.nih.gov/41224629/\n[25] Ministério da Saúde. Esquistossomose: protocolos de tratamento. https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/esquistossomose/protocolos-de-tratamento/protocolos-de-tra tamento"
  },
  {
-  "n": 183,
-  "n_original": 183,
-  "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Paciente com trombose isolada da veia esplênica, hipertensão portal segmentar esquerda e hemorragia recorrente por varizes gástricas, após controle inicial. Qual operação descomprime especificamente o território esplênico?",
-  "alternativas": {
-   "A": "Derivação mesocava.",
-   "B": "Derivação portossistêmica intra-hepática transjugular.",
-   "C": "Gastrectomia.",
-   "D": "Esplenectomia."
-  },
-  "gabarito": "D",
-  "tema": "Derivações portossistêmicas — Cirurgia e hipertensão portal não cirrótica",
-  "raciocinio": "A esplenectomia é a operação clássica para hemorragia por varizes gástricas decorrentes de hipertensão portal esquerda. Embolização esplênica ou outras técnicas podem ser consideradas. TIPS não corrige necessariamente a hipertensão segmentar por obstrução esplênica.",
-  "id_original": "330291",
-  "adaptada": true,
-  "evidencias": "[1] Baveno VII. Renewing consensus in portal hypertension. J Hepatol. 2022;76:959-974. https://doi.org/10.1016/j.jhep.2021.12.022\n[18] EASL. Clinical Practice Guidelines on vascular diseases of the liver. 2025. https://pubmed.ncbi.nlm.nih.gov/41224629/\n[25] Ministério da Saúde. Esquistossomose: protocolos de tratamento. https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/esquistossomose/protocolos-de-tratamento/protocolos-de-tra tamento"
- },
- {
   "n": 184,
   "n_original": 184,
   "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
@@ -3215,44 +3127,6 @@
   "tema": "Ascite: diagnóstico — GASA e diagnóstico diferencial",
   "raciocinio": "GASA = albumina sérica menos albumina ascítica, idealmente da mesma coleta. ≥1,1 g/dL aponta para hipertensão portal; <1,1 sugere causas peritoneais ou outras, como carcinomatose e TB. Ascite cardíaca costuma combinar GASA alto e proteína ascítica ≥2,5 g/dL. Evitar a classificação simplista por transudato/exsudato.",
   "id_original": "158766",
-  "evidencias": "[2] AASLD. Diagnosis, Evaluation and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome. Hepatology. 2021. https://doi.org/10.1002/hep.31884"
- },
- {
-  "n": 190,
-  "n_original": 190,
-  "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Utilizando o GASA como diagnóstico diferencial da ascite, é verdadeiro afirmar:",
-  "alternativas": {
-   "A": "GASA ≥1,1 g/dL é compatível com hipertensão portal.",
-   "B": "GASA elevado é típico da síndrome nefrótica isolada.",
-   "C": "GASA elevado é típico de carcinomatose peritoneal sem hipertensão portal.",
-   "D": "GASA elevado é típico de ascite pancreática.",
-   "E": "O GASA é calculado pela diferença entre proteína total sérica e ascítica."
-  },
-  "gabarito": "A",
-  "tema": "Ascite: diagnóstico — GASA e diagnóstico diferencial",
-  "raciocinio": "GASA é albumina sérica menos albumina ascítica da mesma avaliação. Valor ≥1,1 g/dL sugere hipertensão portal; carcinomatose, TB peritoneal, pancreatite e síndrome nefrótica habitualmente apresentam gradiente baixo.",
-  "id_original": "131326",
-  "adaptada": true,
-  "evidencias": "[2] AASLD. Diagnosis, Evaluation and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome. Hepatology. 2021. https://doi.org/10.1002/hep.31884"
- },
- {
-  "n": 191,
-  "n_original": 191,
-  "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Utilizando o GASA como diagnóstico diferencial da ascite, é verdadeiro afirmar:",
-  "alternativas": {
-   "A": "GASA ≥1,1 g/dL é compatível com hipertensão portal.",
-   "B": "GASA elevado é típico da síndrome nefrótica isolada.",
-   "C": "GASA elevado é típico de carcinomatose peritoneal sem hipertensão portal.",
-   "D": "GASA elevado é típico de ascite pancreática.",
-   "E": "O GASA é calculado pela diferença entre proteína total sérica e ascítica."
-  },
-  "gabarito": "A",
-  "tema": "Ascite: diagnóstico — GASA e diagnóstico diferencial",
-  "raciocinio": "GASA é albumina sérica menos albumina ascítica da mesma avaliação. Valor ≥1,1 g/dL sugere hipertensão portal; carcinomatose, TB peritoneal, pancreatite e síndrome nefrótica habitualmente apresentam gradiente baixo.",
-  "id_original": "110612",
-  "adaptada": true,
   "evidencias": "[2] AASLD. Diagnosis, Evaluation and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome. Hepatology. 2021. https://doi.org/10.1002/hep.31884"
  },
  {
@@ -3667,24 +3541,6 @@
   "tema": "Ascite: diagnóstico — GASA e diagnóstico diferencial",
   "raciocinio": "GASA ≥1,1 g/dL sugere hipertensão portal, sendo cirrose uma causa típica. Carcinomatose, tuberculose peritoneal e outras doenças peritoneais habitualmente cursam com gradiente baixo.",
   "id_original": "257725",
-  "adaptada": true,
-  "evidencias": "[2] AASLD. Diagnosis, Evaluation and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome. Hepatology. 2021. https://doi.org/10.1002/hep.31884"
- },
- {
-  "n": 216,
-  "n_original": 216,
-  "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Qual o valor do gradiente albumina soro-ascite (GASA) indica a etiologia da ascite como hipertensão portal?",
-  "alternativas": {
-   "A": "> 1",
-   "B": "≥ 1,1 g/dL",
-   "C": "< 1",
-   "D": "< 1,1"
-  },
-  "gabarito": "B",
-  "tema": "Ascite: diagnóstico — GASA e diagnóstico diferencial",
-  "raciocinio": "O limiar inclusivo de GASA ≥1,1 g/dL indica hipertensão portal; valores inferiores sugerem outras etiologias.",
-  "id_original": "249498",
   "adaptada": true,
   "evidencias": "[2] AASLD. Diagnosis, Evaluation and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome. Hepatology. 2021. https://doi.org/10.1002/hep.31884"
  },
@@ -5979,24 +5835,6 @@
   "evidencias": "[3] ADQI-ICA. Acute kidney injury in patients with cirrhosis: joint multidisciplinary consensus. J Hepatol. 2024. https://doi.org/10.1016/j.jhep.2024.03.031"
  },
  {
-  "n": 348,
-  "n_original": 348,
-  "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Segundo o consenso ADQI-ICA 2024, qual alternativa NÃO é requisito obrigatório para diagnóstico da SHR-LRA?",
-  "alternativas": {
-   "A": "Cirrose associada a ascite.",
-   "B": "Lesão renal aguda segundo critério de creatinina e/ou débito urinário.",
-   "C": "Ausência de melhora após ressuscitação adequada em até 24 horas, quando indicada.",
-   "D": "Creatinina absoluta superior a 1,5 mg/dL e albumina obrigatória por 48 horas."
-  },
-  "gabarito": "D",
-  "tema": "Síndrome hepatorrenal e lesão renal aguda — LRA e síndrome hepatorrenal: critérios atuais",
-  "raciocinio": "A definição atual dispensa limiar fixo de creatinina e prova sistemática de albumina por 48 horas. Exige cirrose com ascite, LRA, resposta renal insatisfatória após ressuscitação adequada quando indicada e ausência de forte evidência de outra causa primária.",
-  "id_original": "132280",
-  "adaptada": true,
-  "evidencias": "[3] ADQI-ICA. Acute kidney injury in patients with cirrhosis: joint multidisciplinary consensus. J Hepatol. 2024. https://doi.org/10.1016/j.jhep.2024.03.031"
- },
- {
   "n": 349,
   "n_original": 349,
   "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
@@ -6496,24 +6334,6 @@
   "id_original": "203302",
   "adaptada": true,
   "evidencias": "[6] EASL. Clinical Practice Guidelines on liver transplantation. J Hepatol. 2024;81:1040-1086. https://doi.org/10.1016/j.jhep.2024.07.032\n[12] AASLD-IDSA. HCV Guidance: Recommendations for Testing, Managing, and Treating Hepatitis C. https://www.hcvguidelines.org/"
- },
- {
-  "n": 378,
-  "n_original": 378,
-  "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Na avaliação para transplante hepático, qual situação constitui contraindicação importante enquanto não resolvida?",
-  "alternativas": {
-   "A": "Infecção sistêmica ativa não controlada.",
-   "B": "HIV controlado com tratamento adequado.",
-   "C": "Trombose portal tratável em centro experiente.",
-   "D": "Hepatite C tratável com antivirais."
-  },
-  "gabarito": "A",
-  "tema": "Transplante hepático — Indicações, seleção e contraindicações",
-  "raciocinio": "Infecção ativa não controlada é geralmente impeditiva temporária. HIV controlado, HCV e trombose portal não são contraindicações absolutas universais; avaliação de centro transplantador é fundamental.",
-  "id_original": "154458",
-  "adaptada": true,
-  "evidencias": "[6] EASL. Clinical Practice Guidelines on liver transplantation. J Hepatol. 2024;81:1040-1086. https://doi.org/10.1016/j.jhep.2024.07.032"
  },
  {
   "n": 379,
@@ -8135,23 +7955,6 @@
   "evidencias": "[17] EASL. Clinical Practice Guidelines on haemochromatosis. J Hepatol. 2022. https://easl.eu/wp-content/uploads/2022/06/PIIS01688278220021121.pdf"
  },
  {
-  "n": 474,
-  "n_original": 474,
-  "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Paciente com diagnóstico de hemocromatose será avaliado por método de imagem. O melhor método de avaliação é a",
-  "alternativas": {
-   "A": "tomografia computadorizada.",
-   "B": "elastografia.",
-   "C": "ressonância nuclear magnética.",
-   "D": "ultrassonografia."
-  },
-  "gabarito": "C",
-  "tema": "Hemocromatose — Sobrecarga de ferro e hemocromatose",
-  "raciocinio": "Suspeitar por saturação de transferrina e ferritina elevadas; confirmar etiologia com HFE e exames conforme contexto. Ferritina isolada pode refletir inflamação; RM quantifica sobrecarga hepática. Flebotomia é padrão na hemocromatose apropriada. Investigar familiares e manter rastreio de CHC se fibrose avançada/cirrose conforme diretriz.",
-  "id_original": "321553",
-  "evidencias": "[17] EASL. Clinical Practice Guidelines on haemochromatosis. J Hepatol. 2022. https://easl.eu/wp-content/uploads/2022/06/PIIS01688278220021121.pdf"
- },
- {
   "n": 475,
   "n_original": 475,
   "pdf_origem": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
@@ -8755,22 +8558,6 @@
   "id_original": "281285"
  },
  {
-  "n": 510,
-  "n_original": 10,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "São fatores estimulantes da secreção ácida gástrica:",
-  "alternativas": {
-   "A": "Gastrina, histamina e acetilcolina.",
-   "B": "Gastrina, bradicinina e acetilcolina.",
-   "C": "Somatostatina, histamina e acetilcolina.",
-   "D": "Somatostatina, bradicinina e adrenalina."
-  },
-  "gabarito": "A",
-  "tema": "Anatomia e fisiologia esofagogástrica — Hormônios, células e secreção gástrica",
-  "raciocinio": "Gastrina, acetilcolina e histamina estimulam as células parietais, direta ou indiretamente, aumentando secreção de HCl.",
-  "id_original": "249507"
- },
- {
   "n": 511,
   "n_original": 11,
   "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
@@ -8854,23 +8641,6 @@
   "id_original": "86622"
  },
  {
-  "n": 516,
-  "n_original": 16,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Durante antrectomia, qual estrutura nervosa corre junto à pequena curvatura e fornece ramos terminais ao antro, auxiliando na orientação anatômica?",
-  "alternativas": {
-   "A": "Nervo frênico.",
-   "B": "Nervo de Latarjet.",
-   "C": "Nervo esplâncnico maior.",
-   "D": "Nervo recorrente."
-  },
-  "gabarito": "B",
-  "tema": "Anatomia e fisiologia esofagogástrica — Inervação vagal e anatomia do hiato",
-  "raciocinio": "O nervo de Latarjet acompanha a pequena curvatura e emite a chamada pata de ganso para o antro; é uma referência anatômica, mas a extensão da ressecção depende da indicação e vascularização.",
-  "id_original": "47634",
-  "adaptada": true
- },
- {
   "n": 517,
   "n_original": 17,
   "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
@@ -8901,23 +8671,6 @@
   "tema": "Anatomia e fisiologia esofagogástrica — Vascularização arterial gástrica",
   "raciocinio": "O tronco celíaco origina habitualmente gástrica esquerda, esplênica e hepática comum. A gastroduodenal nasce geralmente da hepática comum e dá origem à gastro-omental direita; a gastro-omental esquerda nasce da esplênica. Variantes anatômicas são frequentes.",
   "id_original": "161262"
- },
- {
-  "n": 519,
-  "n_original": 19,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "A artéria gastroduodenal é, comumente, ramo direto da artéria:",
-  "alternativas": {
-   "A": "pancreatoduodenal anterossuperior.",
-   "B": "hepática.",
-   "C": "esplênica.",
-   "D": "gástrica esquerda.",
-   "E": "aorta."
-  },
-  "gabarito": "B",
-  "tema": "Anatomia e fisiologia esofagogástrica — Vascularização arterial gástrica",
-  "raciocinio": "Artéria gastroduodenal é habitualmente ramo da hepática comum (não da hepática própria).",
-  "id_original": "35004"
  },
  {
   "n": 520,
@@ -9131,60 +8884,6 @@
   "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[2] Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024. https://gut.bmj.com/content/73/2/361"
  },
  {
-  "n": 533,
-  "n_original": 33,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Na investigação de suspeita de DRGE não comprovada, sem evidência endoscópica conclusiva, qual exame permite documentar objetivamente a exposição ao refluxo?",
-  "alternativas": {
-   "A": "Manometria esofágica isolada.",
-   "B": "Radiografia simples de tórax.",
-   "C": "Esofagograma contrastado isolado.",
-   "D": "Monitorização ambulatorial de refluxo (pHmetria ou pH-impedanciometria), fora da supressão ácida."
-  },
-  "gabarito": "D",
-  "tema": "Doença do refluxo gastroesofágico — Exames funcionais e monitorização do refluxo",
-  "raciocinio": "A monitorização quantifica exposição ácida e, na impedanciometria, episódios ácidos e não ácidos. A escolha depende do contexto: DRGE não comprovada é estudada fora do IBP; casos comprovados e refratários podem ser avaliados em uso de IBP.",
-  "id_original": "152663",
-  "adaptada": true,
-  "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[2] Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024. https://gut.bmj.com/content/73/2/361"
- },
- {
-  "n": 534,
-  "n_original": 34,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Na investigação de suspeita de DRGE não comprovada, sem evidência endoscópica conclusiva, qual exame permite documentar objetivamente a exposição ao refluxo?",
-  "alternativas": {
-   "A": "Manometria esofágica isolada.",
-   "B": "Radiografia simples de tórax.",
-   "C": "Esofagograma contrastado isolado.",
-   "D": "Monitorização ambulatorial de refluxo (pHmetria ou pH-impedanciometria), fora da supressão ácida."
-  },
-  "gabarito": "D",
-  "tema": "Doença do refluxo gastroesofágico — Exames funcionais e monitorização do refluxo",
-  "raciocinio": "A monitorização quantifica exposição ácida e, na impedanciometria, episódios ácidos e não ácidos. A escolha depende do contexto: DRGE não comprovada é estudada fora do IBP; casos comprovados e refratários podem ser avaliados em uso de IBP.",
-  "id_original": "131387",
-  "adaptada": true,
-  "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[2] Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024. https://gut.bmj.com/content/73/2/361"
- },
- {
-  "n": 535,
-  "n_original": 35,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Na investigação de suspeita de DRGE não comprovada, sem evidência endoscópica conclusiva, qual exame permite documentar objetivamente a exposição ao refluxo?",
-  "alternativas": {
-   "A": "Manometria esofágica isolada.",
-   "B": "Radiografia simples de tórax.",
-   "C": "Esofagograma contrastado isolado.",
-   "D": "Monitorização ambulatorial de refluxo (pHmetria ou pH-impedanciometria), fora da supressão ácida."
-  },
-  "gabarito": "D",
-  "tema": "Doença do refluxo gastroesofágico — Exames funcionais e monitorização do refluxo",
-  "raciocinio": "A monitorização quantifica exposição ácida e, na impedanciometria, episódios ácidos e não ácidos. A escolha depende do contexto: DRGE não comprovada é estudada fora do IBP; casos comprovados e refratários podem ser avaliados em uso de IBP.",
-  "id_original": "110622",
-  "adaptada": true,
-  "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[2] Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024. https://gut.bmj.com/content/73/2/361"
- },
- {
   "n": 536,
   "n_original": 36,
   "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
@@ -9222,24 +8921,6 @@
   "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[2] Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024. https://gut.bmj.com/content/73/2/361"
  },
  {
-  "n": 539,
-  "n_original": 39,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Na investigação de suspeita de DRGE não comprovada, sem evidência endoscópica conclusiva, qual exame permite documentar objetivamente a exposição ao refluxo?",
-  "alternativas": {
-   "A": "Manometria esofágica isolada.",
-   "B": "Radiografia simples de tórax.",
-   "C": "Esofagograma contrastado isolado.",
-   "D": "Monitorização ambulatorial de refluxo (pHmetria ou pH-impedanciometria), fora da supressão ácida."
-  },
-  "gabarito": "D",
-  "tema": "Doença do refluxo gastroesofágico — Exames funcionais e monitorização do refluxo",
-  "raciocinio": "A monitorização quantifica exposição ácida e, na impedanciometria, episódios ácidos e não ácidos. A escolha depende do contexto: DRGE não comprovada é estudada fora do IBP; casos comprovados e refratários podem ser avaliados em uso de IBP.",
-  "id_original": "305278",
-  "adaptada": true,
-  "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[2] Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024. https://gut.bmj.com/content/73/2/361"
- },
- {
   "n": 540,
   "n_original": 40,
   "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
@@ -9269,42 +8950,6 @@
   "tema": "Doença do refluxo gastroesofágico — Exames funcionais e monitorização do refluxo",
   "raciocinio": "Na DRGE não comprovada, monitorização de refluxo fora do IBP documenta exposição ácida; AET >6% é evidência conclusiva no exame apropriado, <4% é fisiológico e 4-6% exige dados complementares. Endoscopia LA B-D, Barrett confirmado ou estenose péptica também podem demonstrar DRGE; manometria não confirma refluxo.",
   "id_original": "368186",
-  "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[2] Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024. https://gut.bmj.com/content/73/2/361"
- },
- {
-  "n": 542,
-  "n_original": 42,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Na investigação de suspeita de DRGE não comprovada, sem evidência endoscópica conclusiva, qual exame permite documentar objetivamente a exposição ao refluxo?",
-  "alternativas": {
-   "A": "Manometria esofágica isolada.",
-   "B": "Radiografia simples de tórax.",
-   "C": "Esofagograma contrastado isolado.",
-   "D": "Monitorização ambulatorial de refluxo (pHmetria ou pH-impedanciometria), fora da supressão ácida."
-  },
-  "gabarito": "D",
-  "tema": "Doença do refluxo gastroesofágico — Exames funcionais e monitorização do refluxo",
-  "raciocinio": "A monitorização quantifica exposição ácida e, na impedanciometria, episódios ácidos e não ácidos. A escolha depende do contexto: DRGE não comprovada é estudada fora do IBP; casos comprovados e refratários podem ser avaliados em uso de IBP.",
-  "id_original": "102725",
-  "adaptada": true,
-  "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[2] Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024. https://gut.bmj.com/content/73/2/361"
- },
- {
-  "n": 543,
-  "n_original": 43,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Na investigação de suspeita de DRGE não comprovada, sem evidência endoscópica conclusiva, qual exame permite documentar objetivamente a exposição ao refluxo?",
-  "alternativas": {
-   "A": "Manometria esofágica isolada.",
-   "B": "Radiografia simples de tórax.",
-   "C": "Esofagograma contrastado isolado.",
-   "D": "Monitorização ambulatorial de refluxo (pHmetria ou pH-impedanciometria), fora da supressão ácida."
-  },
-  "gabarito": "D",
-  "tema": "Doença do refluxo gastroesofágico — Exames funcionais e monitorização do refluxo",
-  "raciocinio": "A monitorização quantifica exposição ácida e, na impedanciometria, episódios ácidos e não ácidos. A escolha depende do contexto: DRGE não comprovada é estudada fora do IBP; casos comprovados e refratários podem ser avaliados em uso de IBP.",
-  "id_original": "185156",
-  "adaptada": true,
   "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[2] Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024. https://gut.bmj.com/content/73/2/361"
  },
  {
@@ -9393,24 +9038,6 @@
   "tema": "Doença do refluxo gastroesofágico — Manifestações extraesofágicas e investigação",
   "raciocinio": "Quando sintomas típicos acompanham manifestações extraesofágicas, teste limitado de IBP duas vezes ao dia pode ser apropriado. Se isoladas, priorizar investigação e documentação objetiva de refluxo.",
   "id_original": "27155",
-  "adaptada": true,
-  "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[2] Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024. https://gut.bmj.com/content/73/2/361"
- },
- {
-  "n": 549,
-  "n_original": 49,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Adulto apresenta tosse crônica e rouquidão associadas a pirose e regurgitação típicas, sem sinais de alarme. Após avaliar outras causas, qual estratégia clínica pode ser considerada inicialmente?",
-  "alternativas": {
-   "A": "Bloqueador H2 com procinético obrigatório.",
-   "B": "IBP em dose dupla por tempo indefinido, sem reavaliar.",
-   "C": "Teste de IBP duas vezes ao dia por 8-12 semanas, antes das refeições, com reavaliação.",
-   "D": "Fundoplicatura sem exame."
-  },
-  "gabarito": "C",
-  "tema": "Doença do refluxo gastroesofágico — Manifestações extraesofágicas e investigação",
-  "raciocinio": "Quando sintomas típicos acompanham manifestações extraesofágicas, teste limitado de IBP duas vezes ao dia pode ser apropriado. Se isoladas, priorizar investigação e documentação objetiva de refluxo.",
-  "id_original": "8945",
   "adaptada": true,
   "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[2] Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024. https://gut.bmj.com/content/73/2/361"
  },
@@ -10547,24 +10174,6 @@
   "evidencias": "[3] SAGES. Multi-society consensus conference and guideline on the treatment of gastroesophageal reflux disease. 2023. https://www.sages.org/publications/guidelines/multi-society-consensus-conference-and-guideline-on-the-treatment-of-g erd/\n[4] SAGES. Guidelines for the Surgical Treatment of Hiatal Hernias. 2024. https://www.sages.org/publications/guidelines/guidelines-for-the-surgical-treatment-of-hiatal-hernias/"
  },
  {
-  "n": 615,
-  "n_original": 115,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Paciente com DRGE comprovada, hipomotilidade esofágica e disfagia preexistente será submetido a cirurgia antirrefluxo. Qual opção pode ser preferida para reduzir o risco de disfagia pós-operatória, após avaliação manométrica completa?",
-  "alternativas": {
-   "A": "Fundoplicatura total.",
-   "B": "Esofagogastrectomia.",
-   "C": "Fundoplicatura parcial.",
-   "D": "Gastrectomia parcial a BII."
-  },
-  "gabarito": "C",
-  "tema": "Cirurgia antirrefluxo e hérnias hiatais — Fundoplicaturas e escolha da técnica",
-  "raciocinio": "Fundoplicatura parcial pode reduzir disfagia pós-operatória. A escolha não deve se basear apenas em percentagem de peristalse ou pressão convencional; considerar contratilidade, anatomia e preferência.",
-  "id_original": "127320",
-  "adaptada": true,
-  "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[3] SAGES. Multi-society consensus conference and guideline on the treatment of gastroesophageal reflux disease. 2023. https://www.sages.org/publications/guidelines/multi-society-consensus-conference-and-guideline-on-the-treatment-of-g erd/\n[7] Yadlapati R et al. Chicago Classification version 4.0. Neurogastroenterol Motil, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/"
- },
- {
   "n": 616,
   "n_original": 116,
   "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
@@ -10932,24 +10541,6 @@
   "id_original": "353793",
   "adaptada": true,
   "evidencias": "[5] Shaheen NJ et al. Diagnosis and Management of Barrett’s Esophagus: An Updated ACG Guideline. AJG, 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/\n[27] AGA Guideline for Surveillance of Barrett’s Esophagus. 2025. https://www.guidelinecentral.com/guideline/4968948/"
- },
- {
-  "n": 638,
-  "n_original": 138,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Qual cenário é uma indicação possível de tratamento cirúrgico da DRGE após avaliação objetiva e manometria?",
-  "alternativas": {
-   "A": "DRGE comprovada com regurgitação persistente relevante apesar de tratamento otimizado e preferência informada.",
-   "B": "Pigarro isolado sem investigação.",
-   "C": "Pirose ocasional sem tentativa de tratamento.",
-   "D": "Barrett sem displasia apenas para prevenir câncer."
-  },
-  "gabarito": "A",
-  "tema": "Cirurgia antirrefluxo e hérnias hiatais — Indicações e preparo da cirurgia antirrefluxo",
-  "raciocinio": "Cirurgia pode ser considerada na DRGE objetiva, particularmente com regurgitação refratária, esofagite grave, hérnia grande ou desejo informado de evitar tratamento prolongado. Barrett não é indicação isolada antineoplásica.",
-  "id_original": "354750",
-  "adaptada": true,
-  "evidencias": "[1] Katz PO et al. ACG Clinical Guideline: Diagnosis and Management of Gastroesophageal Reflux Disease. AJG, 2022. https://pubmed.ncbi.nlm.nih.gov/34807007/\n[3] SAGES. Multi-society consensus conference and guideline on the treatment of gastroesophageal reflux disease. 2023. https://www.sages.org/publications/guidelines/multi-society-consensus-conference-and-guideline-on-the-treatment-of-g erd/"
  },
  {
   "n": 639,
@@ -11717,23 +11308,6 @@
   "evidencias": "[6] Vaezi MF et al. ACG Clinical Guidelines: Diagnosis and Management of Achalasia. AJG, 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/\n[7] Yadlapati R et al. Chicago Classification version 4.0. Neurogastroenterol Motil, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/\n[8] Chicago Classification v4.0 and Chagas disease esophagopathy (achalasia). ABCD, 2021. https://pubmed.ncbi.nlm.nih.gov/35107486/"
  },
  {
-  "n": 683,
-  "n_original": 183,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "A Acalasia é um distúrbio da motilidade primária do esôfago que se caracteriza por falha no relaxamento do esfíncter:",
-  "alternativas": {
-   "A": "superior do esôfago nas deglutições e ausência de peristalse no corpo esofágico.",
-   "B": "inferior do esôfago nas deglutições e presença de peristalse no corpo esofágico.",
-   "C": "inferior do esôfago nas deglutições e ausência de peristalse no corpo esofágico.",
-   "D": "superior do esôfago nas deglutições e presença de peristalse no corpo esofágico."
-  },
-  "gabarito": "C",
-  "tema": "Acalásia e megaesôfago chagásico — Diagnóstico da acalásia e pseudoacalásia",
-  "raciocinio": "Acalásia combina relaxamento inadequado da junção esofagogástrica e ausência de peristalse normal. Manometria de alta resolução (Chicago v4.0) é padrão para confirmação; EDA exclui obstrução e neoplasia, esofagograma temporizado e FLIP complementam. Idade avançada, emagrecimento rápido e início recente sugerem pseudoacalásia.",
-  "id_original": "111828",
-  "evidencias": "[6] Vaezi MF et al. ACG Clinical Guidelines: Diagnosis and Management of Achalasia. AJG, 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/\n[7] Yadlapati R et al. Chicago Classification version 4.0. Neurogastroenterol Motil, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/\n[8] Chicago Classification v4.0 and Chagas disease esophagopathy (achalasia). ABCD, 2021. https://pubmed.ncbi.nlm.nih.gov/35107486/"
- },
- {
   "n": 684,
   "n_original": 184,
   "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
@@ -11784,24 +11358,6 @@
   "raciocinio": "Acalásia combina relaxamento inadequado da junção esofagogástrica e ausência de peristalse normal. Manometria de alta resolução (Chicago v4.0) é padrão para confirmação; EDA exclui obstrução e neoplasia, esofagograma temporizado e FLIP complementam. Idade avançada, emagrecimento rápido e início recente sugerem pseudoacalásia.",
   "id_original": "24318",
   "evidencias": "[6] Vaezi MF et al. ACG Clinical Guidelines: Diagnosis and Management of Achalasia. AJG, 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/\n[7] Yadlapati R et al. Chicago Classification version 4.0. Neurogastroenterol Motil, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/\n[8] Chicago Classification v4.0 and Chagas disease esophagopathy (achalasia). ABCD, 2021. https://pubmed.ncbi.nlm.nih.gov/35107486/"
- },
- {
-  "n": 687,
-  "n_original": 187,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Na acalásia, qual dos achados abaixo NÃO integra o padrão manométrico diagnóstico da classificação de Chicago v4.0?",
-  "alternativas": {
-   "A": "Relaxamento inadequado da junção esofagogástrica (IRP elevado no protocolo apropriado).",
-   "B": "Peristalse normal e eficaz em todas as deglutições.",
-   "C": "Ausência de peristalse normal.",
-   "D": "Possibilidade de pressurização panesofágica ou contrações prematuras, conforme subtipo."
-  },
-  "gabarito": "B",
-  "tema": "Acalásia e megaesôfago chagásico — Diagnóstico da acalásia e pseudoacalásia",
-  "raciocinio": "A pressão basal isolada do EEI não define acalásia. A interpretação integra IRP, ausência de peristalse normal e subtipo: I sem pressurização, II com pressurização panesofágica e III com contrações prematuras, conforme critérios.",
-  "id_original": "9027",
-  "adaptada": true,
-  "evidencias": "[6] Vaezi MF et al. ACG Clinical Guidelines: Diagnosis and Management of Achalasia. AJG, 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/\n[7] Yadlapati R et al. Chicago Classification version 4.0. Neurogastroenterol Motil, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/"
  },
  {
   "n": 688,
@@ -11899,24 +11455,6 @@
   "raciocinio": "Na doença de Chagas crônica, pesquisa parasitológica direta costuma ter baixa sensibilidade; confirmação usualmente exige dois testes sorológicos de princípios distintos.",
   "id_original": "135015",
   "evidencias": "[6] Vaezi MF et al. ACG Clinical Guidelines: Diagnosis and Management of Achalasia. AJG, 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/\n[7] Yadlapati R et al. Chicago Classification version 4.0. Neurogastroenterol Motil, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/\n[8] Chicago Classification v4.0 and Chagas disease esophagopathy (achalasia). ABCD, 2021. https://pubmed.ncbi.nlm.nih.gov/35107486/"
- },
- {
-  "n": 694,
-  "n_original": 194,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Na acalásia, qual dos achados abaixo NÃO integra o padrão manométrico diagnóstico da classificação de Chicago v4.0?",
-  "alternativas": {
-   "A": "Relaxamento inadequado da junção esofagogástrica (IRP elevado no protocolo apropriado).",
-   "B": "Peristalse normal e eficaz em todas as deglutições.",
-   "C": "Ausência de peristalse normal.",
-   "D": "Possibilidade de pressurização panesofágica ou contrações prematuras, conforme subtipo."
-  },
-  "gabarito": "B",
-  "tema": "Acalásia e megaesôfago chagásico — Diagnóstico da acalásia e pseudoacalásia",
-  "raciocinio": "A pressão basal isolada do EEI não define acalásia. A interpretação integra IRP, ausência de peristalse normal e subtipo: I sem pressurização, II com pressurização panesofágica e III com contrações prematuras, conforme critérios.",
-  "id_original": "206152",
-  "adaptada": true,
-  "evidencias": "[6] Vaezi MF et al. ACG Clinical Guidelines: Diagnosis and Management of Achalasia. AJG, 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/\n[7] Yadlapati R et al. Chicago Classification version 4.0. Neurogastroenterol Motil, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/"
  },
  {
   "n": 695,
@@ -12977,23 +12515,6 @@
   "tema": "Divertículos esofágicos — Divertículo de Zenker",
   "raciocinio": "O Zenker é um falso divertículo de pulsão posterior na deiscência de Killian, entre fibras tireofaríngeas e cricofaríngeas. Causa disfagia, regurgitação de alimentos não digeridos, halitose e broncoaspiração. Esofagograma é útil. Tratamento sintomático inclui septotomia endoscópica ou cirurgia com miotomia cricofaríngea.",
   "id_original": "103806",
-  "evidencias": "[9] ESGE. Endoscopic management of gastrointestinal motility disorders - part 2. Endoscopy, 2020. https://www.esge.com/endoscopic-management-of-gastrointestinal-motility-disorders-part-2-esge-guideline"
- },
- {
-  "n": 757,
-  "n_original": 257,
-  "pdf_origem": "Questoes_MED_CIR_02_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Divertículos são formações saculares em fundo cego que podem estar localizados em várias partes do corpo humano. Os divertículos de Zenker localizam-se no:",
-  "alternativas": {
-   "A": "esôfago superior.",
-   "B": "intestino grosso.",
-   "C": "intestino delgado.",
-   "D": "esôfago inferior."
-  },
-  "gabarito": "A",
-  "tema": "Divertículos esofágicos — Divertículo de Zenker",
-  "raciocinio": "Zenker localiza-se na transição faringoesofágica posterior, através da área de fraqueza entre tireofaríngeo e cricofaríngeo.",
-  "id_original": "111839",
   "evidencias": "[9] ESGE. Endoscopic management of gastrointestinal motility disorders - part 2. Endoscopy, 2020. https://www.esge.com/endoscopic-management-of-gastrointestinal-motility-disorders-part-2-esge-guideline"
  },
  {
@@ -17877,24 +17398,6 @@
   "evidencias": "[1] Laine L et al. ACG clinical guideline: upper gastrointestinal and ulcer bleeding. AJG, 2021. https://pubmed.ncbi.nlm.nih.gov/33929377/\n[2] Gralnek IM et al. ESGE guideline: endoscopic diagnosis and management of peptic ulcer bleeding, update 2026. Endoscopy, 2026;58:899-924. https://pubmed.ncbi.nlm.nih.gov/42127996/\n[4] de Franchis R et al. Baveno VII: renewing consensus in portal hypertension. J Hepatol, 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
  },
  {
-  "n": 1040,
-  "n_original": 40,
-  "pdf_origem": "Questoes_MED_CIR_03_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Qual situação representa maior risco de evolução desfavorável na HDA aguda?",
-  "alternativas": {
-   "A": "Choque, sangramento persistente e comorbidades relevantes.",
-   "B": "Ausência de sangramento ativo e base ulcerosa limpa.",
-   "C": "GBS 0 em avaliação apropriada.",
-   "D": "Paciente estável sem anemia ou sinais de alarme."
-  },
-  "gabarito": "A",
-  "tema": "Hemorragia digestiva: abordagem inicial — Estratificação do risco e momento da EDA",
-  "raciocinio": "Risco depende da fisiologia, comorbidades e estigmas endoscópicos. Rockall/GBS são ferramentas auxiliares, não substitutos de julgamento clínico.",
-  "id_original": "175392",
-  "adaptada": true,
-  "evidencias": "[1] Laine L et al. ACG clinical guideline: upper gastrointestinal and ulcer bleeding. AJG, 2021. https://pubmed.ncbi.nlm.nih.gov/33929377/\n[2] Gralnek IM et al. ESGE guideline: endoscopic diagnosis and management of peptic ulcer bleeding, update 2026. Endoscopy, 2026;58:899-924. https://pubmed.ncbi.nlm.nih.gov/42127996/"
- },
- {
   "n": 1041,
   "n_original": 41,
   "pdf_origem": "Questoes_MED_CIR_03_Corrigidas_e_Comentadas.pdf",
@@ -18914,24 +18417,6 @@
   "evidencias": "[1] Laine L et al. ACG clinical guideline: upper gastrointestinal and ulcer bleeding. AJG, 2021. https://pubmed.ncbi.nlm.nih.gov/33929377/\n[2] Gralnek IM et al. ESGE guideline: endoscopic diagnosis and management of peptic ulcer bleeding, update 2026. Endoscopy, 2026;58:899-924. https://pubmed.ncbi.nlm.nih.gov/42127996/\n[24] Tarasconi A et al. Perforated and bleeding peptic ulcer: WSES guidelines. World J Emerg Surg, 2020. https://link.springer.com/article/10.1186/s13017-019-0283-9"
  },
  {
-  "n": 1098,
-  "n_original": 98,
-  "pdf_origem": "Questoes_MED_CIR_03_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Qual situação pode indicar cirurgia de resgate na hemorragia digestiva alta não varicosa?",
-  "alternativas": {
-   "A": "Sangramento grave persistente após hemostasia endoscópica, com embolização malsucedida ou indisponível.",
-   "B": "Úlcera Forrest III estável.",
-   "C": "Episódio isolado de melena sem ressangramento.",
-   "D": "Úlcera maior que 2 cm em todo paciente, sem considerar controle hemostático."
-  },
-  "gabarito": "A",
-  "tema": "Hemorragia digestiva alta não varicosa — Hemostasia endoscópica, IBP e resgate",
-  "raciocinio": "Após falha endoscópica, considerar embolização transarterial; cirurgia se indisponível, malsucedida ou se condição clínica exigir controle operatório imediato.",
-  "id_original": "339791",
-  "adaptada": true,
-  "evidencias": "[1] Laine L et al. ACG clinical guideline: upper gastrointestinal and ulcer bleeding. AJG, 2021. https://pubmed.ncbi.nlm.nih.gov/33929377/\n[2] Gralnek IM et al. ESGE guideline: endoscopic diagnosis and management of peptic ulcer bleeding, update 2026. Endoscopy, 2026;58:899-924. https://pubmed.ncbi.nlm.nih.gov/42127996/\n[24] Tarasconi A et al. Perforated and bleeding peptic ulcer: WSES guidelines. World J Emerg Surg, 2020. https://link.springer.com/article/10.1186/s13017-019-0283-9"
- },
- {
   "n": 1099,
   "n_original": 99,
   "pdf_origem": "Questoes_MED_CIR_03_Corrigidas_e_Comentadas.pdf",
@@ -19345,24 +18830,6 @@
   "evidencias": "[4] de Franchis R et al. Baveno VII: renewing consensus in portal hypertension. J Hepatol, 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/\n[5] Gralnek IM et al. ESGE guideline: esophagogastric variceal hemorrhage. Endoscopy, 2022. https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1939-4887.pdf"
  },
  {
-  "n": 1122,
-  "n_original": 122,
-  "pdf_origem": "Questoes_MED_CIR_03_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Homem de 48 anos chega ao pronto-socorro inconsciente, com hemorragia digestiva alta. Mantém pressão arterial normal e taquicardia (110 batimentos por minuto). Detectada presença de ascite e esplenomegalia. Além da reposição volêmica, as duas classes de medicamentos que devem ser utilizados são:",
-  "alternativas": {
-   "A": "Inibidor de bomba de prótons e betabloqueador não seletivo.",
-   "B": "Vasoconstritor esplâncnico e antibiótico.",
-   "C": "Betabloqueador não seletivo e antibiótico.",
-   "D": "Inibidor de bomba de prótons e vasoconstritor sistêmico.",
-   "E": "Vasoconstritor sistêmico e betabloqueador não seletivo."
-  },
-  "gabarito": "B",
-  "tema": "Hemorragia varicosa e hipertensão portal — Manejo da hemorragia varicosa aguda",
-  "raciocinio": "Na cirrose com suspeita de sangramento varicoso, vasoativo e antibiótico são iniciados desde admissão, paralelamente à ressuscitação e proteção da via aérea quando indicada. EDA em até 12 h após ressuscitação.",
-  "id_original": "110625",
-  "evidencias": "[4] de Franchis R et al. Baveno VII: renewing consensus in portal hypertension. J Hepatol, 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/\n[5] Gralnek IM et al. ESGE guideline: esophagogastric variceal hemorrhage. Endoscopy, 2022. https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1939-4887.pdf"
- },
- {
   "n": 1123,
   "n_original": 123,
   "pdf_origem": "Questoes_MED_CIR_03_Corrigidas_e_Comentadas.pdf",
@@ -19650,24 +19117,6 @@
   "evidencias": "[4] de Franchis R et al. Baveno VII: renewing consensus in portal hypertension. J Hepatol, 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/\n[5] Gralnek IM et al. ESGE guideline: esophagogastric variceal hemorrhage. Endoscopy, 2022. https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1939-4887.pdf"
  },
  {
-  "n": 1139,
-  "n_original": 139,
-  "pdf_origem": "Questoes_MED_CIR_03_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Pedro, 60 anos, é internado por hemorragia digestiva alta aguda por varizes esofageanas. Na terapêutica, o fármaco mais indicado é:",
-  "alternativas": {
-   "A": "Octreotide",
-   "B": "Vasopressina",
-   "C": "Propranolol",
-   "D": "Glucagon",
-   "E": "Bloqueador de canais de cálcio"
-  },
-  "gabarito": "A",
-  "tema": "Hemorragia varicosa e hipertensão portal — Manejo da hemorragia varicosa aguda",
-  "raciocinio": "Terlipressina, somatostatina ou octreotídeo reduzem fluxo esplâncnico e pressão portal; iniciar na suspeita de HDA varicosa e manter 2-5 dias, com hemostasia endoscópica e antibiótico quando cirrose.",
-  "id_original": "48262",
-  "evidencias": "[4] de Franchis R et al. Baveno VII: renewing consensus in portal hypertension. J Hepatol, 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/\n[5] Gralnek IM et al. ESGE guideline: esophagogastric variceal hemorrhage. Endoscopy, 2022. https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1939-4887.pdf"
- },
- {
   "n": 1140,
   "n_original": 140,
   "pdf_origem": "Questoes_MED_CIR_03_Corrigidas_e_Comentadas.pdf",
@@ -19881,24 +19330,6 @@
   "tema": "Hemorragia varicosa e hipertensão portal — Tamponamento, TIPS e profilaxia",
   "raciocinio": "Balão de tamponamento apresenta riscos de aspiração, necrose e perfuração; utilizar por período breve, em ambiente monitorado, de acordo com dispositivo/protocolo. Stent esofágico pode ser opção de ponte quando disponível.",
   "id_original": "134770",
-  "adaptada": true,
-  "evidencias": "[4] de Franchis R et al. Baveno VII: renewing consensus in portal hypertension. J Hepatol, 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/\n[5] Gralnek IM et al. ESGE guideline: esophagogastric variceal hemorrhage. Endoscopy, 2022. https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1939-4887.pdf"
- },
- {
-  "n": 1152,
-  "n_original": 152,
-  "pdf_origem": "Questoes_MED_CIR_03_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Qual afirmação é correta sobre tamponamento esofagogástrico com balão na hemorragia varicosa?",
-  "alternativas": {
-   "A": "É uma medida temporária de resgate e exige equipe treinada, proteção de via aérea quando indicada, confirmação da posição e monitorização, como ponte para tratamento definitivo.",
-   "B": "É a primeira linha de tratamento da hemorragia varicosa em todos os pacientes.",
-   "C": "Substitui definitivamente TIPS e hemostasia endoscópica.",
-   "D": "Deve permanecer insuflado por vários dias sem monitorização."
-  },
-  "gabarito": "A",
-  "tema": "Hemorragia varicosa e hipertensão portal — Tamponamento, TIPS e profilaxia",
-  "raciocinio": "Balão de tamponamento apresenta riscos de aspiração, necrose e perfuração; utilizar por período breve, em ambiente monitorado, de acordo com dispositivo/protocolo. Stent esofágico pode ser opção de ponte quando disponível.",
-  "id_original": "174122",
   "adaptada": true,
   "evidencias": "[4] de Franchis R et al. Baveno VII: renewing consensus in portal hypertension. J Hepatol, 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/\n[5] Gralnek IM et al. ESGE guideline: esophagogastric variceal hemorrhage. Endoscopy, 2022. https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1939-4887.pdf"
  },
@@ -20541,24 +19972,6 @@
   "tema": "Outras causas de hemorragia digestiva alta — Síndrome de Mallory-Weiss",
   "raciocinio": "Vômitos ou esforços repetidos seguidos de hematêmese sugerem laceração mucosa de Mallory-Weiss na junção esofagogástrica. Em geral cessa espontaneamente; EDA identifica a lesão e permite hemostasia se houver sangramento ativo.",
   "id_original": "89972",
-  "evidencias": "[1] Laine L et al. ACG clinical guideline: upper gastrointestinal and ulcer bleeding. AJG, 2021. https://pubmed.ncbi.nlm.nih.gov/33929377/\n[14] Chirica M et al. Esophageal emergencies: WSES guidelines. World J Emerg Surg, 2019. https://link.springer.com/article/10.1186/s13017-019-0245-2\n[22] Gralnek IM et al. ESGE guideline: nonvariceal upper gastrointestinal hemorrhage, update 2021. Endoscopy, 2021. https://www.esge.com/endoscopic-diagnosis-and-management-of-nonvariceal-upper-gastrointestinal-hemorrhage-2021update"
- },
- {
-  "n": 1189,
-  "n_original": 189,
-  "pdf_origem": "Questoes_MED_CIR_03_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "A Síndrome de Mallory-Weis geralmente é associada a:",
-  "alternativas": {
-   "A": "Carcinoma.",
-   "B": "Monilíase.",
-   "C": "Doença ulcerosa péptica.",
-   "D": "Hérnia hiatal.",
-   "E": "Alcoolismo."
-  },
-  "gabarito": "E",
-  "tema": "Outras causas de hemorragia digestiva alta — Síndrome de Mallory-Weiss",
-  "raciocinio": "Vômitos ou esforços repetidos seguidos de hematêmese sugerem laceração mucosa de Mallory-Weiss na junção esofagogástrica. Em geral cessa espontaneamente; EDA identifica a lesão e permite hemostasia se houver sangramento ativo.",
-  "id_original": "10650",
   "evidencias": "[1] Laine L et al. ACG clinical guideline: upper gastrointestinal and ulcer bleeding. AJG, 2021. https://pubmed.ncbi.nlm.nih.gov/33929377/\n[14] Chirica M et al. Esophageal emergencies: WSES guidelines. World J Emerg Surg, 2019. https://link.springer.com/article/10.1186/s13017-019-0245-2\n[22] Gralnek IM et al. ESGE guideline: nonvariceal upper gastrointestinal hemorrhage, update 2021. Endoscopy, 2021. https://www.esge.com/endoscopic-diagnosis-and-management-of-nonvariceal-upper-gastrointestinal-hemorrhage-2021update"
  },
  {
@@ -23810,23 +23223,6 @@
   "raciocinio": "Doença combinada avançada e refratária pode justificar hemorroidectomia excisional. Nos graus iniciais, medidas clínicas e procedimentos ambulatoriais são preferidos.",
   "id_original": "373630",
   "adaptada": true,
-  "evidencias": "[6] Hawkins AT et al. ASCRS clinical practice guidelines for the management of hemorrhoids. Dis Colon Rectum, 2024. https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982022/8/Management_ of_Hemorrhoids__2024_"
- },
- {
-  "n": 1375,
-  "n_original": 375,
-  "pdf_origem": "Questoes_MED_CIR_03_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Paciente de 34 anos apresenta-se no consultório médico com queixa de constipação intestinal crônica e hematoquezia há um mês, sem outras queixas ou antecedentes pessoais ou familiares relevantes. Ao exame proctológico completo, foram diagnosticadas hemorroidas internas de grau II. É CORRETO afirmar que a medida a ser implementada imediatamente para esse paciente deve ser:",
-  "alternativas": {
-   "A": "Colonoscopia virtual.",
-   "B": "Hemorroidectomia fechada.",
-   "C": "Hemorroidopexia grampeada.",
-   "D": "Orientações dietéticas com aumento de ingestão de fibras."
-  },
-  "gabarito": "D",
-  "tema": "Doença hemorroidária — Tratamento conservador e procedimentos ambulatoriais",
-  "raciocinio": "A terapia inicial inclui fibras, líquidos e evitar esforço evacuatório prolongado. A persistência do sangramento requer confirmar a fonte e considerar investigação colônica conforme idade e sinais de alarme.",
-  "id_original": "346861",
   "evidencias": "[6] Hawkins AT et al. ASCRS clinical practice guidelines for the management of hemorrhoids. Dis Colon Rectum, 2024. https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982022/8/Management_ of_Hemorrhoids__2024_"
  },
  {
@@ -28658,23 +28054,6 @@
   "evidencias": "[1] WSES. Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the Jerusalem Guidelines. JAMA Surg, 2026. https://pubmed.ncbi.nlm.nih.gov/41604201/"
  },
  {
-  "n": 1658,
-  "n_original": 158,
-  "pdf_origem": "Questoes_MED_CIR_04_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Jovem, masculino, há 3 dias com hiporexia, náuseas, desconforto epigástrico, queixando-se hoje de piora da dor, mais localizada em fossa ilíaca direita associada a 2 picos de febre aferida. Ao exame físico: bom estado geral, corado, hidratado, eupneico, anictérico. Exame físico cardiopulmonar normal, exceto leve taquicardia. Ruídos abdominais presentes, sem alterações na inspeção, porém com dor a palpação de fossa ilíaca direita. Sinal de Blumberg presente. Foi submetido a exames laboratoriais que resultaram em um escore de Alvarado de 10 pontos. Não há exames de imagem disponível no serviço. A conduta mais adequada é:",
-  "alternativas": {
-   "A": "Transferência para realizar tomografia de abdome.",
-   "B": "Cirurgia.",
-   "C": "Alta com sintomáticos.",
-   "D": "Anti-inflamatório não hormonal e reavaliação em 48h."
-  },
-  "gabarito": "B",
-  "tema": "Apendicite aguda — Tratamento cirúrgico e não operatório",
-  "raciocinio": "A apendicectomia laparoscópica é abordagem preferencial quando viável. Antibiótico isolado é alternativa em selecionados com apendicite não complicada e decisão compartilhada, especialmente sem apendicolito. Peritonite, deterioração e perfuração livre exigem controle de fonte.",
-  "id_original": "343362",
-  "evidencias": "[1] WSES. Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the Jerusalem Guidelines. JAMA Surg, 2026. https://pubmed.ncbi.nlm.nih.gov/41604201/"
- },
- {
   "n": 1659,
   "n_original": 159,
   "pdf_origem": "Questoes_MED_CIR_04_Corrigidas_e_Comentadas.pdf",
@@ -31656,24 +31035,6 @@
   "evidencias": "[5] ASCRS. Management of Left-Sided Colonic Diverticulitis. Guidelines, 2026. https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982041/all/Management _of_Left_Sided_Colonic_Diverticulitis__2026_"
  },
  {
-  "n": 1831,
-  "n_original": 331,
-  "pdf_origem": "Questoes_MED_CIR_04_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Paciente feminina, 80 anos, internada com diverticulite aguda, submeteu-se à tomografia de abdome com contraste endovenoso que evidenciou processo inflamatório colônico com divertículos e a presença de coleção pélvica bloqueada. Trata-se de diverticulite aguda, classificada por Hinchey (clássica) em grau:",
-  "alternativas": {
-   "A": "II",
-   "B": "III",
-   "C": "IV",
-   "D": "I"
-  },
-  "gabarito": "A",
-  "tema": "Doença diverticular do cólon — Classificação de Hinchey e abscessos",
-  "raciocinio": "Hinchey I: inflamação/abscesso pericólico; II: abscesso distante, pélvico ou retroperitoneal; III: peritonite purulenta; IV: fecal. Antibiótico para abscessos, considerar drenagem percutânea se >4 cm ou piora (ASCRS 2026), conforme acesso e resposta; peritonite difusa exige operação.",
-  "id_original": "343363",
-  "adaptada": true,
-  "evidencias": "[5] ASCRS. Management of Left-Sided Colonic Diverticulitis. Guidelines, 2026. https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982041/all/Management _of_Left_Sided_Colonic_Diverticulitis__2026_"
- },
- {
   "n": 1832,
   "n_original": 332,
   "pdf_origem": "Questoes_MED_CIR_04_Corrigidas_e_Comentadas.pdf",
@@ -32611,24 +31972,6 @@
   "evidencias": "[5] ASCRS. Management of Left-Sided Colonic Diverticulitis. Guidelines, 2026. https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982041/all/Management _of_Left_Sided_Colonic_Diverticulitis__2026_"
  },
  {
-  "n": 1885,
-  "n_original": 385,
-  "pdf_origem": "Questoes_MED_CIR_04_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Na diverticulite aguda Hinchey III com peritonite purulenta generalizada, paciente em choque séptico e alto risco de deiscência, qual procedimento de ressecção em geral é preferível?",
-  "alternativas": {
-   "A": "Colostomia em alça;",
-   "B": "Cirurgia de Hartmann;",
-   "C": "Ressecção do seguimento afetado e anastomose primária;",
-   "D": "Sutura do divertículo com drenagem."
-  },
-  "gabarito": "B",
-  "tema": "Doença diverticular do cólon — Tratamento cirúrgico de peritonite e complicações",
-  "raciocinio": "Hartmann é opção para instáveis e alto risco. Em pacientes estáveis selecionados, a ressecção com anastomose primária ± ileostomia de proteção pode ser preferível; lavagem não é rotina.",
-  "id_original": "108736",
-  "adaptada": true,
-  "evidencias": "[5] ASCRS. Management of Left-Sided Colonic Diverticulitis. Guidelines, 2026. https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982041/all/Management _of_Left_Sided_Colonic_Diverticulitis__2026_"
- },
- {
   "n": 1886,
   "n_original": 386,
   "pdf_origem": "Questoes_MED_CIR_04_Corrigidas_e_Comentadas.pdf",
@@ -33254,23 +32597,6 @@
   "evidencias": "[20] ACR Appropriateness Criteria: Acute Nonlocalized Abdominal Pain. https://acsearch.acr.org/docs/69467/Narrative/\n[36] ACOG Practice Bulletin No. 193: Tubal Ectopic Pregnancy. 2018. https://pubmed.ncbi.nlm.nih.gov/29470343/"
  },
  {
-  "n": 1922,
-  "n_original": 422,
-  "pdf_origem": "Questoes_MED_CIR_04_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Com relação à causa de Abdome Agudo Hemorrágico, a MENOS provável é",
-  "alternativas": {
-   "A": "Laceração do fígado + baço no trauma.",
-   "B": "Gravidez ectópica rota.",
-   "C": "Úlcera perfurada + diverticulite aguda.",
-   "D": "Laceração do mesentério no trauma."
-  },
-  "gabarito": "C",
-  "tema": "Abdome agudo perfurativo e hemorrágico — Hemoperitônio e abdome agudo hemorrágico",
-  "raciocinio": "Choque com dor abdominal súbita pode indicar hemoperitônio. Avaliar ABC e fonte; instabilidade exige controle urgente do sangramento. Considerar aneurisma roto, gravidez ectópica rota e lesão de vísceras sólidas; em mulheres férteis, pesquisar gravidez.",
-  "id_original": "134812",
-  "evidencias": "[20] ACR Appropriateness Criteria: Acute Nonlocalized Abdominal Pain. https://acsearch.acr.org/docs/69467/Narrative/\n[36] ACOG Practice Bulletin No. 193: Tubal Ectopic Pregnancy. 2018. https://pubmed.ncbi.nlm.nih.gov/29470343/"
- },
- {
   "n": 1923,
   "n_original": 423,
   "pdf_origem": "Questoes_MED_CIR_04_Corrigidas_e_Comentadas.pdf",
@@ -33397,23 +32723,6 @@
   "evidencias": "[9] WSES. Perforated and bleeding peptic ulcer: guidelines. World J Emerg Surg, 2020. https://doi.org/10.1186/s13017-019-0283-9\n[20] ACR Appropriateness Criteria: Acute Nonlocalized Abdominal Pain. https://acsearch.acr.org/docs/69467/Narrative/"
  },
  {
-  "n": 1931,
-  "n_original": 431,
-  "pdf_origem": "Questoes_MED_CIR_04_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Paciente do sexo masculino, 50 anos, com quadro de dor em região epigástrica há dois dias, é admitido no pronto-socorro com piora da dor. Tem antecedente de hipertensão arterial sistêmica e obesidade. Ao exame clínico, apresenta palpação dolorosa em região epigástrica e flancos. Raios X abdominal em posição ortostática revelam presença de ar em região subdiafragmática bilateral. Hemograma com leucocitose e dosagem de amilase com valor duas vezes superior ao limite da normalidade. Assinale abaixo o diagnóstico MAIS provável:",
-  "alternativas": {
-   "A": "Pancreatite aguda.",
-   "B": "Úlcera duodenal perfurada.",
-   "C": "Colelitíase.",
-   "D": "Nefrolitíase."
-  },
-  "gabarito": "B",
-  "tema": "Abdome agudo perfurativo e hemorrágico — Pneumoperitônio e víscera perfurada",
-  "raciocinio": "Dor súbita intensa com peritonite sugere perfuração; TC é exame mais sensível se estabilidade e sem retardar operação. Radiografia ortostática ou decúbito lateral esquerdo com raios horizontais pode demonstrar ar livre. Ausência de ar livre não exclui perfuração.",
-  "id_original": "110054",
-  "evidencias": "[9] WSES. Perforated and bleeding peptic ulcer: guidelines. World J Emerg Surg, 2020. https://doi.org/10.1186/s13017-019-0283-9\n[20] ACR Appropriateness Criteria: Acute Nonlocalized Abdominal Pain. https://acsearch.acr.org/docs/69467/Narrative/"
- },
- {
   "n": 1932,
   "n_original": 432,
   "pdf_origem": "Questoes_MED_CIR_04_Corrigidas_e_Comentadas.pdf",
@@ -33465,23 +32774,6 @@
   "tema": "Abdome agudo perfurativo e hemorrágico — Pneumoperitônio e víscera perfurada",
   "raciocinio": "Dor súbita intensa com peritonite sugere perfuração; TC é exame mais sensível se estabilidade e sem retardar operação. Radiografia ortostática ou decúbito lateral esquerdo com raios horizontais pode demonstrar ar livre. Ausência de ar livre não exclui perfuração.",
   "id_original": "9960",
-  "evidencias": "[9] WSES. Perforated and bleeding peptic ulcer: guidelines. World J Emerg Surg, 2020. https://doi.org/10.1186/s13017-019-0283-9\n[20] ACR Appropriateness Criteria: Acute Nonlocalized Abdominal Pain. https://acsearch.acr.org/docs/69467/Narrative/"
- },
- {
-  "n": 1935,
-  "n_original": 435,
-  "pdf_origem": "Questoes_MED_CIR_04_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Paciente do sexo masculino, 39 anos, dá entrada pela manhã na emergêcia do IJF com quadro de forte dor abdominal iniciada naquela madrugada. Além da dor, o paciente refere náuseas, vômitos e sudorese. Ao exame apresenta fácies de sofrimento, normocorado, desidratado (++/4+), taquicárdico (120 ppm), sudorêico e levemente taquipnéico. Ausculta cardiopulmonar normal e o abdome tenso, bastante doloroso à palpação, com sinais difusos de irritação peritoneal. Os exames de laboratório mostram uma discreta leucocitose e demais exames normais, incluindo amilase. Rx de tórax e abdômen e ultrassonografia abdominal são normais. Qual o diagnóstico mais provável para esse caso?",
-  "alternativas": {
-   "A": "Úlcera péptica perfurada.",
-   "B": "Pancreatite aguda.",
-   "C": "Apendicite aguda.",
-   "D": "Trombose mesentérica."
-  },
-  "gabarito": "A",
-  "tema": "Abdome agudo perfurativo e hemorrágico — Pneumoperitônio e víscera perfurada",
-  "raciocinio": "Dor súbita intensa com peritonite sugere perfuração; TC é exame mais sensível se estabilidade e sem retardar operação. Radiografia ortostática ou decúbito lateral esquerdo com raios horizontais pode demonstrar ar livre. Ausência de ar livre não exclui perfuração.",
-  "id_original": "24330",
   "evidencias": "[9] WSES. Perforated and bleeding peptic ulcer: guidelines. World J Emerg Surg, 2020. https://doi.org/10.1186/s13017-019-0283-9\n[20] ACR Appropriateness Criteria: Acute Nonlocalized Abdominal Pain. https://acsearch.acr.org/docs/69467/Narrative/"
  },
  {
@@ -35071,24 +34363,6 @@
   "evidencias": "[1] HerniaSurge. Update of the international HerniaSurge guidelines for groin hernia management. BJS Open, 2023. https://doi.org/10.1093/bjsopen/zrad080"
  },
  {
-  "n": 2027,
-  "n_original": 27,
-  "pdf_origem": "Questoes_MED_CIR_05_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "O canal inguinal é uma referência anatômica importante na identificação e reparo das hérnias inguinais. Assinale a alternativa que apresenta somente estruturas que podem estar contidas no canal inguinal.",
-  "alternativas": {
-   "A": "Ligamento redondo do útero, artéria uterina e ramo genital do nervo genitofemoral.",
-   "B": "Fibras do músculo cremastérico, ramo femoral no nervo genitofemoral e vasos testiculares.",
-   "C": "Ligamento redondo, ramo femoral do nervo genitofemoral e vasos ovarianos.",
-   "D": "Fibras do músculo cremastérico, ramo genital no nervo genitofemoral e ducto deferente.",
-   "E": "Fibras do músculo cremastérico, ramo femoral no nervo genitofemoral e vasos testiculares."
-  },
-  "gabarito": "D",
-  "tema": "Hérnias da virilha: anatomia e classificação — Anatomia inguinal e femoral",
-  "raciocinio": "O ramo genital do nervo genitofemoral é um dos feixes nervosos que passam pelo canal. b) Incorreta o músculo cremaster delimita o funículo espermático, que contem os vasos testiculares, e passa pelo canal inguinal em direção ao saco escrotal. A hérnia direta protrui medialmente aos vasos epigástricos inferiores; a indireta, lateralmente pelo anel profundo. O canal femoral está abaixo do ligamento inguinal.",
-  "id_original": "274349",
-  "evidencias": "[1] HerniaSurge. Update of the international HerniaSurge guidelines for groin hernia management. BJS Open, 2023. https://doi.org/10.1093/bjsopen/zrad080"
- },
- {
   "n": 2028,
   "n_original": 28,
   "pdf_origem": "Questoes_MED_CIR_05_Corrigidas_e_Comentadas.pdf",
@@ -35243,23 +34517,6 @@
   "tema": "Hérnias da virilha: anatomia e classificação — Anatomia inguinal e femoral",
   "raciocinio": "O tratamento cirúrgico é classicamente feito pela técnica de McVay, no qual o reparo é feito com a sutura do tendão conjunto no ligamento de Cooper (pectíneo) , a partir do tubérculo púbico, lateralmente ao canal femoral, até os vasos femorais. A hérnia direta protrui medialmente aos vasos epigástricos inferiores; a indireta, lateralmente pelo anel profundo. O canal femoral está abaixo do ligamento inguinal.",
   "id_original": "320454",
-  "evidencias": "[1] HerniaSurge. Update of the international HerniaSurge guidelines for groin hernia management. BJS Open, 2023. https://doi.org/10.1093/bjsopen/zrad080"
- },
- {
-  "n": 2037,
-  "n_original": 37,
-  "pdf_origem": "Questoes_MED_CIR_05_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Sobre a anatomia e cirurgia da hérnia inguinal, assinale a alternativa CORRETA:",
-  "alternativas": {
-   "A": "O nervo íleo hipogástrico é um dos componentes do funículo espermático.",
-   "B": "As hérnias diretas são laterais aos vasos epigástricos.",
-   "C": "O canal inguinal tem como assoalho a fáscia transversal e o teto a aponeurose do oblíquo externo.",
-   "D": "O triângulo de Hasselbach tem como limites os vasos epigástricos, o ligamento de Cooper e a borda medial do reto."
-  },
-  "gabarito": "C",
-  "tema": "Hérnias da virilha: anatomia e classificação — Anatomia inguinal e femoral",
-  "raciocinio": "O nervo íleo-hipogástrico corre no canal inguinal medialmente ao funículo espermático BINCORRETA as hérnias diretas são mediais aos vasos epigástricos C- CORRETA E como limite lateral o ligamento inguinal e medial a borda do músculo reto abdominal e inserção do músculo oblíquo interno. A hérnia direta protrui medialmente aos vasos epigástricos inferiores; a indireta, lateralmente pelo anel profundo. O canal femoral está abaixo do ligamento inguinal.",
-  "id_original": "234437",
   "evidencias": "[1] HerniaSurge. Update of the international HerniaSurge guidelines for groin hernia management. BJS Open, 2023. https://doi.org/10.1093/bjsopen/zrad080"
  },
  {
@@ -35833,24 +35090,6 @@
   "tema": "Hérnias da virilha: anatomia e classificação — Classificação de Nyhus",
   "raciocinio": "Nyhus I: indireta com anel profundo normal; II: indireta com anel alargado e parede posterior íntegra; IIIA: direta; IIIB: indireta com defeito posterior; IIIC: femoral; IV: recidiva.",
   "id_original": "232153",
-  "evidencias": "[1] HerniaSurge. Update of the international HerniaSurge guidelines for groin hernia management. BJS Open, 2023. https://doi.org/10.1093/bjsopen/zrad080"
- },
- {
-  "n": 2071,
-  "n_original": 71,
-  "pdf_origem": "Questoes_MED_CIR_05_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Paciente de 65 anos, ex-tabagista (parou há 6 meses), foi submetido a hernioplastia inguinal direita. Durante a cirurgia foi identificado anel herniário medial aos vasos epigástricos inferiores. Quais afirmativas abaixo são verdadeiras em relação ao caso do enunciado: I Essa é uma hérnia inguinal direta; II - Essa é uma hérnia inguinal indireta; III - A hérnia ocorreu no triângulo de Hesselbach; IV - A classificação dessa hérnia é Nyhus IIIc; V - É recomendado que o reparo da hérnia seja realizado com a utilização de Tela",
-  "alternativas": {
-   "A": "II, IV, V",
-   "B": "I, III, IV",
-   "C": "I, III, V",
-   "D": "II, III, V",
-   "E": "II, IV, V"
-  },
-  "gabarito": "C",
-  "tema": "Hérnias da virilha: anatomia e classificação — Classificação de Nyhus",
-  "raciocinio": "Se fosse uma hérnia inguinal indireta, ou seja, formada através do anel inguinal interno, ela estaria lateral aos vasos epigástricos inferiores (II INCORRETA). Nyhus I: indireta com anel profundo normal; II: indireta com anel alargado e parede posterior íntegra; IIIA: direta; IIIB: indireta com defeito posterior; IIIC: femoral; IV: recidiva.",
-  "id_original": "246772",
   "evidencias": "[1] HerniaSurge. Update of the international HerniaSurge guidelines for groin hernia management. BJS Open, 2023. https://doi.org/10.1093/bjsopen/zrad080"
  },
  {
@@ -37073,23 +36312,6 @@
   "tema": "Hérnias da virilha: tratamento e complicações — Complicações e cuidados perioperatórios",
   "raciocinio": "Dor crônica, hematoma, seroma, infecção e recidiva são complicações reconhecidas. Prevenção, diagnóstico e tratamento variam pelo momento e gravidade; suspeita de infecção profunda grave requer controle de foco.",
   "id_original": "251938",
-  "evidencias": "[1] HerniaSurge. Update of the international HerniaSurge guidelines for groin hernia management. BJS Open, 2023. https://doi.org/10.1093/bjsopen/zrad080"
- },
- {
-  "n": 2142,
-  "n_original": 142,
-  "pdf_origem": "Questoes_MED_CIR_05_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Um paciente foi submetido à hernioplastia inguinal à Linchtenstein, foi utilizado cefazolina 1g IV imediatamente antes do bloqueio anestésico. No retorno ambulatorial apresenta uma equimose extensa em bolsa escrotal. Qual a conduta?",
-  "alternativas": {
-   "A": "Reabordagem cirúrgica;",
-   "B": "Drenagem com dreno de Penrose;",
-   "C": "Solicitar doppler de bolsa escrotal;",
-   "D": "Conduta expectante."
-  },
-  "gabarito": "D",
-  "tema": "Hérnias da virilha: tratamento e complicações — Complicações e cuidados perioperatórios",
-  "raciocinio": "Dor crônica, hematoma, seroma, infecção e recidiva são complicações reconhecidas. Prevenção, diagnóstico e tratamento variam pelo momento e gravidade; suspeita de infecção profunda grave requer controle de foco.",
-  "id_original": "108757",
   "evidencias": "[1] HerniaSurge. Update of the international HerniaSurge guidelines for groin hernia management. BJS Open, 2023. https://doi.org/10.1093/bjsopen/zrad080"
  },
  {
@@ -38398,23 +37620,6 @@
   "tema": "Hérnias da virilha: tratamento e complicações — Reparo tecidual e protético",
   "raciocinio": "Lichtenstein é reparo aberto sem tensão com tela; TEP/TAPP colocam tela pré-peritoneal. Quando se seleciona reparo sem tela, Shouldice é a técnica preferencial; McVay clássico fixa ao ligamento de Cooper.",
   "id_original": "77601",
-  "evidencias": "[1] HerniaSurge. Update of the international HerniaSurge guidelines for groin hernia management. BJS Open, 2023. https://doi.org/10.1093/bjsopen/zrad080"
- },
- {
-  "n": 2219,
-  "n_original": 219,
-  "pdf_origem": "Questoes_MED_CIR_05_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Sobre o tratamento cirúrgico das hérnias inguinais, não podemos afirmar:",
-  "alternativas": {
-   "A": "Sendo as hérnias inguinais da criança, em sua grande maioria, do tipo indireta, sua correção cirúrgica consiste em ligadura alta do saco herniário.",
-   "B": "A técnica de Mc Vay é indicada no tratamento da hérnia femoral.",
-   "C": "A técnica de Shouldice é uma das técnicas com menor índice de recidiva por ser livre de tensão na sutura dos 4 planos de sutura das estruturas musculares aponeuróticas.",
-   "D": "Na técnica de Lichtenstein, a sutura da tela de polipropileno é feita sem tensão ao longo do ligamento inguinal inferiormente e no tendão conjunto e sob o músculo oblíquo interno."
-  },
-  "gabarito": "D",
-  "tema": "Hérnias da virilha: tratamento e complicações — Reparo tecidual e protético",
-  "raciocinio": "D- Correta a técnica de Lichtenstein é uma técnica livre de tensão em que reforçamos a parede posterior com a colocação de uma tela livre de tensão. Lichtenstein é reparo aberto sem tensão com tela; TEP/TAPP colocam tela pré-peritoneal. Quando se seleciona reparo sem tela, Shouldice é a técnica preferencial; McVay clássico fixa ao ligamento de Cooper.",
-  "id_original": "252783",
   "evidencias": "[1] HerniaSurge. Update of the international HerniaSurge guidelines for groin hernia management. BJS Open, 2023. https://doi.org/10.1093/bjsopen/zrad080"
  },
  {
@@ -41452,22 +40657,6 @@
   "id_original": "108665"
  },
  {
-  "n": 2400,
-  "n_original": 400,
-  "pdf_origem": "Questoes_MED_CIR_05_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Qual das seguintes associações tem indicação cirúrgica mais urgente pelo risco e gravidade das complicações?",
-  "alternativas": {
-   "A": "Criptorquidia em criança de 7 anos;",
-   "B": "Hérnia inguinal esquerda em lactente de 3 meses;",
-   "C": "Hidrocele em criança de 5 anos;",
-   "D": "Fimose em lactente de 9 meses."
-  },
-  "gabarito": "B",
-  "tema": "Cirurgia pediátrica — Hérnia inguinal pediátrica",
-  "raciocinio": "A persistência do processo vaginal favorece hérnia indireta pediátrica. Corrigir após diagnóstico, com urgência maior nos lactentes; irredutibilidade aguda exige avaliação urgente. Não se usa tela rotineiramente.",
-  "id_original": "108674"
- },
- {
   "n": 2401,
   "n_original": 401,
   "pdf_origem": "Questoes_MED_CIR_05_Corrigidas_e_Comentadas.pdf",
@@ -42053,22 +41242,6 @@
   "raciocinio": "US é exame preferencial na intussuscepção; enema guiado reduz casos estáveis sem peritonite/perfuração. Instabilidade, perfuração ou falha de redução indicam cirurgia.",
   "id_original": "48477",
   "evidencias": "[15] American College of Radiology. Appropriateness Criteria: Abdominal Pain-Child. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=351"
- },
- {
-  "n": 2436,
-  "n_original": 436,
-  "pdf_origem": "Questoes_MED_CIR_05_Corrigidas_e_Comentadas.pdf",
-  "enunciado": "Sobre os divertículos gastrointestinais, marque a alternativa CORRETA.",
-  "alternativas": {
-   "A": "O melhor exame para a confirmação diagnóstica do divertículo de Zenker é a Endoscopia Digestiva alta.",
-   "B": "O duodeno é o segundo sítio mais comum de divertículos no aparelho digestivo, perdendo apenas para o esôfago.",
-   "C": "O divertículo de Meckel é um divertículo verdadeiro, e está localizado na maioria dos casos no jejuno.",
-   "D": "Mucosa ectópica pode ser encontrada em até 60% dos casos de divertículo de Meckel, e o tecido ectópico mais comum é o gástrico."
-  },
-  "gabarito": "D",
-  "tema": "Cirurgia pediátrica — Outras condições da cirurgia pediátrica",
-  "raciocinio": "O tratamento está indicado apenas para os pacientes sintomáticos, com ressecção do divertículo e do segmento ileal em que se localiza.",
-  "id_original": "157718"
  },
  {
   "n": 2437,

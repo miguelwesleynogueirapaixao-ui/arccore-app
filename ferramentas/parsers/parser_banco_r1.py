@@ -13,7 +13,8 @@ Formato de cada questão:
   Comentário: <texto> [1, 2]
 Tema do app = "<capítulo> — <subtema>". Itens CERTO/ERRADO viram A) Certo / B) Errado.
 As questões abertas (sem alternativas) ficam de fora do banco, porque o app só corrige múltipla escolha; o parser lista quais são.
-Também ficam de fora as que dependem de imagem ausente no PDF (SEM_IMAGEM, auditoria de 21/12/2026), e CORRECOES guarda
+Também ficam de fora as que dependem de imagem ausente no PDF (SEM_IMAGEM), as com erro técnico (COM_ERRO) e as repetidas
+(fica a de menor número), todas da auditoria de 21/12/2026. CORRECOES guarda
 consertos pontuais de texto. O "Tema:" que quebra em duas linhas no PDF é juntado (antes, a 2ª linha caía no enunciado).
 """
 import json, os, re, subprocess, sys
@@ -150,6 +151,13 @@ SEM_IMAGEM = {
     2389: '"Segue radiografia de abdome": a radiografia não está no PDF',
     2390: 'mesmo caso da 2389, com a mesma radiografia ausente',
 }
+# Auditoria de 21/12/2026: erros técnicos que comprometem a resolução (o Miguel pediu para excluir)
+COM_ERRO = {
+    2219: 'gabarito D contradiz o próprio comentário (a afirmação falsa é a C)',
+    2037: 'nenhuma alternativa totalmente correta (assoalho e teto do canal inguinal trocados)',
+    2027: 'alternativas B e E iguais',
+    2071: 'alternativas A e E iguais',
+}
 # Correções de texto que o parser não consegue resolver sozinho
 CORRECOES = {
     # "(Child-Pugh C)" quebrou a linha e o "C)" virou alternativa
@@ -169,8 +177,19 @@ for q in banco:
         if campo == 'alternativas': q['alternativas'].update(valor)
         else: q[campo] = valor
 retiradas = [q['n'] for q in banco if q['n'] in SEM_IMAGEM]
-banco = [q for q in banco if q['n'] not in SEM_IMAGEM]
+com_erro = [q['n'] for q in banco if q['n'] in COM_ERRO]
+banco = [q for q in banco if q['n'] not in SEM_IMAGEM and q['n'] not in COM_ERRO]
+# Questões repetidas (mesmo enunciado e mesmas alternativas): fica só a de menor número
+def _norm(t): return re.sub(r'\W+', ' ', t.lower()).strip()
+vistas, repetidas, unicas = {}, [], []
+for q in banco:
+    chave = _norm(q['enunciado']) + '|' + '|'.join(sorted(_norm(v) for v in q['alternativas'].values()))
+    if chave in vistas: repetidas.append((q['n'], vistas[chave])); continue
+    vistas[chave] = q['n']; unicas.append(q)
+banco = unicas
 json.dump(banco, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(banco), 'questões de múltipla escolha;', nrefs, 'referências;', len({q['tema'].split(' — ')[0] for q in banco}), 'capítulos')
+print('com erro técnico, fora do banco:', ', '.join(f"Q{n}" for n in com_erro))
+print('repetidas, fora do banco:', len(repetidas), '(' + ', '.join(f"Q{n}=Q{m}" for n, m in repetidas) + ')')
 print('dependem de imagem, fora do banco:', ', '.join(f"Q{n}" for n in retiradas))
 print('abertas, fora do banco:', ', '.join(f"Q{q['n_original']:03d} de {q['pdf_origem']}" for q in abertas))
