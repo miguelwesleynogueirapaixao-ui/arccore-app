@@ -109,6 +109,8 @@
     else nav.append(el('button', { class: 'btn' + (revelada ? ' primary' : ''), disabled: ultima, onclick: () => irPara(S.idx + 1), 'aria-label': 'Próxima' }, lbl('Próxima →', revelada ? 'Próxima →' : '→')));
     body.append(nav);
     if (hint) body.append(hint);
+    // v94: no Banco R1 dá para reportar antes de responder (questão sem a imagem não tem como ser resolvida)
+    if (!revelada && RP_RETIRA.has(b.id)) body.append(blocoReportar(b.id, q));
 
     if (revelada) {
       const ok = vis.acertou; const refez = vis !== r;
