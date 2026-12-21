@@ -85,6 +85,8 @@ await t('Banco com acesso vencido → 403', async () => (await chamar(banco, 'to
 await t('Banco com acesso bloqueado → 403', async () => (await chamar(banco, 'tok-bloqueado', P)).s === 403);
 await t('Banco com acesso ativo → 200 com 150 questões sem comentários', async () => { const r = await chamar(banco, 'tok-ativo', P); const qs = JSON.parse(r.corpo); return r.s === 200 && qs.length === 150 && !qs[0].raciocinio || JSON.stringify([r.s, qs.length]); });
 await t('Caminho fora da lista → 404 (não lê outros arquivos)', async () => (await chamar(banco, 'tok-ativo', { p: '../package.json' })).s === 404);
+await t('Imagem de questão sem login → 401', async () => (await chamar(banco, null, { p: 'bancos/img/cirurgia-ilustrada/1.jpg' })).s === 401);
+await t('Imagem de questão com acesso ativo → JPEG', async () => { const r = await chamar(banco, 'tok-ativo', { p: 'bancos/img/cirurgia-ilustrada/1.jpg' }); return r.s === 200 && r.h['content-type'] === 'image/jpeg'; });
 await t('Apostila com acesso ativo → PDF', async () => { const r = await chamar(banco, 'tok-ativo', { p: 'apostilas/cirurgia-vascular-2.pdf' }); return r.s === 200 && r.h['content-type'] === 'application/pdf'; });
 
 // ---- Hotmart

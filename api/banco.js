@@ -1,5 +1,6 @@
 // Entrega as questões e as apostilas só para quem está logado e com acesso ativo.
 // O app pede /bancos/... e /apostilas/...; o adaptador do site troca isso por /api/banco?p=<caminho> com o login.
+// Imagens das questões: bancos/img/<banco>/<n>.jpg|png.
 // Bancos: bancos/index.json, bancos/<id>.json (completo), bancos/<id>.leve.json e bancos/<id>.detalhes.json
 // (as duas partes são geradas aqui a partir do completo, como o ferramentas/montar.py faz).
 import fs from 'node:fs'; import path from 'node:path';
@@ -25,6 +26,13 @@ export function conteudo(p) {
       : m[2] === '.leve' ? qs.map((q) => Object.fromEntries(Object.entries(q).filter(([k]) => !DETALHES.includes(k))))
       : qs.map((q) => ({ n: q.n, ...Object.fromEntries(DETALHES.filter((k) => k in q).map((k) => [k, q[k]])) }));
     return { tipo: 'application/json; charset=utf-8', corpo: JSON.stringify(dados) };
+  }
+  // v93: imagens das questões (banco Cirurgia ilustrada): bancos/img/<banco>/<n>.jpg|png
+  m = p.match(/^bancos\/img\/([a-z0-9-]+)\/(\d+)\.(jpg|png)$/);
+  if (m) {
+    const f = path.join(RAIZ, 'bancos', 'img', m[1], m[2] + '.' + m[3]);
+    if (!fs.existsSync(f)) return null;
+    return { tipo: m[3] === 'png' ? 'image/png' : 'image/jpeg', corpo: fs.readFileSync(f) };
   }
   m = p.match(/^apostilas\/([a-z0-9-]+)\.pdf$/);
   if (m) {

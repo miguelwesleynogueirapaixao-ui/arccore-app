@@ -8,6 +8,7 @@ js/02-dados.js
 js/03-sessao-do-quiz.js
 js/04-tela-inicio.js
 js/05-tela-resolver.js
+js/05b-imagem-da-questao.js
 js/06-tela-estatisticas.js
 js/07-design-texto-foco-fonte.js
 js/08-estudo.js

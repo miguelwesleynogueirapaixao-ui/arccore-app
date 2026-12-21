@@ -357,6 +357,23 @@ window.__casos = async (T) => {
     T.go('inicio'); await new Promise((r) => setTimeout(r, 50));
     ok(document.querySelector('.bank.com-capa[data-banco="banco-r1"]'), 'sem cartão com capa');
   });
+  await t('Cirurgia ilustrada: a questão mostra a imagem com o crédito, e ela amplia ao tocar', async () => {
+    const b = T.S.bancos.find((x) => x.id === 'cirurgia-ilustrada'); ok(b, 'banco Cirurgia ilustrada não carregou');
+    ok(b.questoes.length >= 45 && b.questoes.every((q) => q.imagem && q.imagem.arquivo), 'questão sem imagem');
+    T.go('inicio'); await new Promise((r) => setTimeout(r, 50));
+    ok(document.querySelector('.bank.com-capa[data-banco="cirurgia-ilustrada"]'), 'sem cartão com capa');
+    T.abrirQuestao('cirurgia-ilustrada', 1);
+    let img = null;
+    for (let i = 0; i < 60 && !(img && img.complete && img.naturalWidth); i++) { await new Promise((r) => setTimeout(r, 100)); img = document.querySelector('#sheet .qfig img'); }
+    ok(img && img.naturalWidth > 100, 'imagem não carregou');
+    ok(/Licença/.test(document.querySelector('#sheet .qfig figcaption')?.textContent || ''), 'sem crédito da imagem');
+    const enun = document.querySelector('#sheet .enun'); ok(enun && enun.nextElementSibling?.classList.contains('qfig'), 'imagem não está logo depois do enunciado');
+    document.querySelector('#sheet .qfig-img').click(); await new Promise((r) => setTimeout(r, 50));
+    ok(document.querySelector('.qfig-ov img'), 'não ampliou');
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); await new Promise((r) => setTimeout(r, 50));
+    ok(!document.querySelector('.qfig-ov'), 'Esc não fechou a imagem ampliada');
+    T.go('inicio');
+  });
   await t('Banco em preparo (lista "preparo" do index.json) vira cartão com botões desativados', async () => {
     T.S.preparo = [{ id: 'banco-teste', titulo: 'Banco Teste' }]; T.go('inicio'); T.renderAll(); await new Promise((r) => setTimeout(r, 50));
     const c = document.querySelector('.bank.bank-preparo[data-banco="banco-teste"]'); ok(c, 'sem cartão em preparo');

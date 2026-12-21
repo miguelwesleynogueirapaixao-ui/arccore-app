@@ -29,6 +29,11 @@ def gerar_bancos():
         json.dump(leve, open(os.path.join(RAIZ, 'dist', b['leve']), 'w', encoding='utf-8'), **compacto)
         json.dump(det, open(os.path.join(RAIZ, 'dist', b['detalhes']), 'w', encoding='utf-8'), **compacto)
     json.dump(idx, open(os.path.join(destino, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # v93: imagens das questões (bancos/img/<banco>/<n>.jpg|png) vão junto, para publicar o dist/ inteiro
+    import shutil
+    img = os.path.join(origem, 'img')
+    if os.path.isdir(img):
+        shutil.rmtree(os.path.join(destino, 'img'), ignore_errors=True); shutil.copytree(img, os.path.join(destino, 'img'))
     return len(idx['bancos'])
 
 if __name__ == '__main__':
