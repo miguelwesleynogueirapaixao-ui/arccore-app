@@ -1,0 +1,1307 @@
+[
+ {
+  "n": 1,
+  "enunciado": "Homem de 46 anos tem disfagia progressiva para sólidos e líquidos há 3 anos, regurgitação de alimentos não digeridos e perda de 8 kg. A endoscopia mostra alimento retido e nenhuma lesão na junção esofagogástrica. O esofagograma está abaixo. O risco cirúrgico é baixo. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Cardiomiotomia a Heller laparoscópica, sem manometria prévia, com fundoplicatura total a 360° (Nissen) para evitar refluxo.",
+   "B": "Manometria para confirmar o diagnóstico e, depois, cardiomiotomia a Heller laparoscópica com fundoplicatura parcial.",
+   "C": "Toxina botulínica endoscópica como tratamento definitivo, repetida quando a disfagia voltar.",
+   "D": "Esofagectomia como primeira cirurgia, indicada sempre que houver dilatação do esôfago.",
+   "E": "Inibidor de bomba de prótons em dose dobrada por 8 semanas, seguido de nova endoscopia."
+  },
+  "gabarito": "B",
+  "tema": "Esôfago e estômago — Acalasia",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/1.jpg",
+   "credito": "Imagem: Farrokhi F, Vaezi MF. Orphanet J Rare Dis 2007;2:38. Licença CC BY 2.0. Redimensionada; ver referência 1.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Esôfago dilatado, coluna de bário retida e afilamento distal em “bico de pássaro” sugerem acalasia. A endoscopia afasta pseudoacalasia por tumor, e a manometria confirma aperistalse com relaxamento incompleto do esfíncter inferior. No paciente de baixo risco, a miotomia com fundoplicatura parcial (Dor ou Toupet) controla a disfagia e reduz o refluxo.",
+  "analise": {
+   "A": "Errada. A válvula total sobre um esôfago sem peristalse aumenta a disfagia.",
+   "C": "Errada. O efeito é temporário; fica para quem não tolera cirurgia ou dilatação.",
+   "D": "Errada. É reservada a doença terminal ou falha dos tratamentos anteriores.",
+   "E": "Errada. Trata refluxo, não a obstrução funcional."
+  },
+  "perola": "Aperistalse pede válvula parcial, nunca total. No Brasil, peça sorologia para Chagas. Dilatação pneumática e POEM são alternativas válidas.",
+  "evidencias": "• SAGES. Guidelines for the surgical treatment of esophageal achalasia. Surg Endosc 2012;26:296-311.\n• Imagem: Farrokhi F, Vaezi MF. Orphanet J Rare Dis 2007;2:38. “Acha.JPG”. Arquivo original. Licença CC BY 2.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 1
+ },
+ {
+  "n": 2,
+  "enunciado": "Mulher de 69 anos, com doença de Parkinson e constipação de longa data, tem distensão e parada de eliminação de gases e fezes há 36 horas. O abdome está timpânico, sem sinais de peritonite. PA 132 x 80 mmHg, FC 88 bpm, lactato normal. A radiografia em decúbito dorsal está abaixo. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Descompressão com sonda retal às cegas e, após a melhora clínica, alta sem indicação de cirurgia por causa da idade.",
+   "B": "Neostigmina intravenosa com monitorização cardíaca.",
+   "C": "Colectomia total de urgência com ileostomia terminal.",
+   "D": "Detorção endoscópica com avaliação da mucosa e, se houver sucesso, sigmoidectomia na mesma internação.",
+   "E": "Sigmoidopexia laparoscópica de urgência, como tratamento definitivo de escolha."
+  },
+  "gabarito": "D",
+  "tema": "Coloproctologia — Volvo de sigmoide",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/2.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 3.0. Redimensionada; ver referência 2.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "A alça colônica muito dilatada, em “U” invertido que sai da pelve, indica volvo de sigmoide. Sem peritonite, isquemia ou perfuração, o primeiro passo é a detorção endoscópica, que também mostra a viabilidade da mucosa. Como a recidiva é alta, a ressecção do sigmoide deve ser considerada na mesma internação.",
+  "analise": {
+   "A": "Errada. Não avalia a mucosa e deixa alto risco de recidiva.",
+   "B": "Errada. Trata pseudo-obstrução (Ogilvie), não obstrução mecânica.",
+   "C": "Errada. É excessiva no paciente estável e sem necrose.",
+   "E": "Errada. É inferior à ressecção para prevenir recidiva."
+  },
+  "perola": "Peritonite, necrose à endoscopia ou falha da detorção: cirurgia de urgência com ressecção. No volvo de ceco, a regra é ressecar, não destorcer por endoscopia.",
+  "evidencias": "• ASCRS. Guidelines for colonic volvulus and acute colonic pseudo-obstruction. Dis Colon Rectum 2021;64:1046-57.\n• Imagem: Hellerhoff. “Sigmavolvulus Roentgen Abdomen pa.jpg”. Arquivo original. Licença CC BY-SA 3.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 2
+ },
+ {
+  "n": 3,
+  "enunciado": "Homem de 76 anos evolui com dor abdominal intensa e distensão 6 horas após colonoscopia com polipectomia no sigmoide. T 38,3 °C, FC 112 bpm, PA 104 x 62 mmHg, abdome em tábua com descompressão dolorosa difusa. A radiografia está abaixo. Qual é a interpretação e a conduta?",
+  "alternativas": {
+   "A": "Pneumoperitônio com sinal de Rigler; reposição volêmica, antibiótico e exploração cirúrgica de urgência.",
+   "B": "Síndrome de Chilaiditi; observação clínica e dieta.",
+   "C": "Ar residual esperado após colonoscopia; jejum e nova radiografia em 24 horas.",
+   "D": "Pneumoperitônio com sinal de Rigler; antibiótico e clipagem endoscópica isolada, sem cirurgia, apesar da peritonite difusa.",
+   "E": "Pseudo-obstrução colônica; colonoscopia descompressiva."
+  },
+  "gabarito": "A",
+  "tema": "Urgência abdominal — Perfuração por colonoscopia",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/3.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 4.0. Redimensionada; ver referência 3.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Há gás livre sob o diafragma e os dois lados da parede intestinal estão visíveis: é o sinal de Rigler. Com perfuração iatrogênica e peritonite difusa, a conduta é cirúrgica. Rafia, ressecção com anastomose ou estoma dependem do tamanho da lesão, da contaminação e da estabilidade do paciente.",
+  "analise": {
+   "B": "Errada. É interposição do cólon entre fígado e diafragma, sem gás livre.",
+   "C": "Errada. A colonoscopia insufla a luz, não o peritônio.",
+   "D": "Errada. Cabe na lesão pequena, reconhecida cedo e sem peritonite.",
+   "E": "Errada. Não explica o gás livre nem a peritonite."
+  },
+  "perola": "Conduta conservadora na perfuração por colonoscopia só para paciente estável, sem peritonite, com preparo adequado e reavaliação frequente.",
+  "evidencias": "• WSES. Guidelines for iatrogenic colonoscopy perforation. World J Emerg Surg 2018;13:5.\n• Imagem: Hellerhoff. “Pneumoperitoneum bei Sigmaperforation 76M - CR pa - 001.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 3
+ },
+ {
+  "n": 4,
+  "enunciado": "Mulher de 82 anos, sem cirurgias abdominais prévias, tem dor em cólica, vômitos e parada de eliminação há 2 dias. Há nódulo doloroso e irredutível à esquerda, abaixo do ligamento inguinal. A tomografia coronal com contraste oral está abaixo. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Sonda nasogástrica, hidratação e contraste hidrossolúvel, com observação por 48 horas, por provável obstrução por bridas.",
+   "B": "Redução manual forçada e correção eletiva em 30 dias.",
+   "C": "Correção de eletrólitos e procinético, por íleo paralítico.",
+   "D": "Colonoscopia com prótese, por tumor obstrutivo de cólon.",
+   "E": "Reanimação e cirurgia de urgência por hérnia femoral encarcerada, com avaliação da viabilidade da alça."
+  },
+  "gabarito": "E",
+  "tema": "Hérnias — Hérnia femoral encarcerada",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/4.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 4.0. Redimensionada; ver referência 4.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Alças de delgado dilatadas em mulher idosa sem cirurgia prévia, com nódulo irredutível abaixo do ligamento inguinal, indicam obstrução por hérnia femoral encarcerada. O anel femoral é rígido e o risco de estrangulamento é alto. O tratamento é cirurgia sem demora, com inspeção da alça e ressecção se houver necrose.",
+  "analise": {
+   "A": "Errada. É a conduta da obstrução por brida, e a paciente nunca foi operada.",
+   "B": "Errada. Pode devolver alça necrótica ao abdome.",
+   "C": "Errada. Há obstrução mecânica com causa visível.",
+   "D": "Errada. A dilatação é de delgado, e a causa está na virilha."
+  },
+  "perola": "Obstrução de delgado sem cicatriz: examine sempre as regiões inguinal e femoral, principalmente em mulher idosa e magra.",
+  "evidencias": "• WSES. 2017 update of the guidelines for emergency repair of complicated abdominal wall hernias. World J Emerg Surg 2017;12:37.\n• Imagem: Hellerhoff. “Duenndarmileus bei inkarzerierter Femoralhernie 82W - CT coronar - 001.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 4
+ },
+ {
+  "n": 5,
+  "enunciado": "Mulher de 61 anos tem dor em fossa ilíaca esquerda há 3 dias. T 37,9 °C, PA 128 x 76 mmHg, FC 86 bpm, dor localizada, sem peritonite. Leucócitos 13.800/mm³. Na tomografia, o laudo descreve divertículos e um pequeno abscesso pericólico (seta), menor que 4 cm. Pela classificação da WSES, qual é o estágio e a conduta inicial?",
+  "alternativas": {
+   "A": "Estágio 0; sintomáticos em casa, sem antibiótico.",
+   "B": "Estágio 3; lavagem laparoscópica de urgência.",
+   "C": "Estágio 1B; internação e antibiótico, com drenagem percutânea se não houver melhora.",
+   "D": "Estágio 2A; drenagem percutânea imediata guiada por tomografia, obrigatória em qualquer abscesso.",
+   "E": "Estágio 4; cirurgia de Hartmann."
+  },
+  "gabarito": "C",
+  "tema": "Coloproctologia — Diverticulite com abscesso",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/5.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 3.0. Redimensionada; ver referência 5.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Na classificação tomográfica da WSES, abscesso de até 4 cm é estágio 1B e acima de 4 cm é 2A. Paciente estável com abscesso pequeno costuma responder a antibiótico. A drenagem percutânea fica para abscessos maiores ou falha do tratamento clínico.",
+  "analise": {
+   "A": "Errada. O estágio 0 não tem abscesso.",
+   "B": "Errada. O estágio 3 tem líquido difuso, e aqui a doença é localizada.",
+   "D": "Errada. O 2A exige mais de 4 cm.",
+   "E": "Errada. O 4 tem líquido difuso com gás livre a distância."
+  },
+  "perola": "O ponto de corte varia entre diretrizes (de 3 a 5 cm). Se a banca citar Hinchey: abscesso pericólico é I; abscesso pélvico ou a distância é II.",
+  "evidencias": "• WSES. 2020 update of the guidelines for acute colonic diverticulitis. World J Emerg Surg 2020;15:32.\n• Imagem: Hellerhoff. “03-Sigmadivertikulitis CT ax 001 Kleiner Abszess.png”. Arquivo original. Licença CC BY-SA 3.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 5
+ },
+ {
+  "n": 6,
+  "enunciado": "Homem de 29 anos tem dor que migrou para a fossa ilíaca direita há 20 horas, náuseas e T 38 °C. PA 122 x 74 mmHg, defesa localizada. Na tomografia, a medida indicada é de 17,1 mm. O laudo não descreve coleção, gás fora da alça nem fecalito. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Ileíte terminal; corticoide e colonoscopia.",
+   "B": "Apendicite aguda não complicada; apendicectomia laparoscópica na próxima oportunidade, em até 24 horas.",
+   "C": "Apendicite com abscesso; drenagem percutânea e apendicectomia de intervalo.",
+   "D": "Apendicite aguda não complicada; antibiótico oral em casa, sem seguimento, pois a recidiva é igual à da cirurgia.",
+   "E": "Diverticulite de ceco; hemicolectomia direita de urgência."
+  },
+  "gabarito": "B",
+  "tema": "Urgência abdominal — Apendicite aguda",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/6.jpg",
+   "credito": "Imagem: James Heilman, MD. Licença CC BY-SA 3.0. Redimensionada; ver referência 6.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "O apêndice mede 17,1 mm (o habitual é até cerca de 6 mm) e não há sinais de complicação. A WSES recomenda apendicectomia laparoscópica na próxima lista disponível, em até 24 horas, evitando atrasos desnecessários.",
+  "analise": {
+   "A": "Errada. A estrutura medida é o apêndice, e a clínica é típica.",
+   "C": "Errada. Não há coleção.",
+   "D": "Errada. Antibiótico é opção em casos selecionados sem fecalito, mas a recidiva é maior e exige seguimento.",
+   "E": "Errada. O achado é apendicular."
+  },
+  "perola": "Antibiótico isolado exige paciente informado sobre a recidiva, sem fecalito e com seguimento garantido.",
+  "evidencias": "• WSES. Jerusalem guidelines: 2020 update. World J Emerg Surg 2020;15:27.\n• Imagem: James Heilman, MD. “CAT scan demonstrating acute appendicitis.jpg”. Arquivo original. Licença CC BY-SA 3.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 6
+ },
+ {
+  "n": 7,
+  "enunciado": "Homem de 34 anos, politraumatizado e em ventilação mecânica, evolui de repente com PA 70 x 40 mmHg, FC 138 bpm, SatO2 82% e aumento da pressão de via aérea. O murmúrio está abolido à esquerda. A radiografia feita no leito está abaixo. Qual é a afirmação correta?",
+  "alternativas": {
+   "A": "A descompressão torácica à esquerda deve ser imediata, com base no exame clínico, seguida de drenagem.",
+   "B": "A tomografia de tórax deve confirmar o achado e afastar contusão pulmonar antes de qualquer procedimento invasivo.",
+   "C": "A pericardiocentese é o primeiro passo.",
+   "D": "A infusão de 2 litros de cristaloide deve vir antes da descompressão.",
+   "E": "A toracotomia de reanimação está indicada neste momento."
+  },
+  "gabarito": "A",
+  "tema": "Trauma — Pneumotórax hipertensivo",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/7.jpg",
+   "credito": "Imagem: James Heilman, MD. Licença CC BY-SA 3.0. Redimensionada; ver referência 7.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Hipertransparência à esquerda com desvio do mediastino para a direita, em paciente ventilado e em choque, é pneumotórax hipertensivo. O diagnóstico é clínico, e o tratamento não deve esperar a imagem. Depois da descompressão, faz-se a drenagem em selo d’água.",
+  "analise": {
+   "B": "Errada. Atrasa o tratamento de uma causa de morte em minutos.",
+   "C": "Errada. No tamponamento, o murmúrio está presente e não há desvio do mediastino.",
+   "D": "Errada. O choque é obstrutivo; volume não resolve a causa.",
+   "E": "Errada. É para parada cardíaca em situações selecionadas."
+  },
+  "perola": "No adulto, descomprima no 4º ou 5º espaço intercostal, na altura da linha axilar média; o 2º espaço deixou de ser a primeira escolha. Se já houver dreno, veja se está obstruído ou fora de posição.",
+  "evidencias": "• MSD Manual Professional. Tension pneumothorax (rev. maio de 2026).\n• Imagem: James Heilman, MD. “Tensionpneumo.png”. Arquivo original. Licença CC BY-SA 3.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 7
+ },
+ {
+  "n": 8,
+  "enunciado": "Homem de 25 anos caiu de moto sem capacete, perdeu a consciência por instantes e chegou lúcido. Uma hora depois, tem Glasgow 8 e pupila esquerda dilatada. A tomografia está abaixo. Qual é o diagnóstico da lesão principal, indicada pela seta, e a conduta?",
+  "alternativas": {
+   "A": "Hematoma subdural crônico; trepanação eletiva.",
+   "B": "Hemorragia subaracnóidea; angiografia cerebral.",
+   "C": "Contusão cerebral; nova tomografia em 6 horas.",
+   "D": "Hematoma epidural à esquerda; tratamento conservador com tomografia seriada, pois só se opera acima de 60 cm³.",
+   "E": "Hematoma epidural à esquerda; via aérea definitiva e evacuação cirúrgica o mais rápido possível."
+  },
+  "gabarito": "E",
+  "tema": "Trauma — Hematoma epidural",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/8.jpg",
+   "credito": "Imagem: James Heilman, MD. Licença CC BY-SA 4.0. Redimensionada; ver referência 8.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Coleção hiperdensa e biconvexa junto à calota é hematoma epidural. O intervalo lúcido seguido de coma com anisocoria indica herniação iminente. A recomendação é operar o quanto antes o paciente com Glasgow abaixo de 9 e anisocoria.",
+  "analise": {
+   "A": "Errada. O subdural é em crescente, e o crônico é hipodenso.",
+   "B": "Errada. O sangue estaria em cisternas e sulcos.",
+   "C": "Errada. Não explica a coleção extra-axial.",
+   "D": "Errada. O corte é 30 cm³, com qualquer Glasgow."
+  },
+  "perola": "Pode observar se tiver tudo isto: menos de 30 cm³, espessura menor que 15 mm, desvio menor que 5 mm, Glasgow acima de 8 e sem déficit focal.",
+  "evidencias": "• Bullock MR et al. Surgical management of acute epidural hematomas. Neurosurgery 2006;58(3 Suppl):S7-15.\n• Imagem: James Heilman, MD. “EpiduralHematoma.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 8
+ },
+ {
+  "n": 9,
+  "enunciado": "Homem de 74 anos, tabagista, tem dor lombar esquerda súbita e síncope. Está consciente, com PA 92 x 58 mmHg, FC 108 bpm e massa abdominal pulsátil. A tomografia está abaixo: a seta aberta indica a aorta e a seta fechada, o retroperitônio. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Analgesia e tomografia para cálculo ureteral.",
+   "B": "Correção eletiva do aneurisma em 30 dias, por estar íntegro.",
+   "C": "Betabloqueador e internação, por dissecção tipo B não complicada.",
+   "D": "Hipotensão permissiva e correção imediata do aneurisma roto, por via endovascular se a anatomia permitir.",
+   "E": "Cristaloide em volume suficiente para PA sistólica de 120 mmHg, antes de chamar a equipe cirúrgica e definir a via."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia vascular — Aneurisma roto da aorta abdominal",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/9.jpg",
+   "credito": "Imagem: James Heilman, MD. Licença CC BY-SA 3.0. Redimensionada; ver referência 9.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Aneurisma da aorta abdominal com sangue no retroperitônio à esquerda é ruptura. No paciente consciente, tolera-se pressão mais baixa para não aumentar o sangramento. A tomografia define se a anatomia serve para reparo endovascular, preferido quando possível.",
+  "analise": {
+   "A": "Errada. A massa pulsátil e a imagem já explicam o quadro.",
+   "B": "Errada. Há hematoma fora da aorta.",
+   "C": "Errada. Não há flap de dissecção na imagem.",
+   "E": "Errada. Volume em excesso piora o sangramento e atrasa o controle."
+  },
+  "perola": "Dor lombar, hipotensão e massa pulsátil: pense em ruptura antes de cólica renal. Instável sem condição de tomografia vai direto para a sala.",
+  "evidencias": "• ESVS 2024. Eur J Vasc Endovasc Surg 2024;67:192-331; ACC/AHA Aortic Disease Guideline 2022.\n• Imagem: James Heilman, MD. “RupturedAAA.png”. Arquivo original. Licença CC BY-SA 3.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 9
+ },
+ {
+  "n": 10,
+  "enunciado": "Homem de 81 anos, com doença pulmonar obstrutiva crônica grave (ASA IV), tem vômitos e distensão há 4 dias. Foi reanimado e está estável. Radiografia em decúbito lateral e tomografia abaixo. O laudo descreve comunicação entre vesícula e duodeno e cálculo impactado no delgado, sem gás na via biliar. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Sonda nasogástrica e observação por 5 dias, por obstrução por brida.",
+   "B": "Enterolitotomia, colecistectomia e fechamento da fístula no mesmo ato, obrigatórios em todos os casos.",
+   "C": "Enterolitotomia isolada; abordar vesícula e fístula depois, só se for necessário.",
+   "D": "CPRE para retirada do cálculo.",
+   "E": "Ressecção intestinal oncológica, por intussuscepção."
+  },
+  "gabarito": "C",
+  "tema": "Urgência abdominal — Íleo biliar",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/10.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 4.0. Redimensionada; ver referência 10.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "É íleo biliar: cálculo que passou por fístula colecistoduodenal e parou no delgado. No idoso de alto risco, a prioridade é desobstruir com enterolitotomia. Em revisão de 1.001 casos, a mortalidade foi de 11,7% com enterolitotomia simples e de 16,9% com o procedimento em um tempo.",
+  "analise": {
+   "A": "Errada. O cálculo impactado não costuma passar.",
+   "B": "Errada. O tempo único fica para pacientes selecionados, estáveis e de baixo risco.",
+   "D": "Errada. O cálculo está no intestino, fora do alcance.",
+   "E": "Errada. A imagem em anel calcificado é o cálculo."
+  },
+  "perola": "A tríade de Rigler (pneumobilia, cálculo ectópico e obstrução) pode vir incompleta. Neste exame real não há pneumobilia.",
+  "evidencias": "• Reisner RM, Cohen JR. Gallstone ileus: a review of 1001 reported cases. Am Surg 1994;60:441-6.\n• Imagem: Hellerhoff. “Gallensteinileus 86M - CR und CT - 001.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 10
+ },
+ {
+  "n": 11,
+  "enunciado": "Mulher de 43 anos tem dor em hipocôndrio direito e icterícia flutuante. Bilirrubina total 5,2 mg/dL, fosfatase alcalina e gama-GT elevadas, sem febre nem leucocitose. A colangiorressonância está abaixo, com quatro estruturas marcadas. Qual é a melhor interpretação e conduta?",
+  "alternativas": {
+   "A": "Estrutura “b”: cálculos no colédoco; CPRE com extração e colecistectomia laparoscópica em até 2 semanas.",
+   "B": "Estrutura “a”: tumor de vesícula; colecistectomia radical.",
+   "C": "Estrutura “c”: ducto pancreático com neoplasia intraductal; duodenopancreatectomia.",
+   "D": "Estrutura “d”: fístula colecistoduodenal; correção cirúrgica.",
+   "E": "Estrutura “b”: cálculos no colédoco; colecistectomia laparoscópica isolada, sem abordar a via biliar, pois os cálculos migram."
+  },
+  "gabarito": "A",
+  "tema": "Fígado, vias biliares e pâncreas — Coledocolitíase",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/11.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 3.0. Redimensionada; ver referência 11.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "As falhas de enchimento em “b”, no colédoco distal, são cálculos; em “a”, há cálculos na vesícula. A ESGE recomenda retirar os cálculos do colédoco e fazer a colecistectomia em até 2 semanas da CPRE, para reduzir conversão e novos eventos biliares.",
+  "analise": {
+   "B": "Errada. São cálculos dentro da vesícula.",
+   "C": "Errada. “c” é o ducto pancreático, fino e normal na imagem.",
+   "D": "Errada. “d” é líquido no duodeno.",
+   "E": "Errada. Deixaria a causa da icterícia."
+  },
+  "perola": "A exploração laparoscópica da via biliar no mesmo ato também é aceita onde há experiência.",
+  "evidencias": "• ESGE. Endoscopic management of common bile duct stones. Endoscopy 2019;51:472-91.\n• Imagem: Hellerhoff. “MRCP Choledocholithiasis.jpg”. Arquivo original. Licença CC BY-SA 3.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 11
+ },
+ {
+  "n": 12,
+  "enunciado": "Homem de 55 anos, ASA II, tem dor contínua em hipocôndrio direito há 4 dias. T 38,4 °C, leucócitos 19.200/mm³, sem disfunção orgânica. O ultrassom está abaixo (parede de 0,58 cm e cálculos com sombra acústica). Pelas Diretrizes de Tóquio 2018, qual é a gravidade e a conduta?",
+  "alternativas": {
+   "A": "Grau I; analgesia e cirurgia após 8 semanas.",
+   "B": "Grau III; colecistostomia percutânea.",
+   "C": "Grau II; antibiótico e colecistectomia laparoscópica precoce em centro com experiência.",
+   "D": "Grau II; antibiótico e colecistostomia percutânea, pois mais de 72 horas de dor contraindicam a cirurgia.",
+   "E": "Grau III; CPRE de urgência."
+  },
+  "gabarito": "C",
+  "tema": "Fígado, vias biliares e pâncreas — Colecistite aguda (Tóquio)",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/12.jpg",
+   "credito": "Imagem: Cerevisae. Licença CC BY-SA 4.0. Redimensionada; ver referência 12.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Mais de 72 horas de sintomas e leucócitos acima de 18.000/mm³ definem grau II; basta um critério. Sem disfunção orgânica, não é grau III. Em paciente com condição clínica, Tóquio 2018 propõe colecistectomia laparoscópica precoce, qualquer que seja o tempo de sintomas.",
+  "analise": {
+   "A": "Errada. Há dois critérios de grau II.",
+   "B": "Errada. Grau III exige disfunção orgânica.",
+   "D": "Errada. O tempo de dor classifica, mas não contraindica a cirurgia.",
+   "E": "Errada. Não há disfunção nem sinal de cálculo no colédoco."
+  },
+  "perola": "Grau II: leucócitos acima de 18.000, massa palpável dolorosa, mais de 72 horas ou inflamação local acentuada.",
+  "evidencias": "• Okamoto K et al. Tokyo Guidelines 2018: flowchart for acute cholecystitis. J Hepatobiliary Pancreat Sci 2018;25:55-72.\n• Imagem: Cerevisae. “Acute cholecystitis as seen on ultrasound axial view.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 12
+ },
+ {
+  "n": 13,
+  "enunciado": "Homem de 24 anos sofreu colisão de moto e tem dor em hipocôndrio esquerdo. PA 122 x 74 mmHg, FC 84 bpm, Hb 13,1 g/dL, sem peritonite e sem outras lesões. Na tomografia (área circulada), o laudo descreve laceração esplênica e líquido ao redor, sem extravasamento de contraste. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Esplenectomia imediata, indicada em toda laceração.",
+   "B": "Laparotomia exploradora, pois líquido livre com lesão esplênica indica cirurgia mesmo no paciente estável.",
+   "C": "Alta com retorno em 7 dias.",
+   "D": "Lavado peritoneal para decidir a cirurgia.",
+   "E": "Tratamento não operatório monitorizado, com hemoglobina seriada, cirurgia e angiografia disponíveis."
+  },
+  "gabarito": "E",
+  "tema": "Trauma — Trauma esplênico",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/13.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 3.0. Redimensionada; ver referência 13.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Estabilidade hemodinâmica, ausência de peritonite e de outras lesões cirúrgicas permitem tratamento não operatório. Ele exige local com monitorização, sala cirúrgica, sangue e angiografia. A decisão vem da fisiologia do paciente, e não só do grau da lesão.",
+  "analise": {
+   "A": "Errada. Hoje a maioria dos pacientes estáveis preserva o baço.",
+   "B": "Errada. Líquido livre com lesão esplênica conhecida não obriga a operar o paciente estável.",
+   "C": "Errada. Há risco de sangramento tardio.",
+   "D": "Errada. A tomografia já deu o diagnóstico."
+  },
+  "perola": "Extravasamento de contraste em paciente estável: angioembolização. Instabilidade que não responde: laparotomia.",
+  "evidencias": "• WSES. Splenic trauma guidelines. World J Emerg Surg 2017;12:40; consenso de seguimento, 2022;17:52.\n• Imagem: Hellerhoff. “Milzruptur - Computertomographie axial - pv-Kontrastphase 001.jpg”. Arquivo original. Licença CC BY-SA 3.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 13
+ },
+ {
+  "n": 14,
+  "enunciado": "Homem de 80 kg sofreu queimadura por chama às 8 h e chegou às 10 h, sem ter recebido volume. A área queimada (2º e 3º graus) está na figura. Use a regra dos nove e 2 mL/kg/%SCQ, com metade nas primeiras 8 horas após a queimadura. Qual é a superfície queimada, o volume em 24 horas e a velocidade até as 16 h?",
+  "alternativas": {
+   "A": "18%; 2.880 mL; 240 mL/h.",
+   "B": "27%; 4.320 mL; 270 mL/h.",
+   "C": "27%; 8.640 mL; 720 mL/h.",
+   "D": "27%; 4.320 mL; 360 mL/h.",
+   "E": "36%; 5.760 mL; 480 mL/h."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia plástica, pele e queimaduras — Reposição volêmica no queimado",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/14.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "Tronco anterior (18%) + membro superior direito inteiro, frente e costas (9%) = 27%. Volume: 2 x 80 x 27 = 4.320 mL. Metade é 2.160 mL até as 16 h. Como restam 6 horas, a velocidade é 2.160 / 6 = 360 mL/h.",
+  "analise": {
+   "A": "Errada. Esquece o membro superior.",
+   "B": "Errada. Divide por 8 horas e ignora as 2 horas já perdidas.",
+   "C": "Errada. Usa 4 mL/kg (Parkland), e não o coeficiente pedido.",
+   "E": "Errada. Soma área que não está queimada."
+  },
+  "perola": "O relógio começa na hora da queimadura, não na chegada. O cálculo é só o ponto de partida: ajuste pela diurese (0,5 mL/kg/h no adulto).",
+  "evidencias": "• American Burn Association. Resuscitation guidelines (Am Fam Physician, ago. 2025).",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 14
+ },
+ {
+  "n": 15,
+  "enunciado": "Homem de 24 anos foi ferido por faca no ponto X, com violação do platisma. PA 128 x 78 mmHg, FC 84 bpm, SatO2 98%. Não há sangramento ativo, hematoma em expansão, frêmito, sopro, borbulhamento, disfonia ou déficit neurológico. Qual é a zona da lesão e a melhor conduta?",
+  "alternativas": {
+   "A": "Zona I; esternotomia imediata.",
+   "B": "Zona II; angiotomografia cervical, com exploração conforme os achados.",
+   "C": "Zona II; cervicotomia exploradora obrigatória, por causa da localização.",
+   "D": "Zona III; ligadura da carótida externa.",
+   "E": "Zona II; sutura na emergência e alta, por não haver sinais maiores."
+  },
+  "gabarito": "B",
+  "tema": "Trauma — Trauma cervical penetrante",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/15.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "O ponto X está entre a cartilagem cricoide e o ângulo da mandíbula: zona II. Paciente estável e sem sinais maiores deve fazer angiotomografia, seja qual for a zona. A exploração de rotina da zona II gera muitas cervicotomias sem lesão.",
+  "analise": {
+   "A": "Errada. A zona I fica abaixo da cricoide, e não há indicação imediata.",
+   "C": "Errada. É a conduta antiga, baseada só na zona.",
+   "D": "Errada. A zona III fica acima do ângulo da mandíbula.",
+   "E": "Errada. Platisma violado exige investigação."
+  },
+  "perola": "Sinal maior (sangramento ativo, hematoma em expansão, choque, ar pela ferida) leva à sala cirúrgica em qualquer zona.",
+  "evidencias": "• Nowicki JL et al. Penetrating neck injury: a guide to evaluation and management. Ann R Coll Surg Engl 2018;100:6-11.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 15
+ },
+ {
+  "n": 16,
+  "enunciado": "A figura mostra o padrão vascular de um músculo que pode ser elevado pelo pedículo calibroso ou, de forma reversa, pelos pedículos menores. Qual é o tipo na classificação de Mathes e Nahai e um exemplo correto?",
+  "alternativas": {
+   "A": "Tipo I; tensor da fáscia lata.",
+   "B": "Tipo II; grácil.",
+   "C": "Tipo III; reto do abdome.",
+   "D": "Tipo IV; sartório.",
+   "E": "Tipo V; grande dorsal."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia plástica, pele e queimaduras — Classificação de Mathes e Nahai",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/16.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "Um pedículo dominante e pedículos segmentares secundários, estes capazes de manter o músculo quando o dominante é ligado, definem o tipo V. Os exemplos clássicos são o grande dorsal e o peitoral maior.",
+  "analise": {
+   "A": "Errada. Tipo I tem pedículo único.",
+   "B": "Errada. No tipo II, os pedículos menores não mantêm o músculo inteiro sozinhos.",
+   "C": "Errada. Tipo III tem dois pedículos dominantes.",
+   "D": "Errada. Tipo IV só tem pedículos segmentares."
+  },
+  "perola": "Compare II e V: os dois têm um pedículo dominante e outros menores. Só o V permite o retalho reverso com base nos menores.",
+  "evidencias": "• Mathes SJ, Nahai F. Plast Reconstr Surg 1981;67:177-87.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 16
+ },
+ {
+  "n": 17,
+  "enunciado": "Uma brida cicatricial de 4 cm (AB) será tratada com a zetaplastia da figura, com três ramos iguais. Qual é o ganho teórico de comprimento e a mudança de direção do ramo central?",
+  "alternativas": {
+   "A": "75%, para cerca de 7 cm; rotação de 90°.",
+   "B": "50%, para cerca de 6 cm; rotação de 60°.",
+   "C": "25%, para cerca de 5 cm; rotação de 45°.",
+   "D": "100%, para cerca de 8 cm; rotação de 90°.",
+   "E": "75%, para cerca de 7 cm; sem mudança de direção."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia plástica, pele e queimaduras — Zetaplastia",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/17.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "Com ângulos de 60°, o ganho teórico é de cerca de 75%: 4 x 1,75 = 7 cm. Depois da transposição dos retalhos, o ramo central gira 90°. O ganho real costuma ser menor que o teórico, por causa da elasticidade da pele.",
+  "analise": {
+   "B": "Errada. Corresponde a ângulos de 45°.",
+   "C": "Errada. Corresponde a ângulos de 30°.",
+   "D": "Errada. Corresponde a ângulos de 75°, difíceis de transpor.",
+   "E": "Errada. A mudança de direção é parte do efeito da técnica."
+  },
+  "perola": "Memorize a sequência: 30°, 45° e 60° dão 25%, 50% e 75%. Os três ramos precisam ter o mesmo comprimento.",
+  "evidencias": "• Salam GA, Amin JP. The basic Z-plasty. Am Fam Physician 2003;67:2329-32.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 17
+ },
+ {
+  "n": 18,
+  "enunciado": "Recém-nascido a termo, de 2.900 g, tem sialorreia e engasgo na primeira mamada. A sonda orogástrica para a 10 cm, e a radiografia mostra gás no estômago. A anatomia está na figura. Qual é o tipo na classificação de Gross e a conduta?",
+  "alternativas": {
+   "A": "Tipo A; gastrostomia e anastomose tardia, pois não há fístula.",
+   "B": "Tipo B; ligadura isolada da fístula proximal.",
+   "C": "Tipo C; aspiração do coto proximal, ecocardiograma e, com a criança estável, ligadura da fístula e anastomose primária.",
+   "D": "Tipo D; ligadura das duas fístulas, proximal e distal.",
+   "E": "Tipo E; correção da fístula por via cervical, sem anastomose esofágica."
+  },
+  "gabarito": "C",
+  "tema": "Cirurgia pediátrica — Atresia de esôfago",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/18.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "Coto proximal cego e fístula entre traqueia e esôfago distal formam o tipo C, o mais comum (cerca de 84%). O gás no estômago prova a fístula distal. Antes da correção: aspiração contínua do coto, cabeceira elevada e ecocardiograma, que avalia cardiopatia e o lado do arco aórtico.",
+  "analise": {
+   "A": "Errada. No tipo A não há fístula, e o abdome não tem gás.",
+   "B": "Errada. A fístula seria proximal, e também não haveria gás no abdome.",
+   "D": "Errada. Haveria fístula nos dois segmentos.",
+   "E": "Errada. Não há atresia, e a sonda passaria."
+  },
+  "perola": "Pesquise VACTERL. Evite ventilação com pressão alta antes de ligar a fístula: o ar distende o estômago.",
+  "evidencias": "• StatPearls. Tracheoesophageal fistula (NBK535376) e Esophageal atresia (NBK560848).",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 18
+ },
+ {
+  "n": 19,
+  "enunciado": "Homem de 63 anos tem icterícia progressiva e indolor. A colangiografia está esquematizada na figura. Não há metástases nem invasão vascular, e o futuro remanescente hepático esquerdo é suficiente. Qual é o tipo de Bismuth-Corlette e a cirurgia mais adequada?",
+  "alternativas": {
+   "A": "Tipo I; duodenopancreatectomia.",
+   "B": "Tipo II; ressecção isolada da via biliar.",
+   "C": "Tipo IIIa; hepatectomia direita com lobo caudado e via biliar extra-hepática.",
+   "D": "Tipo IIIb; hepatectomia esquerda com lobo caudado e via biliar extra-hepática, com linfadenectomia.",
+   "E": "Tipo IV; prótese biliar, por ser sempre irressecável."
+  },
+  "gabarito": "C",
+  "tema": "Fígado, vias biliares e pâncreas — Bismuth-Corlette",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/19.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "A lesão ocupa a confluência e avança pelo ducto direito até os ramos secundários, com o ducto esquerdo livre: tipo IIIa. Para margem livre, faz-se hepatectomia direita com ressecção do caudado, da via biliar extra-hepática e linfadenectomia, com reconstrução em Y de Roux.",
+  "analise": {
+   "A": "Errada. Tipo I fica abaixo da confluência.",
+   "B": "Errada. Tipo II atinge a confluência sem chegar aos ramos secundários.",
+   "D": "Errada. Tipo IIIb avança para a esquerda.",
+   "E": "Errada. Tipo IV atinge os dois lados, e nem todo tipo IV é irressecável."
+  },
+  "perola": "IIIa = direita, IIIb = esquerda. O caudado drena perto da confluência, por isso entra na ressecção.",
+  "evidencias": "• Caudate lobe excision in hilar cholangiocarcinoma. HPB (Oxford) 2005;7:263-7; Ann Surg Oncol 2024;31:5636-7.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 19
+ },
+ {
+  "n": 20,
+  "enunciado": "Mulher de 36 anos, operada de bypass gástrico em Y de Roux há 14 meses, tem dor epigástrica intensa há 10 horas, quase sem vômitos. FC 118 bpm, amilase elevada. A tomografia, esquematizada na figura, mostra dilatação de 3 e 4 e calibre normal de 2 e 5. Qual é o diagnóstico e a conduta?",
+  "alternativas": {
+   "A": "Obstrução da alça alimentar; sonda nasogástrica e observação.",
+   "B": "Obstrução da alça biliopancreática, em alça fechada; exploração cirúrgica de urgência.",
+   "C": "Úlcera marginal; inibidor de bomba de prótons e alta.",
+   "D": "Obstrução do canal comum; contraste hidrossolúvel por sonda nasogástrica e observação por 48 horas.",
+   "E": "Pancreatite aguda biliar; hidratação e dieta precoce."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia bariátrica — Obstrução após bypass gástrico",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/20.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "O estômago excluído (3) e a alça biliopancreática (4) estão dilatados, com alça alimentar (2) e canal comum (5) normais. A obstrução é na alça biliopancreática, que forma alça fechada: a secreção não tem saída, e há risco de isquemia e perfuração. A cirurgia é urgente.",
+  "analise": {
+   "A": "Errada. A alça 2 está normal, e a sonda não alcança o estômago excluído.",
+   "C": "Errada. Não explica a dilatação de 3 e 4.",
+   "D": "Errada. Dilataria também a alça alimentar.",
+   "E": "Errada. A amilase sobe pela própria obstrução."
+  },
+  "perola": "Bypass com dor forte, poucos vômitos e amilase alta: pense em alça biliopancreática. Vômito ausente não afasta obstrução.",
+  "evidencias": "• UEG Education. Failing to recognize an internal hernia after RYGB; Arapis K et al. PMC5392841.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 20
+ },
+ {
+  "n": 21,
+  "enunciado": "Homem de 38 anos sofre colisão de moto. Chega com dispneia, murmúrio abolido e macicez à esquerda, PA 92 x 60 mmHg e FC 118 bpm. A radiografia, feita com ele deitado, está abaixo. O dreno de tórax elimina 700 mL de sangue na hora e, depois, 250 mL por hora durante 3 horas, com nova queda da pressão e necessidade de transfusão. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Trocar o dreno por um mais calibroso e observar, pois só se opera quando a saída inicial passa de 1.500 mL.",
+   "B": "Clampear o dreno para tamponar o sangramento e repetir a radiografia em 6 horas.",
+   "C": "Toracotomia de urgência para controle do sangramento.",
+   "D": "Fibrinolítico intrapleural pelo dreno, para evitar hemotórax retido, e fisioterapia respiratória.",
+   "E": "Toracocenteses de alívio seriadas, guiadas por ultrassom."
+  },
+  "gabarito": "C",
+  "tema": "Trauma — Hemotórax com sangramento persistente",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/21.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 4.0. Redimensionada; ver referência 21.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "O hemitórax esquerdo está velado, com faixa densa junto à parede e desvio do mediastino para a direita: é hemotórax. Com o paciente deitado, o sangue se espalha para trás e não forma nível. A saída inicial não chegou a 1.500 mL, mas o débito acima de 200 mL por hora por 2 a 4 horas, com instabilidade e transfusão, também indica toracotomia.",
+  "analise": {
+   "A": "Errada. O volume inicial é só um dos critérios; o débito contínuo com repercussão também conta.",
+   "B": "Errada. Clampear esconde a perda e pode levar a hemotórax hipertensivo.",
+   "D": "Errada. Serve para hemotórax retido, dias depois, sem sangramento ativo.",
+   "E": "Errada. Não controla o sangramento nem esvazia bem o tórax."
+  },
+  "perola": "Decore os dois gatilhos: mais de 1.500 mL na drenagem ou mais de 200 mL por hora por 2 a 4 horas com repercussão. A decisão segue o estado do paciente, não só o número.",
+  "evidencias": "• MSD Manual Professional. Hemothorax (rev. maio de 2026); AAST. Massive hemothorax.\n• Imagem: Hellerhoff. “Haematothorax links 59M - CR ap - 001.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 21
+ },
+ {
+  "n": 22,
+  "enunciado": "Homem de 45 anos, motorista, sofre colisão lateral. Está estável, com dor no hemitórax esquerdo e sem peritonite. O FAST é negativo. Um corte da tomografia, na altura da base do tórax, está abaixo. Qual é o diagnóstico e a melhor conduta?",
+  "alternativas": {
+   "A": "Ruptura do diafragma esquerdo com herniação de vísceras; redução e reparo por via abdominal.",
+   "B": "Hemotórax coagulado à esquerda; drenagem imediata com trocarte no 5º espaço intercostal.",
+   "C": "Eventração congênita do diafragma; seguimento ambulatorial, sem necessidade de cirurgia.",
+   "D": "Ruptura do diafragma esquerdo; toracotomia como via de escolha, porque expõe melhor o baço e o intestino.",
+   "E": "Ruptura do diafragma esquerdo; tratamento conservador com nova tomografia em 6 semanas, pois a lesão cicatriza sozinha."
+  },
+  "gabarito": "A",
+  "tema": "Trauma — Ruptura traumática do diafragma",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/22.jpg",
+   "credito": "Imagem: Rashid F, Chakrabarty MM, Singh R, Iftikhar SY. World J Emerg Surg 2009;4:32. Licença CC BY 2.0. Redimensionada; ver referência 22.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Há gordura e alça com gás dentro do hemitórax esquerdo, ao lado do coração. Depois de trauma contuso, isso é ruptura do diafragma com herniação. Na fase aguda, a via abdominal é preferida porque permite reduzir o conteúdo e procurar lesões associadas, que são frequentes. A laparoscopia é opção no paciente estável.",
+  "analise": {
+   "B": "Errada. O trocarte às cegas pode perfurar a víscera herniada.",
+   "C": "Errada. O conteúdo atravessou o diafragma depois de um trauma de alta energia.",
+   "D": "Errada. O tórax não dá bom acesso às lesões abdominais; fica para casos selecionados, em geral tardios.",
+   "E": "Errada. A pressão negativa do tórax mantém a hérnia, com risco de estrangulamento."
+  },
+  "perola": "Do lado esquerdo não há fígado para proteger o diafragma, e a herniação aparece mais. Se precisar drenar o tórax, explore o trajeto com o dedo antes de passar o dreno.",
+  "evidencias": "• EAST. Evaluation and management of traumatic diaphragmatic injuries. J Trauma Acute Care Surg 2018;85:198-207.\n• Imagem: Rashid F, Chakrabarty MM, Singh R, Iftikhar SY. World J Emerg Surg 2009;4:32. “PMC2739847 1749-7922-4-32-2.png”. Arquivo original. Licença CC BY 2.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 22
+ },
+ {
+  "n": 23,
+  "enunciado": "Mulher de 66 anos cai da escada. O Glasgow era 13 no local e agora é 10, com pupilas iguais e reativas. A tomografia sem contraste está abaixo. Considere espessura máxima de 16 mm e desvio da linha média de 9 mm. Qual é o diagnóstico e a conduta?",
+  "alternativas": {
+   "A": "Hematoma epidural; craniotomia apenas se o Glasgow cair abaixo de 9.",
+   "B": "Hematoma subdural agudo; observação em UTI, pois Glasgow acima de 8 afasta a indicação de cirurgia.",
+   "C": "Hematoma subdural crônico; trepanação eletiva com dreno.",
+   "D": "Contusão cerebral hemorrágica; corticoide em dose alta e monitorização da pressão intracraniana.",
+   "E": "Hematoma subdural agudo; evacuação cirúrgica o mais cedo possível."
+  },
+  "gabarito": "E",
+  "tema": "Trauma — Hematoma subdural agudo",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/23.jpg",
+   "credito": "Imagem: James Heilman, MD. Licença CC BY-SA 3.0. Redimensionada; ver referência 23.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "A coleção é hiperdensa, em crescente, e acompanha a convexidade por uma área extensa, sem parar nas suturas. É um hematoma subdural agudo. Espessura maior que 10 mm ou desvio maior que 5 mm indicam evacuação com qualquer Glasgow.",
+  "analise": {
+   "A": "Errada. O epidural é biconvexo e costuma parar nas suturas.",
+   "B": "Errada. O tamanho e o desvio já indicam cirurgia, mesmo com Glasgow 10.",
+   "C": "Errada. O crônico é hipodenso.",
+   "D": "Errada. A coleção está fora do cérebro, e corticoide não é indicado no trauma de crânio."
+  },
+  "perola": "Compare com o epidural: lá o corte é volume maior que 30 cm³. No subdural são 10 mm de espessura ou 5 mm de desvio.",
+  "evidencias": "• Bullock MR e cols. Surgical management of acute subdural hematomas. Neurosurgery 2006;58(3 Suppl):S16-24.\n• Imagem: James Heilman, MD. “Subduralandherniation.PNG”. Arquivo original. Licença CC BY-SA 3.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 23
+ },
+ {
+  "n": 24,
+  "enunciado": "Mulher de 24 anos é atropelada. Depois de 500 mL de cristaloide, mantém PA 118 x 72 mmHg, FC 92 bpm e lactato de 1,8 mmol/L. O abdome é doloroso à direita, sem peritonite. A tomografia com contraste está abaixo; o laudo descreve laceração hepática grau IV (AAST), sem extravasamento de contraste. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Laparotomia imediata, porque lesões hepáticas grau IV e V são sempre cirúrgicas.",
+   "B": "Tratamento não operatório em leito monitorizado, com exames seriados e centro cirúrgico disponível.",
+   "C": "Embolização da artéria hepática comum, obrigatória em toda lesão grau IV, mesmo sem extravasamento.",
+   "D": "Alta em 24 horas se a hemoglobina estiver estável, com retorno em uma semana.",
+   "E": "Hepatectomia direita de urgência, para prevenir sangramento tardio e fístula biliar."
+  },
+  "gabarito": "B",
+  "tema": "Trauma — Trauma hepático",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/24.jpg",
+   "credito": "Imagem: James Heilman, MD. Licença CC BY-SA 4.0. Redimensionada; ver referência 24.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "A tomografia mostra área irregular e hipodensa no lobo direito, compatível com a laceração descrita. O que decide a conduta é a hemodinâmica, não o grau isolado. Estável, sem peritonite e sem extravasamento, a paciente é candidata ao tratamento não operatório, desde que haja monitorização, equipe cirúrgica e angiografia acessíveis.",
+  "analise": {
+   "A": "Errada. O grau alto aumenta o risco de falha, mas não obriga a operar a paciente estável.",
+   "C": "Errada. A angioembolização se aplica quando há extravasamento de contraste.",
+   "D": "Errada. Lesão grave exige internação e vigilância prolongada.",
+   "E": "Errada. Ressecção anatômica é exceção no trauma."
+  },
+  "perola": "Na classificação da WSES, AAST IV ou V estável é grau III. Qualquer lesão com instabilidade é grau IV e vai para cirurgia.",
+  "evidencias": "• WSES. Liver trauma: 2020 guidelines. World J Emerg Surg 2020;15:24.\n• Imagem: James Heilman, MD. “Grade4LiverLac.png”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 24
+ },
+ {
+  "n": 25,
+  "enunciado": "Homem de 62 anos, hipertenso, tem dor torácica súbita e intensa, irradiada para o dorso. PA 178 x 100 mmHg no braço direito e 146 x 88 mmHg no esquerdo, FC 104 bpm. O eletrocardiograma não mostra isquemia. A angiotomografia está abaixo, com seta. Qual é o diagnóstico e a conduta?",
+  "alternativas": {
+   "A": "Dissecção tipo B de Stanford; controle da pressão e tratamento clínico, com imagem seriada.",
+   "B": "Dissecção tipo A de Stanford; nitroprussiato isolado e cirurgia eletiva em 14 dias.",
+   "C": "Tromboembolismo pulmonar central; trombólise sistêmica imediata.",
+   "D": "Dissecção tipo A de Stanford; betabloqueador intravenoso, analgesia e cirurgia de emergência.",
+   "E": "Dissecção tipo A de Stanford; endoprótese na aorta descendente como tratamento de escolha."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia vascular — Dissecção aguda da aorta",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/25.jpg",
+   "credito": "Imagem: James Heilman, MD. Licença CC BY-SA 3.0. Redimensionada; ver referência 25.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "A seta mostra a lâmina da íntima dentro da aorta ascendente, que está dilatada. Dissecção que envolve a ascendente é tipo A, com alto risco de ruptura, tamponamento e isquemia de órgãos. O controle clínico começa pelo betabloqueador, e a cirurgia é de emergência.",
+  "analise": {
+   "A": "Errada. O tipo B não envolve a aorta ascendente.",
+   "B": "Errada. Vasodilatador sem betabloqueador causa taquicardia reflexa e piora a dissecção; adiar aumenta o risco de morte.",
+   "C": "Errada. A lâmina está na aorta; a artéria pulmonar está preenchida.",
+   "E": "Errada. A endoprótese descendente trata casos de tipo B."
+  },
+  "perola": "Metas da diretriz de 2022: pressão sistólica abaixo de 120 mmHg e frequência de 60 a 80 bpm. Primeiro a frequência, depois o vasodilatador.",
+  "evidencias": "• ACC/AHA. 2022 guideline for the diagnosis and management of aortic disease. Circulation 2022;146:e334-e482.\n• Imagem: James Heilman, MD. “DissectionCT.png”. Arquivo original. Licença CC BY-SA 3.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 25
+ },
+ {
+  "n": 26,
+  "enunciado": "Homem de 48 anos teve pancreatite aguda alcoólica há 9 semanas. Agora tem dor epigástrica, saciedade precoce e vômitos, sem febre. Leucócitos e bilirrubinas normais. A tomografia está abaixo; considere coleção de 9 cm, homogênea e com parede bem definida. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Drenagem transgástrica guiada por ecoendoscopia.",
+   "B": "Punção percutânea com agulha fina, sem dreno, repetida conforme os sintomas.",
+   "C": "Antibiótico por 14 dias e nova tomografia, pois toda coleção pancreática regride sem drenagem.",
+   "D": "Pancreatectomia corpo-caudal com esplenectomia, por provável neoplasia mucinosa.",
+   "E": "Necrosectomia aberta imediata, por necrose infectada."
+  },
+  "gabarito": "A",
+  "tema": "Fígado, vias biliares e pâncreas — Pseudocisto pancreático",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/26.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 4.0. Redimensionada; ver referência 26.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Mais de 4 semanas após a pancreatite, coleção líquida homogênea com parede definida e sem material sólido é pseudocisto. A indicação de drenar vem dos sintomas, aqui por compressão do estômago. A coleção está encostada na parede gástrica, o que favorece a via endoscópica. Em ensaio clínico, ela teve eficácia igual à da cirurgia, com internação menor.",
+  "analise": {
+   "B": "Errada. Aspiração simples recidiva com frequência.",
+   "C": "Errada. Não há infecção, e a coleção sintomática e madura não deve só ser observada.",
+   "D": "Errada. O antecedente de pancreatite e a ausência de septos ou nódulos falam contra neoplasia.",
+   "E": "Errada. Não há necrose na imagem nem sinais de infecção."
+  },
+  "perola": "Tamanho isolado não indica drenagem; sintoma, infecção ou complicação indicam. Coleção madura com restos sólidos é necrose encapsulada, não pseudocisto.",
+  "evidencias": "• Varadarajulu S e cols. Gastroenterology 2013;145:583-90; Banks PA e cols. Atlanta revisada. Gut 2013;62:102-11.\n• Imagem: Hellerhoff. “Pankreaspseudozyste mit enger Beziehung zum Magen 50M - CT - 001.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 26
+ },
+ {
+  "n": 27,
+  "enunciado": "Homem de 73 anos, operado de apendicite perfurada há 20 anos, tem dor em cólica, distensão e vômitos há 24 horas. PA 126 x 74 mmHg, FC 90 bpm, abdome sem peritonite, lactato normal. A tomografia com contraste está abaixo. Considere que não há sinais de isquemia nem hérnia encarcerada. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Laparotomia imediata, pois toda obstrução com mudança de calibre na tomografia deve ser operada nas primeiras 6 horas.",
+   "B": "Colonoscopia descompressiva com passagem de sonda retal, por dilatação de origem colônica.",
+   "C": "Jejum, sonda nasogástrica, hidratação e contraste hidrossolúvel; cirurgia se houver piora ou falha em até 72 horas.",
+   "D": "Neostigmina intravenosa com monitorização cardíaca, por pseudo-obstrução intestinal aguda, seguida de dieta líquida.",
+   "E": "Alta com laxante osmótico e dieta sem resíduos, com retorno em 48 horas."
+  },
+  "gabarito": "C",
+  "tema": "Urgência abdominal — Obstrução por bridas",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/27.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 4.0. Redimensionada; ver referência 27.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Há alças de delgado muito dilatadas acima e alças finas e vazias na pelve: é obstrução mecânica com mudança de calibre. Com cirurgia prévia e sem hérnia, a causa mais provável é brida. Sem peritonite, estrangulamento ou isquemia, começa-se pelo tratamento não operatório. Contraste no cólon em 24 horas prevê boa resolução.",
+  "analise": {
+   "A": "Errada. Mudança de calibre confirma a obstrução, mas não obriga a operar sem sinais de alarme.",
+   "B": "Errada. O segmento dilatado é o delgado.",
+   "D": "Errada. Há obstrução mecânica.",
+   "E": "Errada. Obstrução em curso exige internação e descompressão."
+  },
+  "perola": "Sinais para operar já: peritonite, estrangulamento ou isquemia. Na tomografia, procure alça fechada, realce reduzido da parede, edema do mesentério e líquido livre.",
+  "evidencias": "• WSES. Bologna guidelines: 2017 update. World J Emerg Surg 2018;13:24.\n• Imagem: Hellerhoff. “Bridenileus mit Hungerdarm 75M - CT axial und coronar KM pv - 001.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 27
+ },
+ {
+  "n": 28,
+  "enunciado": "Mulher de 78 anos, com fibrilação atrial e sem anticoagulante, tem dor abdominal intensa há 20 horas. Agora está com peritonite difusa, PA 86 x 50 mmHg e lactato de 7,2 mmol/L. Cortes da tomografia, com janelas diferentes, estão abaixo. Qual é a interpretação e a conduta?",
+  "alternativas": {
+   "A": "Aerobilia por fístula entre vesícula e duodeno; enterolitotomia.",
+   "B": "Isquemia mesentérica inicial e reversível; vasodilatador por cateter e observação por 24 horas.",
+   "C": "Pneumatose cística benigna; oxigênio, metronidazol e dieta elementar.",
+   "D": "Colite isquêmica leve; colonoscopia em 48 horas e antibiótico.",
+   "E": "Necrose intestinal provável; reanimação e laparotomia imediata."
+  },
+  "gabarito": "E",
+  "tema": "Urgência abdominal — Isquemia mesentérica com necrose",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/28.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 4.0. Redimensionada; ver referência 28.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Há gás ramificado até a periferia do fígado, o que indica gás no sistema porta, e gás na parede do intestino (pneumatose). Com peritonite, choque e lactato alto, o quadro é de necrose intestinal. A paciente precisa de volume, antibiótico, heparina e laparotomia, com ressecção do que estiver necrosado, revascularização quando possível e nova revisão programada.",
+  "analise": {
+   "A": "Errada. Na aerobilia o gás fica central, perto do hilo.",
+   "B": "Errada. Peritonite e choque já indicam cirurgia.",
+   "C": "Errada. A forma benigna não cursa com choque nem lactato alto.",
+   "D": "Errada. O quadro é grave e difuso."
+  },
+  "perola": "Gás na periferia do fígado é portal; gás central é biliar. Pneumatose isolada em paciente bem pode ser benigna: quem decide é a clínica.",
+  "evidencias": "• WSES. Acute mesenteric ischemia: updated guidelines. World J Emerg Surg 2022;17:54.\n• Imagem: Hellerhoff. “Mesenteriale Ischaemie mit Pneumatosis intestinalis und Gas in Mesenterial- und Lebervenen 80M - CT - 001.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 28
+ },
+ {
+  "n": 29,
+  "enunciado": "Mulher de 68 anos tem dor epigástrica depois das refeições, vômitos ocasionais e anemia ferropriva. Colonoscopia normal. O estudo contrastado e a tomografia estão abaixo. O risco cirúrgico é aceitável. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Inibidor de bomba de prótons e seguimento, pois esse tipo de hérnia só se opera quando há volvo agudo.",
+   "B": "Correção laparoscópica, com redução do estômago, ressecção do saco, fechamento do hiato e fundoplicatura.",
+   "C": "Dilatação pneumática da cárdia, por acalasia com esôfago dilatado, e nova manometria em 3 meses.",
+   "D": "Esofagectomia com tubo gástrico, por provável neoplasia da junção esofagogástrica.",
+   "E": "Correção com tela obrigatória em todos os casos, sem fundoplicatura e sem ressecção do saco herniário."
+  },
+  "gabarito": "B",
+  "tema": "Esôfago e estômago — Hérnia paraesofágica",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/29.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 4.0. Redimensionada; ver referência 29.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Boa parte do estômago está no tórax, à esquerda do esôfago, enquanto a cárdia fica perto do diafragma. É hérnia paraesofágica. Dor pós-prandial, vômitos e anemia (por lesões de Cameron) mostram que ela é sintomática, e a paciente se beneficia da correção com fundoplicatura.",
+  "analise": {
+   "A": "Errada. O remédio trata refluxo, não a obstrução nem o risco de volvo; esperar o volvo aumenta a mortalidade.",
+   "C": "Errada. Não há afilamento em bico de pássaro na cárdia.",
+   "D": "Errada. Não há lesão tumoral.",
+   "E": "Errada. A diretriz não recomenda a favor nem contra o uso rotineiro de tela."
+  },
+  "perola": "Tipo I: desliza a cárdia. II: sobe o fundo, com a cárdia no lugar. III: sobem os dois. IV: sobe outro órgão. No paciente sem sintomas, a decisão é individual.",
+  "evidencias": "• SAGES. Guidelines for the surgical treatment of hiatal hernias. Surg Endosc 2024;38:4765-75.\n• Imagem: Hellerhoff. “Paraoesophageale Hiatushernie 64W - RF und CT parakoronar - 001.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 29
+ },
+ {
+  "n": 30,
+  "enunciado": "Homem de 74 anos tem disfagia alta, halitose e regurgitação de comida ingerida horas antes. Teve duas pneumonias no último ano. A imagem do esofagograma, em perfil, está abaixo. Qual é a afirmação correta?",
+  "alternativas": {
+   "A": "É divertículo de tração do esôfago médio, em geral sem sintomas, e não precisa de tratamento.",
+   "B": "É divertículo epifrênico; o tratamento é a miotomia estendida até a cárdia.",
+   "C": "É divertículo de Zenker; a diverticulectomia isolada, sem miotomia, trata a causa.",
+   "D": "É divertículo de Zenker; o tratamento deve incluir a secção do músculo cricofaríngeo.",
+   "E": "É divertículo verdadeiro, com todas as camadas da parede, e a endoscopia às cegas é segura."
+  },
+  "gabarito": "D",
+  "tema": "Esôfago e estômago — Divertículo de Zenker",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/30.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 4.0. Redimensionada; ver referência 30.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "O contraste fica retido em uma bolsa posterior, na transição da faringe com o esôfago, que comprime o esôfago logo abaixo. É o divertículo de Zenker, que surge no triângulo de Killian por falha do relaxamento do cricofaríngeo. Por isso, qualquer técnica precisa seccionar esse músculo, por endoscopia ou por via cervical.",
+  "analise": {
+   "A": "Errada. O de tração fica no terço médio, perto dos linfonodos do hilo.",
+   "B": "Errada. O epifrênico fica no terço distal.",
+   "C": "Errada. Sem miotomia, a causa permanece e aumentam recidiva e fístula.",
+   "E": "Errada. É falso divertículo (mucosa e submucosa), e passar o endoscópio às cegas pode perfurá-lo."
+  },
+  "perola": "Killian-Jamieson é o diferencial: sai abaixo do cricofaríngeo e para o lado. Zenker sai acima e para trás.",
+  "evidencias": "• ESGE. Endoscopic management of gastrointestinal motility disorders, part 2. Endoscopy 2020;52:600-14.\n• Imagem: Hellerhoff. “Zenkerdivertkel - 59m - RF - 001.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 30
+ },
+ {
+  "n": 31,
+  "enunciado": "Mulher de 58 anos tem sangue nas fezes há 2 meses. A colonoscopia completa mostra só a lesão abaixo, a 16 cm da borda anal, sem obstrução. A biópsia confirma adenocarcinoma. A tomografia de tórax, abdome e pelve não mostra metástases nem invasão de órgãos. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Quimiorradioterapia antes da cirurgia, obrigatória por se tratar de tumor de reto baixo, seguida de reestadiamento.",
+   "B": "Excisão local transanal da lesão, com margem de 1 cm, sem linfadenectomia.",
+   "C": "Retossigmoidectomia com linfadenectomia e secção do mesorreto 5 cm abaixo do tumor.",
+   "D": "Amputação abdominoperineal com colostomia definitiva, por causa da distância da borda anal.",
+   "E": "Mucosectomia endoscópica em fragmentos e nova colonoscopia em 3 meses, sem necessidade de cirurgia."
+  },
+  "gabarito": "C",
+  "tema": "Coloproctologia — Adenocarcinoma da transição retossigmoide",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/31.jpg",
+   "credito": "Imagem: 藤澤孝志. Licença CC BY-SA 3.0. Redimensionada; ver referência 31.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "A lesão é ulcerada, de bordas elevadas e com sangramento: aspecto de câncer avançado. A 16 cm da borda anal, está na transição retossigmoide, acima da reflexão peritoneal, e é tratada como tumor de cólon ou de reto alto. Sem metástases, a cirurgia vem primeiro, com excisão parcial do mesorreto até 5 cm abaixo do tumor.",
+  "analise": {
+   "A": "Errada. Radioterapia é discutida em tumores de reto médio e baixo localmente avançados.",
+   "B": "Errada. Serve para lesões T1 baixas e de baixo risco.",
+   "D": "Errada. É para tumores que invadem o esfíncter ou o assoalho pélvico.",
+   "E": "Errada. Lesão ulcerada sugere invasão profunda, sem cura por endoscopia."
+  },
+  "perola": "Antes de operar: colonoscopia completa, CEA e tomografia de tórax, abdome e pelve. A peça deve ter pelo menos 12 linfonodos.",
+  "evidencias": "• ASCRS. Management of rectal cancer. Dis Colon Rectum 2020;63:1191-222; suplemento 2023, Dis Colon Rectum 2024;67:18-31.\n• Imagem: 藤澤孝志. “Colonic carcinoma of rectosigmoid portion2.JPG”. Arquivo original. Licença CC BY-SA 3.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 31
+ },
+ {
+  "n": 32,
+  "enunciado": "Mulher de 44 anos tem dor lombar esquerda há 2 dias, febre de 39 °C e calafrios. PA 94 x 58 mmHg, FC 122 bpm, leucócitos 21.000/mm³. A tomografia sem contraste, feita de bruços, está abaixo. O laudo descreve também cálculo de 6 mm na junção ureterovesical esquerda. Depois de colher culturas, qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Antibiótico e descompressão urgente da via urinária, com cateter duplo J ou nefrostomia.",
+   "B": "Antibiótico e ureterolitotripsia imediata, para retirar o cálculo e o foco no mesmo tempo.",
+   "C": "Tansulosina, anti-inflamatório e hidratação, pois cálculos menores que 10 mm costumam sair sozinhos.",
+   "D": "Litotripsia extracorpórea de urgência, por ser menos invasiva, e alta com antibiótico oral.",
+   "E": "Nefrectomia esquerda de urgência, por pielonefrite obstrutiva com sepse."
+  },
+  "gabarito": "A",
+  "tema": "Urologia — Obstrução ureteral infectada",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/32.jpg",
+   "credito": "Imagem: James Heilman, MD. Licença CC BY-SA 3.0. Redimensionada; ver referência 32.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "A seta mostra a pelve renal esquerda dilatada. Febre, hipotensão e leucocitose com obstrução indicam sepse por via urinária obstruída, uma urgência. O rim precisa ser drenado logo; a retirada do cálculo fica para depois do controle da infecção.",
+  "analise": {
+   "B": "Errada. Manipular o cálculo com infecção ativa pode agravar a sepse.",
+   "C": "Errada. É conduta para paciente sem infecção e com dor controlada.",
+   "D": "Errada. É contraindicada com infecção não tratada e não alivia a obstrução.",
+   "E": "Errada. Só se houver rim destruído ou falha da drenagem."
+  },
+  "perola": "Duplo J e nefrostomia têm resultados parecidos; escolha o que ficar disponível antes. Rim único ou obstrução dos dois lados com anúria também pedem descompressão urgente.",
+  "evidencias": "• EAU. Guidelines on urolithiasis, recomendação citada em Medicina 2026;62:2447.\n• Imagem: James Heilman, MD. “Phydronephrosisfromstone.png”. Arquivo original. Licença CC BY-SA 3.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 32
+ },
+ {
+  "n": 33,
+  "enunciado": "Menina de 2 anos tem massa em flanco direito percebida no banho, bom estado geral, hipertensão e hematúria microscópica. A tomografia com contraste está abaixo. Qual é o diagnóstico mais provável e a orientação correta?",
+  "alternativas": {
+   "A": "Neuroblastoma; dosar catecolaminas na urina, pois a massa nasce na suprarrenal e só empurra o rim para baixo.",
+   "B": "Hepatoblastoma; dosar alfafetoproteína e programar hepatectomia direita.",
+   "C": "Nefroblastoma; biópsia aberta antes de qualquer tratamento, pois não muda o estádio.",
+   "D": "Rim multicístico displásico; acompanhamento com ultrassom, sem indicação de cirurgia.",
+   "E": "Nefroblastoma; evitar biópsia aberta e tratar por protocolo, com quimioterapia e nefrectomia."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia pediátrica — Tumor de Wilms",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/33.jpg",
+   "credito": "Imagem: Jarekt. Domínio público. Redimensionada (um quadro da animação, recortado); ver referência 33.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "A massa sai do rim direito: o parênquima que sobrou forma uma meia-lua de realce na borda posterior, o sinal da garra. Aos 2 anos, o diagnóstico mais provável é nefroblastoma (tumor de Wilms). No protocolo SIOP, a quimioterapia vem antes da cirurgia; no protocolo COG, a nefrectomia inicial é a regra quando possível. A biópsia aberta conta como estádio III.",
+  "analise": {
+   "A": "Errada. O neuroblastoma desloca o rim inteiro, costuma calcificar e envolver vasos.",
+   "B": "Errada. A massa é renal e afasta o fígado.",
+   "C": "Errada. A biópsia aberta rompe a cápsula e eleva o estádio.",
+   "D": "Errada. Seriam cistos sem parênquima funcionante, não massa sólida."
+  },
+  "perola": "No COG, qualquer biópsia prévia sobe para estádio III; no SIOP, só a aberta. Antes de operar, avalie o outro rim, a veia renal, a cava e os pulmões. Associações clássicas: aniridia (WAGR), hemi-hipertrofia e Beckwith-Wiedemann.",
+  "evidencias": "• van den Heuvel-Eibrink MM e cols. UMBRELLA SIOP-RTSG 2016. Nat Rev Urol 2017;14:743-52; Eur J Cancer 2019;116:13-20.\n• Imagem: Jarekt. “Wilms Tumor CTScan.gif”. Arquivo original. Domínio público. Alteração: um quadro da animação, recortado.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 33
+ },
+ {
+  "n": 34,
+  "enunciado": "Recém-nascida com 1 dia de vida e características de trissomia do 21 tem vômitos biliosos. Houve polidrâmnio na gestação. O abdome é flácido e pouco distendido. A radiografia está abaixo. Qual é o diagnóstico mais provável e a conduta?",
+  "alternativas": {
+   "A": "Estenose hipertrófica do piloro; piloromiotomia nas próximas 24 horas.",
+   "B": "Atresia duodenal; descompressão gástrica, hidratação, ecocardiograma e duodenoduodenostomia após estabilizar.",
+   "C": "Íleo meconial; enema com contraste hidrossolúvel, terapêutico na maioria dos casos, e teste do suor.",
+   "D": "Enterocolite necrosante; jejum, antibiótico por 10 dias e radiografias seriadas a cada 6 horas.",
+   "E": "Atresia de esôfago com fístula distal; toracotomia direita de emergência na primeira hora de vida."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia pediátrica — Atresia duodenal",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/34.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 4.0. Redimensionada; ver referência 34.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "São duas bolhas de gás, estômago e duodeno proximal, sem gás no resto do intestino. É o sinal da dupla bolha, típico de atresia duodenal. Não é emergência imediata: primeiro se descomprime, hidrata e procura malformação cardíaca, comum na trissomia do 21. A correção é a duodenoduodenostomia.",
+  "analise": {
+   "A": "Errada. Surge com semanas de vida, e o vômito não é bilioso.",
+   "C": "Errada. Há várias alças dilatadas e obstrução no íleo.",
+   "D": "Errada. Atinge mais o prematuro, com distensão e pneumatose.",
+   "E": "Errada. A sonda chegou ao estômago, o que afasta a atresia."
+  },
+  "perola": "Dupla bolha com gás distal muda tudo: pense em má rotação com volvo do intestino médio, que é emergência cirúrgica.",
+  "evidencias": "• StatPearls. Duodenal atresia and stenosis; MedlinePlus. Duodenal atresia.\n• Imagem: Hellerhoff. “Double-Bubble-Zeichen bei Duodenalatresie und Pancreas anulare 1tW - CR ap - 001.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 34
+ },
+ {
+  "n": 35,
+  "enunciado": "Menino de 6 semanas tem vômitos em jato, sem bile, logo depois das mamadas, e continua com fome. Está desidratado. Gasometria e eletrólitos: pH 7,52, bicarbonato 36 mEq/L, cloro 86 mEq/L e potássio 3,0 mEq/L. No ultrassom (seta), considere músculo de 5 mm e canal de 19 mm. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Piloromiotomia de emergência em até 2 horas, com correção da alcalose durante a anestesia.",
+   "B": "Bicarbonato de sódio intravenoso e, depois, piloromiotomia, por acidose metabólica.",
+   "C": "Atropina oral em casa como primeira escolha, com novo ultrassom em 30 dias.",
+   "D": "Correção do volume e dos eletrólitos; piloromiotomia só depois disso.",
+   "E": "Endoscopia com dilatação por balão, pois as medidas ainda não fecham o diagnóstico."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia pediátrica — Estenose hipertrófica do piloro",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/35.jpg",
+   "credito": "Imagem: Dr Laughlin Dawes. Licença CC BY-SA 4.0. Redimensionada; ver referência 35.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "O canal pilórico está alongado e com músculo espesso, e o estômago está cheio de líquido. Medidas acima de 3 mm de espessura e 15 mm de comprimento confirmam o diagnóstico. A perda de suco gástrico causa alcalose hipoclorêmica e hipocalêmica. A urgência é clínica: operar com alcalose aumenta o risco de apneia após a anestesia.",
+  "analise": {
+   "A": "Errada. A cirurgia não é de emergência.",
+   "B": "Errada. O distúrbio é alcalose, e bicarbonato a agravaria.",
+   "C": "Errada. O tratamento clínico é lento e fica para casos especiais.",
+   "E": "Errada. As medidas já confirmam, e a piloromiotomia é o tratamento padrão."
+  },
+  "perola": "Metas usuais antes da cirurgia: cloro acima de 100 e bicarbonato abaixo de 30 mEq/L. A urina pode ficar ácida apesar da alcalose, sinal de depleção grave.",
+  "evidencias": "• Nationwide Children's Hospital. Pyloric stenosis clinical pathway; Johns Hopkins All Children's. Pyloric stenosis clinical pathway, 2026.\n• Imagem: Dr Laughlin Dawes. “Pyloric-stenosis.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 35
+ },
+ {
+  "n": 36,
+  "enunciado": "Homem de 64 anos, fumante de 45 maços-ano, tem nódulo sólido e periférico no lobo superior esquerdo (seta). Considere 12 mm e ausência do nódulo em tomografia de 2 anos atrás. O PET-CT mostra captação intensa só no nódulo. A função pulmonar é boa. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Nova tomografia em 12 meses, pois nódulos menores que 2 cm não precisam de investigação.",
+   "B": "Quimioterapia baseada em platina, seguida de nova tomografia para avaliar resposta.",
+   "C": "Ressecção por videotoracoscopia com congelação; se for câncer, completar com avaliação linfonodal.",
+   "D": "Pneumonectomia esquerda com linfadenectomia mediastinal, para garantir margem ampla.",
+   "E": "Antibiótico por 4 semanas e radiografia de controle, por provável pneumonia redonda."
+  },
+  "gabarito": "C",
+  "tema": "Cirurgia torácica — Nódulo pulmonar solitário",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/36.jpg",
+   "credito": "Imagem: Willekes L, Boutros C, Goldfarb MA. J Cardiothorac Surg 2008;3:13. Licença CC BY 2.0. Redimensionada (recorte); ver referência 36.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "O nódulo é novo, sólido, maior que 8 mm, em fumante e com captação só nele. A probabilidade de câncer é alta e não há sinal de doença fora do nódulo. Nessa situação, a ressecção em cunha por vídeo dá o diagnóstico e pode ser parte do tratamento.",
+  "analise": {
+   "A": "Errada. Acima de 8 mm já se indica investigação em curto prazo, e a probabilidade aqui é alta.",
+   "B": "Errada. Não se trata sem diagnóstico, e o estádio inicial é cirúrgico.",
+   "D": "Errada. É ressecção excessiva para nódulo periférico pequeno.",
+   "E": "Errada. Não há quadro infeccioso."
+  },
+  "perola": "Em tumor periférico de até 2 cm e sem linfonodo comprometido, a ressecção sublobar não foi inferior à lobectomia (CALGB 140503).",
+  "evidencias": "• Gould MK e cols. Chest 2013;143(5 Suppl):e93S-e120S; Altorki N e cols. N Engl J Med 2023;388:489-98.\n• Imagem: Willekes L, Boutros C, Goldfarb MA. J Cardiothorac Surg 2008;3:13. “Solitary pulmonary nodule CT arrow.jpg”. Arquivo original. Licença CC BY 2.0. Alteração: recorte.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 36
+ },
+ {
+  "n": 37,
+  "enunciado": "Homem de 61 anos, no 12º dia após laparotomia por úlcera perfurada, tem edema doloroso da perna direita. Está estável e sem dispneia. No Doppler da coxa, o vermelho é a artéria femoral e o azul é a veia femoral profunda. O vaso entre os dois, sem cor, não comprime com o transdutor. Não há sangramento ativo. Qual é a conduta?",
+  "alternativas": {
+   "A": "Anti-inflamatório e meia elástica, pois a veia femoral superficial pertence ao sistema superficial.",
+   "B": "Anticoagulação plena por pelo menos 3 meses, por trombose venosa profunda proximal.",
+   "C": "Filtro de veia cava como primeiro tratamento, por ser pós-operatório recente, sem anticoagulação.",
+   "D": "Trombectomia cirúrgica imediata, indicada em toda trombose da veia femoral.",
+   "E": "Repouso e analgesia, por cisto de Baker roto, com novo ultrassom se o edema persistir."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia vascular — Trombose venosa profunda proximal",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/37.jpg",
+   "credito": "Imagem: Mikael Häggström, MD. Licença CC0 1.0. Redimensionada; ver referência 37.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "O vaso sem fluxo e que não comprime é a veia femoral, trombosada. O nome antigo, “femoral superficial”, engana: ela é do sistema profundo. É uma trombose proximal, provocada por cirurgia, e o tratamento é anticoagulação por 3 meses.",
+  "analise": {
+   "A": "Errada. É o erro clássico; tratar como superficial deixa o paciente sob risco de embolia.",
+   "C": "Errada. O filtro fica para quem tem contraindicação à anticoagulação.",
+   "D": "Errada. É para casos selecionados, como ameaça ao membro.",
+   "E": "Errada. O cisto de Baker fica atrás do joelho."
+  },
+  "perola": "Na trombose provocada por cirurgia, 3 meses costumam bastar. Os anticoagulantes orais diretos são preferidos à varfarina na maioria dos pacientes.",
+  "evidencias": "• CHEST. Antithrombotic therapy for VTE disease: second update. Chest 2021;160:e545-e608.\n• Imagem: Mikael Häggström, MD. “Ultrasonography of deep vein thrombosis of the femoral vein.jpg”. Arquivo original. Licença CC0 1.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 37
+ },
+ {
+  "n": 38,
+  "enunciado": "Mulher de 52 anos tem nódulo cervical palpável e TSH normal. No ultrassom abaixo, considere nódulo sólido e hipoecoico de 3,4 cm, com focos ecogênicos puntiformes. Pelo ACR TI-RADS, qual é a categoria e a conduta?",
+  "alternativas": {
+   "A": "TR2; seguimento clínico, sem necessidade de punção em qualquer tamanho.",
+   "B": "TR3; novo ultrassom em 1 ano, sem punção.",
+   "C": "TR4; cintilografia antes da punção, mesmo com TSH normal, para definir se o nódulo é frio.",
+   "D": "TR5; tireoidectomia total com esvaziamento central, sem citologia prévia.",
+   "E": "TR5; punção com agulha fina e avaliação dos linfonodos cervicais."
+  },
+  "gabarito": "E",
+  "tema": "Cabeça e pescoço — Nódulo de tireoide suspeito",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/38.jpg",
+   "credito": "Imagem: Hellerhoff. Licença CC BY-SA 4.0. Redimensionada; ver referência 38.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "A soma já chega a 7: sólido (2), hipoecoico (2) e focos ecogênicos puntiformes (3). Forma e margens só poderiam aumentar o total. Sete pontos ou mais é TR5, com punção a partir de 1 cm. Os focos puntiformes podem corresponder a microcalcificações, comuns no carcinoma papilífero. O ultrassom deve incluir os linfonodos, porque o resultado muda a cirurgia.",
+  "analise": {
+   "A": "Errada. TR2 tem 2 pontos.",
+   "B": "Errada. TR3 tem 3 pontos, e acima de 2,5 cm também se indica punção.",
+   "C": "Errada. TR4 vai de 4 a 6 pontos, e a cintilografia é para TSH baixo.",
+   "D": "Errada. A citologia vem antes e orienta a extensão da cirurgia."
+  },
+  "perola": "Cortes para punção: TR3 a partir de 2,5 cm, TR4 a partir de 1,5 cm e TR5 a partir de 1 cm.",
+  "evidencias": "• Tessler FN e cols. ACR TI-RADS: white paper. J Am Coll Radiol 2017;14:587-95.\n• Imagem: Hellerhoff. “Papillaeres Schilddruesenkarzinom 56W - US - 001.jpg”. Arquivo original. Licença CC BY-SA 4.0.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 38
+ },
+ {
+  "n": 39,
+  "enunciado": "Mulher de 41 anos tem lesão pigmentada no dorso que cresceu em 6 meses. A dermatoscopia está abaixo. A biópsia excisional mostra melanoma extensivo superficial com Breslow de 0,8 mm, sem ulceração e com margens livres. Não há linfonodos palpáveis. Qual é a melhor conduta?",
+  "alternativas": {
+   "A": "Ampliação com margem de 1 cm e discussão sobre linfonodo sentinela.",
+   "B": "Ampliação com margem de 3 cm e esvaziamento linfonodal eletivo, por ser lesão espessa.",
+   "C": "Nenhuma cirurgia adicional, pois as margens da biópsia já estão livres.",
+   "D": "Ampliação com margem de 0,5 cm, sem estadiamento linfonodal, por ser melanoma in situ.",
+   "E": "Imunoterapia adjuvante e tomografia, sem ampliação, pois o risco de metástase é alto."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia plástica, pele e queimaduras — Melanoma fino",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/39.jpg",
+   "credito": "Imagem: Braga JCT e cols. PLoS ONE 2013;8(12):e81205. Licença CC BY 4.0. Redimensionada (recorte do painel A); ver referência 39.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "A lesão é assimétrica, com várias cores e glóbulos irregulares. Breslow de 0,8 a 1,0 mm, mesmo sem ulceração, é pT1b na 8ª edição do AJCC. Para melanoma de até 1 mm, a margem é de 1 cm. No pT1b, o linfonodo sentinela deve ser discutido com o paciente, porque a chance de estar positivo é de 5 a 10%.",
+  "analise": {
+   "B": "Errada. Margem maior que 2 cm não traz ganho, e o esvaziamento eletivo foi abandonado.",
+   "C": "Errada. A biópsia dá o diagnóstico; a ampliação reduz recidiva local.",
+   "D": "Errada. 0,5 a 1 cm é margem de melanoma in situ, e este é invasivo.",
+   "E": "Errada. Adjuvância não substitui a cirurgia e não se indica neste estádio."
+  },
+  "perola": "Margens: in situ, 0,5 a 1 cm; até 1 mm, 1 cm; de 1 a 2 mm, 1 a 2 cm; acima de 2 mm, 2 cm. A ampliação e o sentinela são feitos no mesmo tempo.",
+  "evidencias": "• ASCO/SSO. Sentinel lymph node biopsy in melanoma. J Clin Oncol 2018;36:399-413; AJCC, 8ª ed.; NCCN Cutaneous melanoma.\n• Imagem: Braga JCT e cols. PLoS ONE 2013;8(12):e81205. “Superficial spreading melanoma on dermoscopy, reflectance confocal microscopy and histopathology 1.jpg”. Arquivo original. Licença CC BY 4.0. Alteração: recorte do painel A.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 39
+ },
+ {
+  "n": 40,
+  "enunciado": "Homem de 70 anos tem a lesão abaixo, com biópsia de carcinoma basocelular nodular. Após cirurgia micrográfica com margens livres, fica um defeito de 2,6 cm na ponta nasal, que ocupa mais da metade da subunidade. Cartilagem e forro estão preservados. Qual é a melhor reconstrução?",
+  "alternativas": {
+   "A": "Retalho bilobado do dorso nasal, indicado para defeitos da ponta de qualquer tamanho.",
+   "B": "Fechamento primário após descolamento amplo da pele do nariz e das regiões malares.",
+   "C": "Enxerto de pele parcial fina da coxa, pela semelhança de cor e textura.",
+   "D": "Retalho frontal paramediano, com reconstrução de toda a subunidade.",
+   "E": "Retalho de Abbé, baseado na artéria labial, transferido em dois tempos."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia plástica, pele e queimaduras — Reconstrução da ponta nasal",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/40.jpg",
+   "credito": "Imagem: Sand M e cols. Head Face Med 2010;6:7. Licença CC BY 2.0. Redimensionada (recorte); ver referência 40.",
+   "tipo": "clinica"
+  },
+  "raciocinio": "Nódulo brilhante com vasos dilatados é o aspecto típico do carcinoma basocelular nodular. Defeito grande da ponta precisa de pele parecida em cor, textura e espessura. O retalho frontal paramediano, baseado na artéria supratroclear, é a escolha clássica. Se o defeito ocupa mais da metade da subunidade, retira-se o resto e reconstrói-se a unidade inteira.",
+  "analise": {
+   "A": "Errada. O bilobado funciona bem até cerca de 1,5 cm.",
+   "B": "Errada. A pele da ponta é pouco elástica, e o fechamento deforma a asa.",
+   "C": "Errada. Enxerto fino retrai e contrasta em cor e espessura.",
+   "E": "Errada. É retalho para reconstrução de lábio."
+  },
+  "perola": "O retalho frontal é feito em dois ou três tempos, com secção do pedículo em cerca de 3 semanas. Se faltar forro ou cartilagem, reconstrua antes da cobertura.",
+  "evidencias": "• Burget GC, Menick FJ. Plast Reconstr Surg 1985;76:239-47; estratégias por tamanho do defeito: Medicina 2020;56:639.\n• Imagem: Sand M e cols. Head Face Med 2010;6:7. “BCC Nodular type.jpg”. Arquivo original. Licença CC BY 2.0. Alteração: recorte.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 40
+ },
+ {
+  "n": 41,
+  "enunciado": "O esquema mostra o períneo em posição de litotomia, com três orifícios externos de fístula anal: 1, 2 e 3. A distância até a borda anal pode ser lida pela escala. Pela regra de Goodsall, qual é o trajeto esperado de cada um?",
+  "alternativas": {
+   "A": "1, 2 e 3: trajeto reto até a cripta mais próxima.",
+   "B": "1 e 3: trajeto reto até a cripta mais próxima. 2: trajeto curvo até a linha média posterior.",
+   "C": "1: trajeto reto até a cripta mais próxima. 2 e 3: trajeto curvo até a linha média posterior.",
+   "D": "1 e 3: trajeto curvo até a linha média anterior. 2: trajeto reto até a cripta mais próxima.",
+   "E": "1, 2 e 3: trajeto curvo até a linha média posterior."
+  },
+  "gabarito": "C",
+  "tema": "Coloproctologia — Regra de Goodsall",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/41.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "Orifício anterior à linha transversa tem trajeto reto e radial: é o caso do 1, a 2 cm da borda. Orifício posterior, como o 2, segue trajeto curvo até a linha média posterior. O 3 é anterior, mas está a 5 cm da borda; quando passa de 3 cm, comporta-se como posterior.",
+  "analise": {
+   "A": "Errada. Ignora a curva dos posteriores.",
+   "B": "Errada. Esquece a exceção do anterior distante, que é o 3.",
+   "D": "Errada. Inverte a regra.",
+   "E": "Errada. O 1 é anterior e próximo, com trajeto reto."
+  },
+  "perola": "A regra falha: em 216 pacientes, acertou 90% dos orifícios posteriores e 49% dos anteriores. Fístula complexa ou recidivada pede ressonância e exame sob anestesia.",
+  "evidencias": "• ASCRS. Management of anorectal abscess, fistula-in-ano, and rectovaginal fistula. Dis Colon Rectum 2022;65:964-85; acurácia: Dis Colon Rectum, doi 10.1007/BF02050532.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 41
+ },
+ {
+  "n": 42,
+  "enunciado": "Mulher de 36 anos foi operada pela incisão 4 há 5 meses. Tem dor em queimação na região suprapúbica e inguinal direita, que piora ao esticar o corpo. A percussão da ponta lateral da cicatriz reproduz a dor, e a infiltração com anestésico no local a alivia. Qual é a incisão e quais nervos são os mais prováveis?",
+  "alternativas": {
+   "A": "Pfannenstiel; nervo femoral, comprimido por afastador.",
+   "B": "McBurney; nervo obturatório e nervo pudendo.",
+   "C": "Kocher; nervos intercostais T7 e T8, seccionados com o músculo reto.",
+   "D": "Pfannenstiel; nervos ilio-hipogástrico e ilioinguinal.",
+   "E": "Mediana infraumbilical; ramo genital do nervo genitofemoral."
+  },
+  "gabarito": "D",
+  "tema": "Técnica cirúrgica — Incisões abdominais e nervos",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/42.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "A incisão 4 é a de Pfannenstiel: transversa, curva e suprapúbica. Quando a abertura da aponeurose avança para os lados, além da borda do reto, pode lesar ou prender na sutura os nervos ilio-hipogástrico e ilioinguinal. Dor em queimação, ponto de gatilho na cicatriz e alívio com bloqueio fecham o quadro.",
+  "analise": {
+   "A": "Errada. Lesão do femoral causa fraqueza para estender o joelho.",
+   "B": "Errada. McBurney é a incisão 3, e esses nervos não passam ali.",
+   "C": "Errada. Kocher é a incisão 1, subcostal.",
+   "E": "Errada. A incisão 4 não é mediana."
+  },
+  "perola": "No esquema: 1, Kocher; 2, mediana supraumbilical; 3, McBurney; 4, Pfannenstiel; 5, inguinotomia. O bloqueio local serve para diagnóstico e tratamento.",
+  "evidencias": "• Loos MJ e cols. The Pfannenstiel incision as a source of chronic pain. Obstet Gynecol 2008;111:839-46.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 42
+ },
+ {
+  "n": 43,
+  "enunciado": "No início de uma colecistectomia laparoscópica, a agulha de Veress é introduzida no umbigo e conectada ao insuflador. Os valores do painel, logo depois, estão no esquema. A paciente está curarizada e com sinais vitais estáveis. Qual é a interpretação e a conduta?",
+  "alternativas": {
+   "A": "Pneumoperitônio adequado; introduzir o primeiro trocarte.",
+   "B": "Ponta fora da cavidade livre ou via obstruída; parar, checar torneira e mangueira e reposicionar.",
+   "C": "Vazamento de gás no circuito; aumentar o fluxo para 40 L/min até a pressão cair.",
+   "D": "Embolia gasosa em curso; massagem cardíaca e punção do ventrículo direito.",
+   "E": "Pressão programada baixa demais; aumentar o limite para 25 mmHg e manter a insuflação."
+  },
+  "gabarito": "B",
+  "tema": "Técnica cirúrgica — Acesso laparoscópico",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/43.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "Pressão alta com fluxo quase nulo e pouco volume infundido significa que o gás não encontra espaço. A ponta pode estar no pré-peritônio, no omento ou encostada em uma víscera, ou a torneira pode estar fechada. O certo é parar, checar o sistema e reposicionar. Se falhar de novo, passe para a técnica aberta ou outro ponto de entrada.",
+  "analise": {
+   "A": "Errada. 200 mL não formam pneumoperitônio, e a pressão deveria subir aos poucos.",
+   "C": "Errada. No vazamento, a pressão fica baixa e o fluxo, alto.",
+   "D": "Errada. A embolia causa queda súbita do CO2 expirado e colapso, ausentes aqui.",
+   "E": "Errada. Insuflar com a ponta fora da cavidade causa enfisema. Pressão alta por pouco tempo, para passar o trocarte, só com a agulha já no lugar certo."
+  },
+  "perola": "Pressão inicial de até 10 mmHg com fluxo livre é o melhor sinal de que a agulha está no lugar certo.",
+  "evidencias": "• SOGC. Guideline 412: laparoscopic entry for gynaecological surgery. J Obstet Gynaecol Can 2021;43:376-89 (substitui a de 2007).",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 43
+ },
+ {
+  "n": 44,
+  "enunciado": "O esquema mostra a região inguinal direita vista por dentro, como na hernioplastia laparoscópica. No pós-operatório, o paciente tem queimação e dormência na face lateral da coxa. A força é normal. Em que região foram colocados os grampos e qual nervo foi atingido?",
+  "alternativas": {
+   "A": "Região Y; nervo cutâneo femoral lateral.",
+   "B": "Região X; nervo cutâneo femoral lateral.",
+   "C": "Região X; nervo femoral, com perda da extensão do joelho.",
+   "D": "Região Z; nervo ilio-hipogástrico.",
+   "E": "Região Y; nervo obturatório, com perda da adução da coxa."
+  },
+  "gabarito": "A",
+  "tema": "Hérnias — Anatomia inguinal posterior",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/44.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "A região Y, lateral aos vasos espermáticos e abaixo do trato iliopúbico, é o triângulo da dor. Por ali passam o cutâneo femoral lateral, o ramo femoral do genitofemoral e o nervo femoral. Dormência na face lateral da coxa, sem fraqueza, aponta para o cutâneo femoral lateral.",
+  "analise": {
+   "B": "Errada. A X é o triângulo da desgraça, dos vasos ilíacos externos; o risco ali é hemorragia.",
+   "C": "Errada. Lesão do femoral causaria fraqueza para estender o joelho, e a força é normal.",
+   "D": "Errada. A Z é o triângulo de Hesselbach, local da hérnia direta.",
+   "E": "Errada. O obturatório é medial e profundo, fora da Y."
+  },
+  "perola": "Regra prática: nunca grampear abaixo do trato iliopúbico, lateralmente aos vasos espermáticos, nem entre eles e o ducto deferente.",
+  "evidencias": "• StatPearls. Laparoscopic inguinal hernia repair (NBK430826); HerniaSurge. Hernia 2018;22:1-165, atualização BJS Open 2023;7:zrad080.",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 44
+ },
+ {
+  "n": 45,
+  "enunciado": "Homem de 59 anos tem metástases hepáticas de câncer colorretal e recebeu 16 semanas de quimioterapia. O esquema mostra a ressecção planejada. O volume do fígado remanescente é de 22% do total. Não há doença fora do fígado. Qual é o nome da ressecção e a melhor conduta?",
+  "alternativas": {
+   "A": "Hepatectomia direita; operar agora, pois o remanescente está acima de 20%.",
+   "B": "Hepatectomia esquerda; embolizar a veia porta esquerda antes da cirurgia.",
+   "C": "Setorectomia lateral esquerda; operar agora, sem necessidade de medir o volume.",
+   "D": "Trisseccionectomia direita; operar agora, pois 20% bastam em qualquer fígado.",
+   "E": "Trisseccionectomia direita; embolizar a veia porta direita antes da cirurgia."
+  },
+  "gabarito": "E",
+  "tema": "Fígado, vias biliares e pâncreas — Hepatectomia e fígado remanescente",
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-ilustrada/45.png",
+   "credito": "Esquema original.",
+   "tipo": "esquema"
+  },
+  "raciocinio": "A área marcada inclui os segmentos IV a VIII e deixa o II e o III: é a trisseccionectomia direita, ou hepatectomia direita ampliada. O mínimo de remanescente é cerca de 20% no fígado normal, 30% após quimioterapia prolongada e 40% na cirrose. Com 22% após 16 semanas de quimioterapia, falta volume. A embolização portal faz o remanescente crescer em algumas semanas.",
+  "analise": {
+   "A": "Errada. A hepatectomia direita tira os segmentos V a VIII e preserva o IV.",
+   "B": "Errada. A esquerda tira os segmentos II a IV.",
+   "C": "Errada. Tira só o II e o III, que aqui são o remanescente.",
+   "D": "Errada. 20% é o limite do fígado normal, não do tratado com quimioterapia."
+  },
+  "perola": "Além do volume final, conta o crescimento após a embolização: aumento menor que 5 pontos percentuais indica maior risco de insuficiência hepática.",
+  "evidencias": "• Shindoh J e cols. Ann Surg Oncol 2013;20:2493-500; terminologia de Brisbane 2000 (IHPBA).",
+  "pdf_origem": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
+  "n_original": 45
+ }
+]

@@ -280,7 +280,7 @@
         el('div', { class: 'qid' }, el('span', { class: 'num', text: `Questão ${i + 1}` }), el('span', { class: 'qbank' }, bdot(b.id), b.titulo)),
         el('div', { class: 'tools' }, el('span', { class: 'num', style: 'font-size:13px;color:var(--ink-3);margin-right:6px', text: `${i + 1} de ${N}` }), ferramentas())));
       sh.append(el('div', { class: 'prog' }, el('div', { style: `width:${(resp / N) * 100}%` })));
-      const body = el('div', { class: 'sheet-body', 'data-hlq': key(b.id, q.n) }, el('p', { class: 'enun', 'data-hl': 'enun', text: q.enunciado }));
+      const body = el('div', { class: 'sheet-body', 'data-hlq': key(b.id, q.n) }, el('p', { class: 'enun', 'data-hl': 'enun', text: q.enunciado }), figuraQ(q));
       const cortadas = simCortes();
       const revelada = simRevelada(sim, i);
       if (revelada) body.append(altsRevisao(q, marcada));
@@ -358,7 +358,7 @@
     // v70: a tela é refeita quando chegam dados (ex.: as respostas gravadas logo após a entrega); as questões abertas continuam abertas
     if (!SIM.resAbertos || SIM.resAbertos.id !== sim.id) SIM.resAbertos = { id: sim.id, set: new Set() };
     const abertas = SIM.resAbertos.set;
-    const corpo = (x) => el('div', { class: 'rbody', 'data-hlq': key(x.b.id, x.q.n) }, el('p', { class: 'enun', 'data-hl': 'enun', text: x.q.enunciado }), altsRevisao(x.q, x.m), buildExpl(x.q, x.m, x.b.id, !x.ok));
+    const corpo = (x) => el('div', { class: 'rbody', 'data-hlq': key(x.b.id, x.q.n) }, el('p', { class: 'enun', 'data-hl': 'enun', text: x.q.enunciado }), figuraQ(x.q), altsRevisao(x.q, x.m), buildExpl(x.q, x.m, x.b.id, !x.ok));
     const lista = el('div', { class: 'rlist' }, filtradas.map((x) => {
       const d = el('details', { class: 'rrow ' + (x.ok ? 'ok' : x.m ? 'bad' : 'blank'), 'data-i': String(x.i) },
         el('summary', {}, el('span', { class: 'num', text: x.i + 1 }),

@@ -24,6 +24,8 @@ Hoje o app roda como um artifact do Claude (banco de dados e IA vêm do próprio
 2. Rodar `python3 ferramentas/verificar.py`. O `montar.py` gera sozinho, em `dist/bancos/`, a parte leve e a parte de comentários de cada banco e um `index.json` que aponta para elas.
 3. Publicar `dist/index.html`, todo o `dist/bancos/` e o `bancos/<id>.json` completo (o app usa o completo como reserva).
 
+Questões com imagem (banco Cirurgia ilustrada): cada questão tem `imagem: {arquivo: "bancos/img/<banco>/<n>.jpg", credito, tipo}`. O `montar.py` copia `bancos/img/` para `dist/bancos/img/`, então publicar o `dist/bancos/` inteiro já leva as imagens. Para somar um PDF novo: `python3 ferramentas/parsers/parser_cirurgia_ilustrada.py bancos/cirurgia-ilustrada.json bancos/img/cirurgia-ilustrada <PDF 1> <PDF 2> ...` (sempre todos, na ordem) e atualizar o `total` no `index.json`.
+
 Se alguém publicar um `index.json` sem os campos `leve` e `detalhes`, o app continua funcionando: só abre mais devagar, porque baixa os bancos completos.
 
 ## Publicar uma versão nova

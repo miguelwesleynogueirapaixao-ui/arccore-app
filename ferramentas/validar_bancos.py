@@ -3,7 +3,7 @@
 Uso: python3 ferramentas/validar_bancos.py
 Sai com erro (código 1) se algum banco tiver problema grave.
 """
-import collections, json, os, sys
+import collections, json, os, re, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 B = os.path.join(RAIZ, 'bancos')
 OBRIG = ['n', 'enunciado', 'alternativas', 'gabarito', 'tema']
@@ -31,6 +31,15 @@ for b in idx['bancos']:
         alts = q.get('alternativas') or {}
         if q.get('gabarito') not in alts:
             erros.append(f"{b['id']} Q{q.get('n')}: gabarito {q.get('gabarito')} não é uma alternativa")
+        im = q.get('imagem')
+        if im is not None:
+            arq = (im or {}).get('arquivo') or ''
+            if not re.match(r'^bancos/img/[a-z0-9-]+/\d+\.(jpg|png)$', arq):
+                erros.append(f"{b['id']} Q{q.get('n')}: imagem com caminho fora do padrão bancos/img/<banco>/<n>.jpg|png ({arq})")
+            elif not os.path.exists(os.path.join(RAIZ, arq)):
+                erros.append(f"{b['id']} Q{q.get('n')}: imagem {arq} não existe")
+            elif not (im or {}).get('credito'):
+                avisos.append(f"{b['id']} Q{q.get('n')}: imagem sem crédito")
         if ' — ' not in (q.get('tema') or ''):
             avisos.append(f"{b['id']} Q{q.get('n')}: tema sem ' — Subtema'")
     g = collections.Counter(q.get('gabarito') for q in qs)

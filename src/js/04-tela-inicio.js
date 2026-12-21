@@ -31,6 +31,8 @@
     'vias-biliares': '<path d="M3 8.5C3 6 6.5 5 11 5s10 1 10 4c0 2.6-3.6 4.3-7 6.2-2.4 1.4-4 3.3-6 3.3C4.8 18.5 3 13.5 3 8.5z"/><path d="M12.5 13.5l1.5 3.5v4.5"/><ellipse class="ac" cx="10.4" cy="13.6" rx="1.5" ry="2.2" transform="rotate(-25 10.4 13.6)"/>',
     'uro-oncologia': '<path d="M9 3.5C5.5 3.5 4 7.3 4 11.3S5.5 20 9 20c2.5 0 3.2-2 2.2-4-.7-1.4-.7-3.4 0-4.8 1.2-1.7 1-7.7-2.2-7.7z"/><path class="ac-s" d="M11.7 11.8h3.3c1.5 0 2.5 1 2.5 2.5v7.2"/>',
     'cirurgia-toracica': '<path d="M12 3v8.5"/><path d="M12 11.5 9.5 13.5M12 11.5l2.5 2"/><path d="M9.3 6.5C6 7.5 4 12 4 16.5c0 2 1.3 3 3.1 2.5l2.4-.8V9"/><path d="M14.7 6.5C18 7.5 20 12 20 16.5c0 2-1.3 3-3.1 2.5l-2.4-.8V9"/>',
+    // Cirurgia ilustrada (v93): moldura de imagem com montanha e sol
+    'cirurgia-ilustrada': '<rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="m3 16.5 5-5 4 4 2.5-2.5L21 18"/><circle class="ac" cx="15.5" cy="9" r="1.6"/>',
     // Banco R1 (em preparo): estetoscópio
     'banco-r1': '<path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M10 12v3.5a4.5 4.5 0 0 0 9 0V13"/><circle class="ac" cx="19" cy="11" r="2"/><path d="M4.5 3H7.5M12.5 3h3"/>',
   };

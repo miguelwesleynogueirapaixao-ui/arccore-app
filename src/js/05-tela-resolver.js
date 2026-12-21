@@ -72,6 +72,7 @@
     const body = el('div', { class: 'sheet-body' + (S.anim === key(b.id, n) ? ' anim' : ''), 'data-hlq': key(b.id, n) });
     S.anim = null;
     body.append(el('p', { class: 'enun', 'data-hl': 'enun', text: q.enunciado }));
+    body.append(figuraQ(q) || '');
     const alts = el('div', { class: 'alts', role: 'radiogroup', 'aria-label': 'Alternativas' });
     ordemQ.forEach((L, i) => {
       const D = LETRAS[i];
