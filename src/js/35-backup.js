@@ -17,6 +17,12 @@
     }
     const ids = [...new Set([...S.bancos, ...S.gerados].map((b) => b.id))];
     for (const id of ids) { // uma consulta por banco: cada uma fica bem abaixo do teto
+      const np = nome === 'respostas' ? partesDe(banco(id)) : 0; // v86: banco grande vai por partes de 500
+      if (np) {
+        juntar(await S.db.collection(nome).where('banco', '==', id).limit(TETO).get()); // as antigas, sem `parte`
+        for (let k = 0; k < np; k++) juntar(await S.db.collection(nome).where('parte', '==', id + '#' + k).limit(TETO).get());
+        continue;
+      }
       const n = juntar(await S.db.collection(nome).where('banco', '==', id).limit(TETO).get());
       if (n >= TETO) throw new Error(`"${nome}" do banco ${id} passou de ${TETO} documentos`);
     }

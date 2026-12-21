@@ -73,6 +73,46 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
     await ctx.close();
   }
 
+  // 2b) banco com mais de 1.000 questões (v86): respostas lidas por partes de 500, as antigas ganham `parte`
+  async function paginaBancoGrande(N, semParteAte) {
+    const { ctx, p, erros } = await novaPagina(browser, { bancoFalso: true });
+    await p.route(/bancos\/index\.json/, async (r) => {
+      const j = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dist', 'bancos', 'index.json'), 'utf8'));
+      j.bancos.push({ id: 'banco-grande', titulo: 'Banco Grande', pdf: 'teste', arquivo: 'bancos/banco-grande.json', total: 1600 });
+      r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) });
+    });
+    await p.route(/bancos\/banco-grande\.json/, (r) => r.fulfill({ status: 200, contentType: 'application/json',
+      body: JSON.stringify(Array.from({ length: 1600 }, (_, i) => ({ n: i + 1, enunciado: 'Q' + (i + 1), alternativas: { A: 'a', B: 'b' }, gabarito: 'A', tema: 'T' + (i % 7) + ' — S' }))) }));
+    await p.addInitScript(([N, ate]) => {
+      const em = new Date(Date.now() - 3 * 864e5).toISOString();
+      for (let n = 1; n <= N; n++) {
+        const r = { banco: 'banco-grande', n, tema: 'T', subtema: '', marcada: 'A', gabarito: 'A', acertou: true, primeira: true, tentativas: 1, acertos: 1, em };
+        if (n > ate) r.parte = 'banco-grande#' + Math.floor((n - 1) / 500); // as primeiras imitam respostas antigas, sem parte
+        window.__store.set(`respostas/banco-grande__${n}`, r);
+      }
+    }, [N, semParteAte]);
+    await p.goto('http://localhost:8790/'); await esperarBancos(p);
+    await p.waitForFunction(() => window.__T.S.respPronta, null, { timeout: 15000 });
+    await p.waitForTimeout(1500);
+    const r = await p.evaluate(() => ({
+      vistos: [...window.__T.S.resp.keys()].filter((k) => k.startsWith('banco-grande__')).length,
+      semParte: [...window.__store.entries()].filter(([k, v]) => k.startsWith('respostas/banco-grande__') && !v.parte).length,
+      toast: document.querySelector('#toast').textContent,
+    }));
+    await ctx.close();
+    return { r, erros };
+  }
+  {
+    const a = await paginaBancoGrande(1600, 0);
+    const b = await paginaBancoGrande(400, 60); // hoje: banco novo com poucas respostas antigas, gravadas antes da v86
+    junta('Banco com mais de 1.000 questões', [
+      { nome: 'Com 1.600 respostas de um só banco, o app enxerga todas', ok: a.r.vistos === 1600, erro: `enxergou ${a.r.vistos}` },
+      { nome: 'Não aparece o aviso de teto de 1.000', ok: !/chegou a/.test(a.r.toast), erro: a.r.toast },
+      { nome: 'Respostas antigas sem "parte" ganham o campo e continuam aparecendo', ok: b.r.semParte === 0 && b.r.vistos === 400, erro: JSON.stringify(b.r) },
+      { nome: 'Sem erro de JavaScript com um banco grande', ok: !a.erros.length && !b.erros.length, erro: [...a.erros, ...b.erros].join(' | ') },
+    ]);
+  }
+
   // 3) um banco de questões com defeito não derruba o app
   {
     const { ctx, p, erros } = await novaPagina(browser);

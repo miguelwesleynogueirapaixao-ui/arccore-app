@@ -63,21 +63,44 @@
   // bem abaixo do teto. Qualquer leitura que chegue a 90% do teto avisa na tela, em vez de cortar em silêncio.
   const TETO = 1000;
   const avisadosTeto = new Set();
-  // maximo: quantos documentos a consulta pode ter no máximo (fatia de um banco = nº de questões, um doc por questão).
-  // Se cabe no teto, não há como cortar e não avisa (o Banco R1 tem ~1.000 questões, pedido do Miguel em 2026-12-21).
-  function vigiarTeto(nome, snap, maximo) {
-    if (maximo != null && maximo < TETO) return;
+  function vigiarTeto(nome, snap) {
     if (snap.size < TETO * 0.9 || avisadosTeto.has(nome)) return;
     avisadosTeto.add(nome);
     console.warn(`[ARCCORE] ${nome}: ${snap.size} de ${TETO} documentos lidos`);
     toast(`Atenção: "${nome}" chegou a ${snap.size} de ${TETO} registros lidos. Avise o Claude para ampliar.`);
+  }
+  // v86: banco sem limite de tamanho (pedido do Miguel, 2026-12-21). Toda resposta grava `parte` = "<banco>#<k>",
+  // com k = (n - 1) / 500 arredondado para baixo. Banco com questão acima de n 500 (ex.: Banco R1, 989 questões)
+  // é lido em várias consultas, uma por parte de 500, cada uma bem abaixo do teto de 1.000.
+  const PARTE = 500;
+  const parteDe = (bId, n) => bId + '#' + Math.floor((Number(n) - 1) / PARTE);
+  const partesDe = (b) => { const maxN = Math.max(0, ...(b?.questoes || []).map((q) => Number(q.n) || 0)); return maxN > PARTE ? Math.ceil(maxN / PARTE) : 0; };
+  // respostas antigas desse banco (ou gravadas por uma versão velha do app aberta em outro aparelho), sem `parte`,
+  // ganham o campo ao abrir o app e passam a entrar nas consultas por parte
+  async function completarPartes(db, b) {
+    try {
+      const snap = await db.collection('respostas').where('banco', '==', b.id).limit(TETO).get();
+      for (const d of snap.docs) {
+        const r = d.data(); if (r.parte) continue;
+        const reg = { ...r, parte: parteDe(b.id, r.n) };
+        S.resp.set(d.id, reg);
+        await db.doc('respostas/' + d.id).set(reg);
+      }
+      safeRender();
+    } catch (e) { registrarErro('completar partes ' + b.id, e, false); }
   }
   function falhaOuvir(nome) {
     return (e) => { console.warn(`[ARCCORE] leitura de ${nome} parou:`, e?.code || e); setSync(false, 'Sem conexão'); };
   }
   function ouvirRespostas(db) {
     const ids = S.bancos.map((b) => b.id).slice(0, 29); // "not-in" aceita até 30 valores
-    const fatias = ids.map((id) => ({ nome: 'respostas de ' + id, maximo: banco(id)?.questoes?.length, q: db.collection('respostas').where('banco', '==', id) }));
+    const fatias = [];
+    for (const id of ids) {
+      const np = partesDe(banco(id));
+      if (!np) { fatias.push({ nome: 'respostas de ' + id, q: db.collection('respostas').where('banco', '==', id) }); continue; }
+      for (let k = 0; k < np; k++) fatias.push({ nome: `respostas de ${id} (parte ${k + 1})`, q: db.collection('respostas').where('parte', '==', id + '#' + k) });
+      completarPartes(db, banco(id));
+    }
     fatias.push({ nome: 'respostas (outros bancos)', q: ids.length ? db.collection('respostas').where('banco', 'not-in', ids) : db.collection('respostas') });
     let faltam = fatias.length;
     const chegou = (f) => { if (f.ok) return; f.ok = true; faltam--; };
@@ -87,7 +110,7 @@
           if (ch.type === 'removed') S.resp.delete(ch.doc.id);
           else S.resp.set(ch.doc.id, ch.doc.data());
         }
-        vigiarTeto(f.nome, snap, f.maximo);
+        vigiarTeto(f.nome, snap);
         chegou(f);
         if (faltam > 0) return; // só desenha quando todas as fatias chegaram, para não mostrar números parciais
         S.respPronta = true;
@@ -159,7 +182,7 @@
     // refazer no mesmo dia não apaga o erro: o acerto fica registrado à parte e a questão continua na revisão
     const mesmoDia = !!ant?.em && diaLocal(ant.em) === hoje();
     if (mesmoDia && acertou) {
-      const reg = { ...ant, tentativas: (ant.tentativas || 1) + 1, acertos: (ant.acertos || 0) + 1, refeita: { marcada, acertou, conf: conf || null, em: agora } };
+      const reg = { ...ant, parte: parteDe(b, q.n), tentativas: (ant.tentativas || 1) + 1, acertos: (ant.acertos || 0) + 1, refeita: { marcada, acertou, conf: conf || null, em: agora } };
       S.resp.set(k, reg);
       if (S.db) {
         try { await S.db.doc('respostas/' + k).set(reg); }
@@ -169,7 +192,7 @@
     }
     const agenda = proximoSrs(ant, acertou, conf);
     const reg = {
-      banco: b, n: q.n, tema: temaDe(q), subtema: subDe(q),
+      banco: b, n: q.n, parte: parteDe(b, q.n), tema: temaDe(q), subtema: subDe(q),
       marcada, gabarito: q.gabarito, acertou,
       primeira: ant ? ant.primeira : acertou,
       tentativas: (ant?.tentativas || 0) + 1,
