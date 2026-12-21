@@ -4,6 +4,7 @@ Versões anteriores ao repositório, reconstruídas das anotações do projeto (
 
 | Versão | Data | Mudança |
 | --- | --- | --- |
+| v89 | 2026-12-21 | **MED CIR 05 somado ao Banco R1** (pedido do Miguel): +499 questões de hérnias e obstrução intestinal (8 capítulos), numeradas 2001–2499. Banco R1 agora tem 2.488 questões e 81 temas, lidas em 5 partes de 500 |
 | v88 | 2026-12-21 | **MED CIR 04 somado ao Banco R1** (pedido do Miguel): +500 questões de abdome agudo e pancreatites (11 capítulos), numeradas 1501–2000. Banco R1 agora tem 1.989 questões e 73 temas, lidas em 4 partes de 500. Todas de múltipla escolha (o PDF já converteu as 20 discursivas) |
 | v87 | 2026-12-21 | **MED CIR 03 somado ao Banco R1** (pedido do Miguel): +500 questões de hemorragia digestiva e proctologia (16 capítulos), numeradas 1001–1500. Banco R1 agora tem 1.489 questões e 63 temas, lidas em 3 partes de 500 (v86). Nenhuma questão aberta nem dependente de imagem no MED CIR 03 |
 | v86 | 2026-12-21 | **Banco sem limite de questões** (pedido do Miguel): toda resposta grava `parte` (`<banco>#<k>`, uma parte a cada 500 questões). Banco com questão acima da nº 500 (Banco R1) tem as respostas lidas uma parte por vez, cada consulta bem abaixo do teto de 1.000; o backup também. Respostas antigas desse banco sem `parte` ganham o campo ao abrir o app. 4 testes novos (1.600 respostas num banco só) |
