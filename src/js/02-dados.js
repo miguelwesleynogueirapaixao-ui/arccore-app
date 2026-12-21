@@ -63,7 +63,10 @@
   // bem abaixo do teto. Qualquer leitura que chegue a 90% do teto avisa na tela, em vez de cortar em silêncio.
   const TETO = 1000;
   const avisadosTeto = new Set();
-  function vigiarTeto(nome, snap) {
+  // maximo: quantos documentos a consulta pode ter no máximo (fatia de um banco = nº de questões, um doc por questão).
+  // Se cabe no teto, não há como cortar e não avisa (o Banco R1 tem ~1.000 questões, pedido do Miguel em 2026-12-21).
+  function vigiarTeto(nome, snap, maximo) {
+    if (maximo != null && maximo < TETO) return;
     if (snap.size < TETO * 0.9 || avisadosTeto.has(nome)) return;
     avisadosTeto.add(nome);
     console.warn(`[ARCCORE] ${nome}: ${snap.size} de ${TETO} documentos lidos`);
@@ -74,7 +77,7 @@
   }
   function ouvirRespostas(db) {
     const ids = S.bancos.map((b) => b.id).slice(0, 29); // "not-in" aceita até 30 valores
-    const fatias = ids.map((id) => ({ nome: 'respostas de ' + id, q: db.collection('respostas').where('banco', '==', id) }));
+    const fatias = ids.map((id) => ({ nome: 'respostas de ' + id, maximo: banco(id)?.questoes?.length, q: db.collection('respostas').where('banco', '==', id) }));
     fatias.push({ nome: 'respostas (outros bancos)', q: ids.length ? db.collection('respostas').where('banco', 'not-in', ids) : db.collection('respostas') });
     let faltam = fatias.length;
     const chegou = (f) => { if (f.ok) return; f.ok = true; faltam--; };
@@ -84,7 +87,7 @@
           if (ch.type === 'removed') S.resp.delete(ch.doc.id);
           else S.resp.set(ch.doc.id, ch.doc.data());
         }
-        vigiarTeto(f.nome, snap);
+        vigiarTeto(f.nome, snap, f.maximo);
         chegou(f);
         if (faltam > 0) return; // só desenha quando todas as fatias chegaram, para não mostrar números parciais
         S.respPronta = true;

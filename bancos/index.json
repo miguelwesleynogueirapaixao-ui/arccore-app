@@ -326,9 +326,9 @@
   {
    "id": "banco-r1",
    "titulo": "Banco R1",
-   "pdf": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
+   "pdf": "MED CIR 01 (hepatologia e HPB) + MED CIR 02 (esôfago, estômago e duodeno)",
    "arquivo": "bancos/banco-r1.json",
-   "total": 494
+   "total": 989
   }
  ]
 }
