@@ -13,6 +13,8 @@ Formato de cada questão:
   Comentário: <texto> [1, 2]
 Tema do app = "<capítulo> — <subtema>". Itens CERTO/ERRADO viram A) Certo / B) Errado.
 As questões abertas (sem alternativas) ficam de fora do banco, porque o app só corrige múltipla escolha; o parser lista quais são.
+Também ficam de fora as que dependem de imagem ausente no PDF (SEM_IMAGEM, auditoria de 21/12/2026), e CORRECOES guarda
+consertos pontuais de texto. O "Tema:" que quebra em duas linhas no PDF é juntado (antes, a 2ª linha caía no enunciado).
 """
 import json, os, re, subprocess, sys
 
@@ -80,6 +82,14 @@ def ler_pdf(PDF, base):
         s = '\n'.join(ls)
         sub = re.search(r'^Tema:\s*(.+)$', s, re.M)
         corpo = s[sub.end():] if sub else s
+        subtema = sub.group(1).strip() if sub else q['cap']
+        if sub:
+            # o "Tema:" pode quebrar em 2 linhas no PDF; a 2ª linha é curta e vem antes do enunciado
+            resto = corpo.lstrip('\n').split('\n')
+            if (len(resto) > 2 and len(subtema) >= 30 and 0 < len(resto[0]) <= 30 and not re.search(r'[:?.!]$', resto[0])
+                    and not re.match(r'^[A-E]\)', resto[0]) and not re.match(r'^[A-E]\)', resto[1])):
+                subtema += ' ' + resto[0]
+                corpo = '\n'.join(resto[1:])
         gi = re.search(r'^Gabarito:', corpo, re.M); ci = re.search(r'^Comentário:', corpo, re.M)
         antes, gab, com = corpo[:gi.start()], corpo[gi.end():ci.start()], corpo[ci.end():]
         alts, enun, atual = {}, [], None
@@ -102,7 +112,7 @@ def ler_pdf(PDF, base):
                     a, b = map(int, re.split('[–-]', parte)); nums += list(range(a, b + 1))
                 elif parte.isdigit(): nums.append(int(parte))
         item = {'n': base + q['n'], 'n_original': q['n'], 'pdf_origem': os.path.basename(PDF), 'enunciado': junta(enun), 'alternativas': alts, 'gabarito': None,
-                'tema': f"{q['cap']} — {junta(sub.group(1).split(chr(10))) if sub else q['cap']}",
+                'tema': f"{q['cap']} — {subtema}",
                 'raciocinio': com, 'id_original': q['id_original']}
         if q['adaptada']: item['adaptada'] = True
         if alts:
@@ -115,11 +125,52 @@ def ler_pdf(PDF, base):
     return banco, len(refs)
 
 
+# Caracteres que o próprio PDF traz quebrados (acento solto, aspas e hífen viraram "?")
+PALAVRAS = {'medicac?a?o': 'medicação', 'pro?-cine?tica': 'pró-cinética', 'reforc?ar': 'reforçar', 'orientac?o?es': 'orientações',
+            'diete?ticas': 'dietéticas', 'cli?nico': 'clínico', 'endosco?pico': 'endoscópico', 'ressona?ncia': 'ressonância',
+            'magne?tica': 'magnética', 'ciru?rgica': 'cirúrgica', 'extra?hepática': 'extra-hepática', 'pós?operatória': 'pós-operatória',
+            'AINE?s': 'AINEs'}
+
+def limpar(t):
+    for a, b in PALAVRAS.items(): t = t.replace(a, b)
+    t = re.sub(r' \?(?= |[,.;:])', ' –', t)  # travessão
+    return re.sub(r'(?<![\w?])\?([^?\n]{1,80}?)\?(?!\w)', r'“\1”', t)  # ?texto? -> “texto”
+
+# Auditoria de 21/12/2026: questões que dependem de imagem ou de exame que não está no PDF (ficam fora do banco)
+SEM_IMAGEM = {
+    700: 'pede o achado do esofagograma ("Foi realizado o seguinte exame:"), que não está no PDF',
+    1571: 'o resultado da tomografia não está no PDF e o quadro sem ela aponta para cistite',
+    1645: '"alterações apresentadas nas figuras" do ultrassom: sem a imagem não dá para separar apendicite complicada de não complicada',
+    1654: 'mesmo caso da 1571: depende do resultado da tomografia, que não está no PDF',
+    1655: 'mesmo caso da 1571: a conduta depende da tomografia, que não está no PDF',
+    1781: '"Realizou radiografia (abaixo)": a radiografia que decide o diagnóstico não está no PDF',
+    1783: 'cópia da 1781, com a mesma radiografia ausente',
+    1927: '"radiografia de tórax e eletrocardiograma abaixo" ausentes; sem eles o quadro sugere dissecção de aorta, não o gabarito',
+    2302: '"Uma radiografia é solicitada" sem o resultado; é ela que separa as alternativas',
+    2389: '"Segue radiografia de abdome": a radiografia não está no PDF',
+    2390: 'mesmo caso da 2389, com a mesma radiografia ausente',
+}
+# Correções de texto que o parser não consegue resolver sozinho
+CORRECOES = {
+    # "(Child-Pugh C)" quebrou a linha e o "C)" virou alternativa
+    123: {'alternativas': {'B': 'Os pacientes com cirrose descompensada (Child-Pugh C) têm maior chance de óbito quando comparados aos pacientes sem cirrose instalada.',
+                           'C': 'Tratamentos cirúrgicos são geralmente de primeira linha, uma vez que estes pacientes têm risco elevado para endoscopia digestiva alta em decorrência da função hepática descompensada.'}},
+}
+
 banco, nrefs = [], 0
 for i, arq in enumerate(PDFS):
     parte, r = ler_pdf(arq, 500 * i); banco += parte; nrefs += r
 abertas = [q for q in banco if q.get('aberta')]
 banco = [q for q in banco if not q.get('aberta')]
+for q in banco:
+    q['enunciado'] = limpar(q['enunciado']); q['raciocinio'] = limpar(q['raciocinio'])
+    q['alternativas'] = {k: limpar(v) for k, v in q['alternativas'].items()}
+    for campo, valor in CORRECOES.get(q['n'], {}).items():
+        if campo == 'alternativas': q['alternativas'].update(valor)
+        else: q[campo] = valor
+retiradas = [q['n'] for q in banco if q['n'] in SEM_IMAGEM]
+banco = [q for q in banco if q['n'] not in SEM_IMAGEM]
 json.dump(banco, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(banco), 'questões de múltipla escolha;', nrefs, 'referências;', len({q['tema'].split(' — ')[0] for q in banco}), 'capítulos')
+print('dependem de imagem, fora do banco:', ', '.join(f"Q{n}" for n in retiradas))
 print('abertas, fora do banco:', ', '.join(f"Q{q['n_original']:03d} de {q['pdf_origem']}" for q in abertas))
