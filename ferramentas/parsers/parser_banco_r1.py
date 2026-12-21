@@ -13,6 +13,7 @@ Formato de cada questão:
   Comentário: <texto> [1, 2]
 Tema do app = "<capítulo> — <subtema>". Itens CERTO/ERRADO viram A) Certo / B) Errado.
 As questões abertas (sem alternativas) ficam de fora do banco, porque o app só corrige múltipla escolha; o parser lista quais são.
+Acentos que o PDF perdeu ("?" no meio da palavra) são repostos pelo vocabulário do próprio banco.
 Também ficam de fora as que dependem de imagem ausente no PDF (SEM_IMAGEM), as com erro técnico (COM_ERRO) e as repetidas
 (fica a de menor número), todas da auditoria de 21/12/2026. CORRECOES guarda
 consertos pontuais de texto. O "Tema:" que quebra em duas linhas no PDF é juntado (antes, a 2ª linha caía no enunciado).
@@ -130,7 +131,7 @@ def ler_pdf(PDF, base):
 PALAVRAS = {'medicac?a?o': 'medicação', 'pro?-cine?tica': 'pró-cinética', 'reforc?ar': 'reforçar', 'orientac?o?es': 'orientações',
             'diete?ticas': 'dietéticas', 'cli?nico': 'clínico', 'endosco?pico': 'endoscópico', 'ressona?ncia': 'ressonância',
             'magne?tica': 'magnética', 'ciru?rgica': 'cirúrgica', 'extra?hepática': 'extra-hepática', 'pós?operatória': 'pós-operatória',
-            'AINE?s': 'AINEs'}
+            'AINE?s': 'AINEs', 'Jose? ': 'José '}
 
 def limpar(t):
     for a, b in PALAVRAS.items(): t = t.replace(a, b)
@@ -150,6 +151,8 @@ SEM_IMAGEM = {
     2302: '"Uma radiografia é solicitada" sem o resultado; é ela que separa as alternativas',
     2389: '"Segue radiografia de abdome": a radiografia não está no PDF',
     2390: 'mesmo caso da 2389, com a mesma radiografia ausente',
+    2551: '"(imagem da endoscopia)": é a imagem que separa úlcera, câncer e GIST, e ela não está no PDF',
+    2968: 'mesmo caso da 2551: a conduta depende da suspeita tirada da imagem da endoscopia, que não está no PDF',
 }
 # Auditoria de 21/12/2026: erros técnicos que comprometem a resolução (o Miguel pediu para excluir)
 COM_ERRO = {
@@ -170,9 +173,38 @@ for i, arq in enumerate(PDFS):
     parte, r = ler_pdf(arq, 500 * i); banco += parte; nrefs += r
 abertas = [q for q in banco if q.get('aberta')]
 banco = [q for q in banco if not q.get('aberta')]
+# Acentos que o PDF perdeu no meio da palavra ("esponta?nea", "situac?a?o"): para cada palavra com "?" entre letras,
+# tenta pôr o acento na vogal antes do "?" (ou ç no c) e fica com a forma que mais aparece no resto do banco.
+import collections, itertools
+_VOC = collections.Counter(w.lower() for q in banco for t in [q['enunciado'], q['raciocinio'], *q['alternativas'].values()]
+                           for w in re.findall(r'[A-Za-zÀ-ÿ]+', t))
+_ACENTO = {'a': 'áâãà', 'e': 'éê', 'i': 'í', 'o': 'óôõ', 'u': 'úü', 'c': 'ç', 'A': 'ÁÂÃ', 'E': 'ÉÊ', 'I': 'Í', 'O': 'ÓÔÕ', 'U': 'Ú', 'C': 'Ç'}
+def _acentuar(m):
+    w = m.group(0); partes = w.split('?')
+    opcoes = [[p[-1]] + list(_ACENTO.get(p[-1], '')) if p else [''] for p in partes[:-1]]
+    melhor, nota = None, 0
+    for esc in itertools.product(*opcoes):
+        cand = ''.join(p[:-1] + e for p, e in zip(partes[:-1], esc)) + partes[-1]
+        if _VOC[cand.lower()] > nota: melhor, nota = cand, _VOC[cand.lower()]
+    if melhor: return melhor
+    # palavra que não aparece no banco: acento agudo na vogal (ç no c), que é o caso mais comum
+    return ''.join(p[:-1] + {'a': 'á', 'e': 'é', 'i': 'í', 'o': 'ó', 'u': 'ú', 'c': 'ç'}.get(p[-1], p[-1]) for p in partes[:-1]) + partes[-1]
+def _final(m):
+    w = m.group(1)
+    cands = [w[:-1] + e for e in _ACENTO.get(w[-1], '')]
+    melhor = max(cands, key=lambda c: _VOC[c.lower()], default=None)
+    return melhor if melhor and _VOC[melhor.lower()] else m.group(0)
+def acentos(t):
+    for a, b in PALAVRAS.items(): t = t.replace(a, b)
+    t = re.sub(r'(?<!\?)\b([A-Za-zÀ-ÿ]+)\?(?= [a-zà-ÿ])', _final, t)
+    t = re.sub(r'\b(SatO|SpO|SaO|PaO|PaCO|CO|O)\?(?=[\s:,.;)])', r'\1₂', t)  # O₂ e CO₂ que o PDF perdeu  # acento perdido no fim ("e?" = é, "Esta?" = Está)
+    t = re.sub(r'[A-Za-zÀ-ÿ]+(?:\?[A-Za-zÀ-ÿ]+)+', _acentuar, t)
+    t = re.sub(r'\b([Ee]st|[Ll]evant|[Ll]ev|[Pp]rescrev|[Cc]heg)([aeo])\?(?=-)', lambda m: m.group(1) + {'a': 'á', 'e': 'ê', 'o': 'ô'}[m.group(2)], t)  # "leva?-la" 
+    t = re.sub(r'(?<=\s)a\?(?=\s)', 'à', t)                # crase solta ("leva-la a? uma")
+    return re.sub(r'(?<=\d)\?(?=\d)', '–', t)              # faixa numérica ("40?50 anos")
 for q in banco:
-    q['enunciado'] = limpar(q['enunciado']); q['raciocinio'] = limpar(q['raciocinio'])
-    q['alternativas'] = {k: limpar(v) for k, v in q['alternativas'].items()}
+    q['enunciado'] = limpar(acentos(q['enunciado'])); q['raciocinio'] = limpar(acentos(q['raciocinio']))
+    q['alternativas'] = {k: limpar(acentos(v)) for k, v in q['alternativas'].items()}
     for campo, valor in CORRECOES.get(q['n'], {}).items():
         if campo == 'alternativas': q['alternativas'].update(valor)
         else: q[campo] = valor
