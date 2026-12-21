@@ -326,9 +326,9 @@
   {
    "id": "banco-r1",
    "titulo": "Banco R1",
-   "pdf": "MED CIR 01 (hepatologia e HPB) + MED CIR 02 (esôfago, estômago e duodeno) + MED CIR 03 (hemorragia digestiva e proctologia)",
+   "pdf": "MED CIR 01 (hepatologia e HPB) + 02 (esôfago, estômago e duodeno) + 03 (hemorragia digestiva e proctologia) + 04 (abdome agudo e pancreatites)",
    "arquivo": "bancos/banco-r1.json",
-   "total": 1489
+   "total": 1989
   }
  ]
 }
