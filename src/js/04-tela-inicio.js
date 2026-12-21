@@ -18,6 +18,7 @@
     $('#hoje').replaceChildren(...[faixaRevd(), faixaSimDia(), faixaProva(), faixaCrono(), painelHoje()].filter(Boolean));
     const box = $('#banks'); box.replaceChildren();
     for (const b of bancosLista()) box.append(cartaoBanco(b));
+    for (const b of S.preparo || []) box.append(cartaoPreparo(b));
   }
   // cartão de um banco (aba Bancos e aba Engenharia Reversa)
   // v72: ícone de cada subespecialidade (traço 1,8; partes com class "ac" ficam preenchidas)
@@ -30,6 +31,8 @@
     'vias-biliares': '<path d="M3 8.5C3 6 6.5 5 11 5s10 1 10 4c0 2.6-3.6 4.3-7 6.2-2.4 1.4-4 3.3-6 3.3C4.8 18.5 3 13.5 3 8.5z"/><path d="M12.5 13.5l1.5 3.5v4.5"/><ellipse class="ac" cx="10.4" cy="13.6" rx="1.5" ry="2.2" transform="rotate(-25 10.4 13.6)"/>',
     'uro-oncologia': '<path d="M9 3.5C5.5 3.5 4 7.3 4 11.3S5.5 20 9 20c2.5 0 3.2-2 2.2-4-.7-1.4-.7-3.4 0-4.8 1.2-1.7 1-7.7-2.2-7.7z"/><path class="ac-s" d="M11.7 11.8h3.3c1.5 0 2.5 1 2.5 2.5v7.2"/>',
     'cirurgia-toracica': '<path d="M12 3v8.5"/><path d="M12 11.5 9.5 13.5M12 11.5l2.5 2"/><path d="M9.3 6.5C6 7.5 4 12 4 16.5c0 2 1.3 3 3.1 2.5l2.4-.8V9"/><path d="M14.7 6.5C18 7.5 20 12 20 16.5c0 2-1.3 3-3.1 2.5l-2.4-.8V9"/>',
+    // Banco R1 (em preparo): estetoscópio
+    'banco-r1': '<path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M10 12v3.5a4.5 4.5 0 0 0 9 0V13"/><circle class="ac" cx="19" cy="11" r="2"/><path d="M4.5 3H7.5M12.5 3h3"/>',
   };
   const ICONE_GENERICO = '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/>';
   function iconeBanco(id) {
@@ -59,4 +62,23 @@
         el('button', { class: 'btn', onclick: () => iniciar(b.id, 'nao', 'aleatorio'), text: 'Sortear inéditas' }),
         el('button', { class: 'btn', disabled: !s.erradas, onclick: () => iniciar(b.id, 'erradas', 'aleatorio'), text: `Revisar erradas (${s.erradas})` }),
         el('button', { class: 'btn', onclick: () => { S.stBanco = b.id; go('estatisticas'); }, text: 'Estatísticas' })));
+  }
+  // v83: cartão de um banco em preparo (index.json "preparo"): mesmo visual, sem questões ainda (pedido do Miguel: Banco R1)
+  function cartaoPreparo(b) {
+    return el('div', { class: 'bank com-capa bank-preparo', 'data-banco': b.id, style: '--cor-banco:var(--bank-' + (((S.bancos || []).length + (S.preparo || []).indexOf(b)) % 5) + ')' },
+      el('div', { class: 'bank-capa', 'aria-hidden': 'true' }),
+      el('div', { class: 'bank-head' }, el('span', { class: 'bank-ico', 'aria-hidden': 'true' }, iconeBanco(b.id)),
+        el('div', { class: 'bank-tit' }, el('h2', {}, b.titulo), el('div', { class: 'src', text: 'Banco em preparo' })), ring(0, false)),
+      el('div', { class: 'bank-prog' },
+        el('div', { class: 'bp-top' }, el('span', { class: 'eyebrow', text: 'Andamento' }), el('span', { class: 'bp-v' }, el('b', { class: 'num', text: '0%' }), ' · nenhuma questão ainda')),
+        el('div', { class: 'bp-bar', 'aria-hidden': 'true' }, el('i', { style: 'width:0' }))),
+      el('div', { class: 'bank-stats' },
+        el('div', {}, el('span', { class: 'num', text: '0/0' }), el('span', { text: 'respondidas' })),
+        el('div', {}, el('span', { class: 'num', text: '0' }), el('span', { text: 'acertos' })),
+        el('div', {}, el('span', { class: 'num', text: '0' }), el('span', { text: 'erros' }))),
+      el('p', { class: 'preparo-txt', text: b.descricao || 'Este banco ainda não tem questões.' }),
+      el('div', { class: 'actions' },
+        el('button', { class: 'btn primary', disabled: true, text: 'Começar' }),
+        el('button', { class: 'btn', disabled: true, text: 'Sortear inéditas' }),
+        el('button', { class: 'btn', disabled: true, text: 'Estatísticas' })));
   }

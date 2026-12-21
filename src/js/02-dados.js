@@ -25,6 +25,8 @@
       } catch (e) { b.falhou = true; falhos.push(b.titulo || b.id); registrarErro('carregar banco ' + b.id, e, false); }
     }));
     S.bancos = j.bancos.filter((b) => !b.falhou);
+    // bancos em preparo (ainda sem questões, ex.: Banco R1): só aparecem como cartão na tela inicial, fora de S.bancos
+    S.preparo = Array.isArray(j.preparo) ? j.preparo.filter((b) => b && b.id && b.titulo) : [];
     if (!S.bancos.length) throw new Error('nenhum banco carregou');
     if (falhos.length) setTimeout(() => toast(`Não consegui abrir: ${falhos.join(', ')}. Os outros bancos estão normais.`), 1500);
     if (!S.bancos.find((b) => b.id === S.bancoId)) S.bancoId = S.bancos[0]?.id;

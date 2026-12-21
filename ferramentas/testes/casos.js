@@ -350,5 +350,12 @@ window.__casos = async (T) => {
     igual(document.querySelector(sel).title, 'Abrir a apostila');
     T.AP.uploads.delete('cirurgia-estomago'); T.renderAll();
   });
+  await t('Banco R1 aparece na tela inicial como banco em preparo, sem entrar nos bancos', async () => {
+    T.go('inicio'); await new Promise((r) => setTimeout(r, 50));
+    const c = document.querySelector('.bank.bank-preparo[data-banco="banco-r1"]'); ok(c, 'sem cartão do Banco R1');
+    ok(/Banco R1/.test(c.querySelector('h2').textContent), 'título: ' + c.querySelector('h2').textContent);
+    ok([...c.querySelectorAll('.actions button')].every((b) => b.disabled), 'botões deveriam estar desativados');
+    ok(!T.S.bancos.some((b) => b.id === 'banco-r1'), 'Banco R1 não deveria estar em S.bancos');
+  });
   return res;
 };
