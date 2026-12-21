@@ -1632,3 +1632,5 @@ button.bank-ico:focus-visible { outline: 3px solid var(--accent); outline-offset
 .rd-fim-det b { color: var(--ink); }
 @media (max-width: 560px) { .rd-cal { grid-template-columns: repeat(15, minmax(0, 1fr)); } .rd-head .btn { width: 100%; } }
 body:has(.tour.rd-fim) .rw, body:has(.tour.rd-fim) .av15 { display: none !important; }
+/* v83: cartão de banco em preparo (Banco R1) */
+.bank-preparo .preparo-txt { margin: 0; padding: 12px 14px; border-radius: 12px; border: 1px dashed var(--line); color: var(--ink-2); font-size: 14px; line-height: 1.45; }
