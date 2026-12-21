@@ -350,12 +350,18 @@ window.__casos = async (T) => {
     igual(document.querySelector(sel).title, 'Abrir a apostila');
     T.AP.uploads.delete('cirurgia-estomago'); T.renderAll();
   });
-  await t('Banco R1 aparece na tela inicial como banco em preparo, sem entrar nos bancos', async () => {
+  await t('Banco R1 é um banco normal, com capa, e abre no Resolver', async () => {
+    const b = T.S.bancos.find((x) => x.id === 'banco-r1'); ok(b, 'Banco R1 não carregou');
+    ok(b.questoes.length > 400 && b.temas.length >= 20, `questões ${b.questoes.length}, temas ${b.temas.length}`);
+    ok(b.questoes.every((q) => q.alternativas[q.gabarito]), 'gabarito fora das alternativas');
     T.go('inicio'); await new Promise((r) => setTimeout(r, 50));
-    const c = document.querySelector('.bank.bank-preparo[data-banco="banco-r1"]'); ok(c, 'sem cartão do Banco R1');
-    ok(/Banco R1/.test(c.querySelector('h2').textContent), 'título: ' + c.querySelector('h2').textContent);
-    ok([...c.querySelectorAll('.actions button')].every((b) => b.disabled), 'botões deveriam estar desativados');
-    ok(!T.S.bancos.some((b) => b.id === 'banco-r1'), 'Banco R1 não deveria estar em S.bancos');
+    ok(document.querySelector('.bank.com-capa[data-banco="banco-r1"]'), 'sem cartão com capa');
+  });
+  await t('Banco em preparo (lista "preparo" do index.json) vira cartão com botões desativados', async () => {
+    T.S.preparo = [{ id: 'banco-teste', titulo: 'Banco Teste' }]; T.go('inicio'); T.renderAll(); await new Promise((r) => setTimeout(r, 50));
+    const c = document.querySelector('.bank.bank-preparo[data-banco="banco-teste"]'); ok(c, 'sem cartão em preparo');
+    ok([...c.querySelectorAll('.actions button')].every((x) => x.disabled), 'botões deveriam estar desativados');
+    T.S.preparo = []; T.renderAll();
   });
   return res;
 };

@@ -322,13 +322,13 @@
    "pdf": "Rmais_Cirurgia_Toracica_150_Questoes_Revisado.pdf",
    "arquivo": "bancos/cirurgia-toracica.json",
    "total": 150
-  }
- ],
- "preparo": [
+  },
   {
    "id": "banco-r1",
    "titulo": "Banco R1",
-   "descricao": "Questões de R1. O banco ainda está vazio: quando o PDF chegar, as questões aparecem aqui com estatísticas."
+   "pdf": "Questoes_MED_CIR_01_Corrigidas_e_Comentadas.pdf",
+   "arquivo": "bancos/banco-r1.json",
+   "total": 494
   }
  ]
 }
