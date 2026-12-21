@@ -98,13 +98,15 @@
     SIM.atual = null; SIM.modo = 'resultado'; SIM.ver = sim.id; SIM.filtro = 'todas';
     await salvarSim(sim);
     renderSim(); window.scrollTo({ top: 0 });
-    toast(auto ? 'Tempo esgotado. O simulado foi entregue.' : 'Simulado entregue.');
+    if (!sim.revDiaria) toast(auto ? 'Tempo esgotado. O simulado foi entregue.' : 'Simulado entregue.');
     // as respostas do simulado também entram nas estatísticas de cada banco
     for (const [i, it] of sim.itens.entries()) {
       const m = sim.marcadas[i]; const q = banco(it.b)?.porN.get(it.n);
       // na revisão do dia, questão de dúvida/chute sem certeza marcada continua como estava (não sai da fila)
       if (m && q) await gravar(q, m, it.b, (sim.confs || {})[i] || (sim.revDiaria && it.dc ? confUltima(getResp(it.b, it.n)) : null));
     }
+    // v82: pontos e sequência da revisão do dia (depois das respostas; se a janela da meta ou da marca do dia abriu, espera ela fechar)
+    if (sim.revDiaria) { const mostrar = (k = 0) => (document.querySelector('.tour-bg') && k < 240 ? setTimeout(() => mostrar(k + 1), 500) : revdConcluida(sim.id)); mostrar(); }
   }
   const simCortes = () => { const sim = SIM.atual; sim.cortes = sim.cortes || {}; return sim.cortes[SIM.idx] || (sim.cortes[SIM.idx] = []); };
   const simEstudo = (sim) => !!sim && sim.estilo === 'estudo';
@@ -385,6 +387,7 @@
           el('button', { class: 'btn', onclick: () => { SIM.modo = 'montar'; renderSim(); }, text: '← Simulados' }),
           refazer.length ? botaoRefazer(refazer, sim, N) : null,
           el('button', { class: 'btn primary', onclick: () => { SIM.modo = 'montar'; renderSim(); }, text: 'Novo simulado' }))),
+      sim.revDiaria ? faixaRevdResultado(sim) : null,
       el('div', { class: 'kpis' },
         kpi(`${p}%`, 'Nota', `${ac} de ${N} questões`),
         kpi(String(erros), 'Erros', `${brancos} em branco`),
@@ -397,7 +400,7 @@
         el('div', { style: 'display:grid;gap:16px;min-width:0' },
           porBanco.size > 1 ? el('div', { class: 'card' }, el('h2', { text: 'Por banco' }), el('div', { style: 'display:grid;gap:14px' }, [...porBanco].map(([n, o]) => barra(n, o.a, o.t)))) : null,
           el('div', { class: 'card' }, el('h2', { text: 'Por tema' }), el('p', { class: 'hint', text: 'Do pior para o melhor desempenho neste simulado.' }), el('div', { style: 'display:grid;gap:14px' }, temas.map(([n, o]) => barra(n, o.a, o.t)))))),
-      el('div', { class: 'danger' }, del, el('span', { text: 'As respostas já contaram nas estatísticas de cada banco.' })));
+      el('div', { class: 'danger' }, del, el('span', { text: sim.revDiaria ? 'As respostas já contaram nas estatísticas de cada banco. Excluir tira esta revisão do histórico, dos pontos e da sequência.' : 'As respostas já contaram nas estatísticas de cada banco.' })));
     if (abertas.size) HL.pintar(lista);
     if (mesmaTela && window.scrollY !== yAntes) window.scrollTo({ top: yAntes });
   }
