@@ -1,6 +1,7 @@
 """Parser dos PDFs "MED CIR NN — Questões corrigidas e comentadas" (Banco R1).
 
 Uso: python3 ferramentas/parsers/parser_banco_r1.py bancos/banco-r1.json <MED CIR 01.pdf> <MED CIR 02.pdf> ...
+(o MED CIR 07 veio com outro nome de arquivo, ARCCORE_MED_CIR_07_Urologia_Questoes_Comentadas.pdf, e 260 questões; o formato é o mesmo)
 Cada PDF tem 500 questões numeradas 001–500; no banco o 2º PDF vira 501–1000, o 3º 1001–1500 e assim por diante
 (campo `pdf_origem` guarda o nome do arquivo e `n_original` o número no PDF).
 Precisa do pdftotext (poppler). O PDF tem duas colunas: cada página é lida coluna por coluna.
@@ -44,7 +45,7 @@ def ler_pdf(PDF, base):
         for x in (0, 297):
             for l in texto(p, x, 298).split('\n'):
                 l = l.strip()
-                if re.fullmatch(r'MED CIR \d+ \| QUESTÕES COMENTADAS|REVISÃO TEMÁTICA • DEZ \d{4}|Uso pessoal • edição corrigida|\d{1,3}', l):
+                if re.fullmatch(r'MED CIR \d+ \| [A-ZÀ-Ü ]+|REVISÃO TEMÁTICA • DEZ \d{4}|Uso pessoal • edição corrigida|\d{1,3}', l):
                     continue
                 linhas.append(l)
     linhas.append('')
@@ -131,7 +132,7 @@ def ler_pdf(PDF, base):
 PALAVRAS = {'medicac?a?o': 'medicação', 'pro?-cine?tica': 'pró-cinética', 'reforc?ar': 'reforçar', 'orientac?o?es': 'orientações',
             'diete?ticas': 'dietéticas', 'cli?nico': 'clínico', 'endosco?pico': 'endoscópico', 'ressona?ncia': 'ressonância',
             'magne?tica': 'magnética', 'ciru?rgica': 'cirúrgica', 'extra?hepática': 'extra-hepática', 'pós?operatória': 'pós-operatória',
-            'AINE?s': 'AINEs', 'Jose? ': 'José '}
+            'AINE?s': 'AINEs', 'Jose? ': 'José ', '?-bloqueador': 'α-bloqueador', '5?-redutase': '5α-redutase'}
 
 def limpar(t):
     for a, b in PALAVRAS.items(): t = t.replace(a, b)
@@ -166,6 +167,9 @@ CORRECOES = {
     # "(Child-Pugh C)" quebrou a linha e o "C)" virou alternativa
     123: {'alternativas': {'B': 'Os pacientes com cirrose descompensada (Child-Pugh C) têm maior chance de óbito quando comparados aos pacientes sem cirrose instalada.',
                            'C': 'Tratamentos cirúrgicos são geralmente de primeira linha, uma vez que estes pacientes têm risco elevado para endoscopia digestiva alta em decorrência da função hepática descompensada.'}},
+    # MED CIR 07: sinais de < e ≥ que o PDF perdeu
+    3190: {'alternativas': {'D': 'diminuições significativas na função renal diferencial ≥10% em exames sequenciais.'},
+           'raciocinio': 'A referência diz que as indicações de tratamento cirúrgico em casos de megaureter são as seguintes: pacientes sintomáticos ou com ITUs recorrentes; dilatação sem remissão e progressiva na ultrassonografia; função renal diferencial < 40%; diminuições significativas na função renal diferencial ≥ 5% em exames sequenciais.'},
 }
 
 banco, nrefs = [], 0
