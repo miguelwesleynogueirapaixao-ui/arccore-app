@@ -16,7 +16,7 @@ const MARCA_ENGENHARIA = 'ARCCORE — IAMSPE ENGINE';   // todo pedido da Engenh
 const MARCA_INICIO = 'Nesta ETAPA 1 de 3';            // só a 1ª etapa (análise + matriz) gasta 1 crédito
 const JANELA_HORAS = 6;                                // as etapas seguintes (e "Completar") valem por 6 h após gastar o crédito
 const ETAPAS_POR_USO = 8;                              // 3 grupos + revisão + novas tentativas e "Completar"
-const MARCA_QUIZ = 'você é um professor titular de cirurgia'; // todo lote do Quiz de PDF começa com o prompt fixo
+const MARCAS_QUIZ = ['Você é professor titular de Cirurgia, especialista na elaboração de questões', 'você é um professor titular de cirurgia']; // todo lote do Quiz de PDF começa com o prompt fixo (atual e o anterior)
 const QUESTOES_POR_CREDITO = 10;
 const MIN_POR_LOTE = 3;                                 // cada chamada do Quiz conta pelo menos 3 questões (o lote normal é 3 ou 4)
 const MAX_PROMPT_ALUNO = 240000;                        // o Quiz manda até 190 mil caracteres do PDF por lote
@@ -68,7 +68,7 @@ export default async function handler(req, res) {
   const livre = u.admin || extras.includes(u.email);
   let gastou = false, questoesUsadas = 0;
   if (!livre) {
-    const engenharia = prompt.startsWith(MARCA_ENGENHARIA), quiz = prompt.startsWith(MARCA_QUIZ);
+    const engenharia = prompt.startsWith(MARCA_ENGENHARIA), quiz = MARCAS_QUIZ.some((m) => prompt.startsWith(m));
     if (!engenharia && !quiz) { falha(res, 403, 'so_engenharia', 'No seu plano, a IA está disponível na Engenharia Reversa e no Quiz de PDF.'); return; }
     if (prompt.length > MAX_PROMPT_ALUNO) { falha(res, 413, 'prompt_too_large', 'O texto enviado é grande demais.'); return; }
     if (!temChaveSecreta()) { falha(res, 503, 'upstream_error', 'Créditos indisponíveis no momento. Tente mais tarde.'); return; }
