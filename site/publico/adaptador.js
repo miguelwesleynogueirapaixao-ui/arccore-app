@@ -355,7 +355,7 @@ ${campo('arc-nova', 'password', 'Senha nova', 'new-password', 'minlength="8"')}
     await pronto;
     const imagens = await imagensParaEnvio(opts.images);
     const texto0 = typeof prompt === 'string' ? prompt : JSON.stringify(prompt);
-    const ehQuiz = texto0.startsWith('você é um professor titular de cirurgia') && acesso?.papel !== 'admin';
+    const ehQuiz = (texto0.startsWith('Você é professor titular de Cirurgia, especialista na elaboração de questões') || texto0.startsWith('você é um professor titular de cirurgia')) && acesso?.papel !== 'admin';
     let r, liberar = () => {};
     if (ehQuiz) { const antes = filaQuiz; filaQuiz = new Promise((ok) => { liberar = ok; }); await antes; }
     try {
