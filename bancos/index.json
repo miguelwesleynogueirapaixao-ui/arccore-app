@@ -324,6 +324,13 @@
    "total": 150
   },
   {
+   "id": "cirurgia-plastica",
+   "titulo": "Cirurgia Plástica",
+   "pdf": "Capítulo 1: câncer da mama (A Cirurgia Plástica em Capítulos, vol. 2)",
+   "arquivo": "bancos/cirurgia-plastica.json",
+   "total": 100
+  },
+  {
    "id": "cirurgia-ilustrada",
    "titulo": "Cirurgia ilustrada",
    "pdf": "Cirurgia_45_questoes_com_imagem_revisado.pdf",

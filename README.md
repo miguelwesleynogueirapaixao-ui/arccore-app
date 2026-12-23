@@ -26,6 +26,8 @@ Hoje o app roda como um artifact do Claude (banco de dados e IA vêm do próprio
 
 Questões com imagem (banco Cirurgia ilustrada): cada questão tem `imagem: {arquivo: "bancos/img/<banco>/<n>.jpg", credito, tipo}`. O `montar.py` copia `bancos/img/` para `dist/bancos/img/`, então publicar o `dist/bancos/` inteiro já leva as imagens. Para somar um PDF novo: `python3 ferramentas/parsers/parser_cirurgia_ilustrada.py bancos/cirurgia-ilustrada.json bancos/img/cirurgia-ilustrada <PDF 1> <PDF 2> ...` (sempre todos, na ordem) e atualizar o `total` no `index.json`.
 
+Banco Cirurgia Plástica (um PDF por capítulo do livro): `python3 ferramentas/parsers/parser_cirurgia_plastica.py bancos/cirurgia-plastica.json bancos/img/cirurgia-plastica <PDF cap. 1> <PDF cap. 2> ...` (precisa de `pip install pymupdf`; sempre todos os capítulos), atualizar o `total` no `index.json` e, se o capítulo tiver seções novas, dar nome a elas em `SECOES` no parser.
+
 Se alguém publicar um `index.json` sem os campos `leve` e `detalhes`, o app continua funcionando: só abre mais devagar, porque baixa os bancos completos.
 
 ## Publicar uma versão nova

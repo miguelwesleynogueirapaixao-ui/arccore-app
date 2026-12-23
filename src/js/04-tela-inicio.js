@@ -44,6 +44,8 @@
     'cirurgia-toracica': '<path d="M12 3v8.5"/><path d="M12 11.5 9.5 13.5M12 11.5l2.5 2"/><path d="M9.3 6.5C6 7.5 4 12 4 16.5c0 2 1.3 3 3.1 2.5l2.4-.8V9"/><path d="M14.7 6.5C18 7.5 20 12 20 16.5c0 2-1.3 3-3.1 2.5l-2.4-.8V9"/>',
     // Cirurgia ilustrada (v93): moldura de imagem com montanha e sol
     'cirurgia-ilustrada': '<rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="m3 16.5 5-5 4 4 2.5-2.5L21 18"/><circle class="ac" cx="15.5" cy="9" r="1.6"/>',
+    // Cirurgia Plástica (v100): implante mamário sobre a linha do tórax
+    'cirurgia-plastica': '<path d="M3.5 16.5C3.5 11.6 7.3 8 12 8s8.5 3.6 8.5 8.5z"/><path d="M2.5 16.5h19"/><path class="ac-s" d="M7.5 13.2c1.1-1.6 2.7-2.5 4.5-2.6"/>',
     // Prova IAMSPE 2026 (v97): prancheta com visto
     'prova-iamspe-2026': '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path class="ac-s" d="m8.8 13 2.2 2.2 4.4-4.6"/>',
     // Banco R1 (em preparo): estetoscópio
