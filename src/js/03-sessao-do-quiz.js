@@ -70,6 +70,8 @@
     S.lista = []; montarLista(false);
     const i = S.lista.indexOf(n);
     if (i < 0) { S.temasOff[bancoId] = new Set(); montarLista(false); }
+    // v94: questão retirada do Banco R1 por reporte ainda abre sozinha (Caderno → ver o reporte ou "Desfazer")
+    if (S.lista.indexOf(n) < 0 && banco(bancoId)?.porN?.has(n)) { S.escopo = 'fixa'; S.listaFixa = [n]; montarLista(false); }
     S.idx = Math.max(0, S.lista.indexOf(n));
     go('quiz');
   }

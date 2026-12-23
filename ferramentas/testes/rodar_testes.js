@@ -211,6 +211,27 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
       const cad = await p.evaluate(() => document.querySelector('#v-caderno').innerText);
       caso('O Caderno lista as questões reportadas', /reportou/i.test(cad) && /Q001/.test(cad), cad.slice(0, 200));
     }
+    // v94: Banco R1 — reportar antes de responder tira a questão do banco; Desfazer traz de volta
+    {
+      const n1 = await p.evaluate(() => window.__T.S.bancos.find((b) => b.id === 'banco-r1').questoes[0].n);
+      const antes = await p.evaluate(() => window.__T.S.bancos.find((b) => b.id === 'banco-r1').total);
+      await p.evaluate((n) => window.__T.abrirQuestao('banco-r1', n), n1); await p.waitForTimeout(300);
+      const bt = await p.$('#v-quiz .rp-abrir');
+      caso('No Banco R1 dá para reportar antes de responder', !!bt, !!bt);
+      if (bt) {
+        await bt.click(); await p.waitForTimeout(200);
+        const mot = await p.evaluate(() => document.querySelector('.rp-motivo').value);
+        caso('No Banco R1 o motivo já vem "Falta imagem"', mot === 'imagem', mot);
+        await p.click('.reportar .btn.primary'); await p.waitForTimeout(400);
+        const st = await p.evaluate((n) => { const b = window.__T.S.bancos.find((x) => x.id === 'banco-r1'); return { total: b.total, dentro: b.questoes.some((q) => q.n === n), porN: b.porN.has(n), naLista: window.__T.S.lista.includes(n) }; }, n1);
+        caso('A questão reportada sai do Banco R1 (listas e contagem)', st.total === antes - 1 && !st.dentro && !st.naLista && st.porN, st);
+        await p.evaluate((n) => window.__T.abrirQuestao('banco-r1', n), n1); await p.waitForTimeout(300);
+        const des = [...await p.$$('#v-quiz .reportar .linkbtn')];
+        if (des[0]) { await des[0].click(); await p.waitForTimeout(300); }
+        const volta = await p.evaluate(() => window.__T.S.bancos.find((b) => b.id === 'banco-r1').total);
+        caso('"Desfazer" devolve a questão ao Banco R1', volta === antes, { volta, antes });
+      }
+    }
     caso('Sem erro de JavaScript ao reportar', !erros.length, erros);
     junta('Conteúdo', casos);
     await ctx.close();
