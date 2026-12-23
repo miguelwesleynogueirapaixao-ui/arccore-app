@@ -117,10 +117,12 @@ window.__casos = async (T) => {
 
   // ---------- v69: simulado do dia ----------
   const bRev = T.bancosLista();
+  const bDia = bRev.filter((bb) => !bb.prova); // v97: provas na íntegra ficam fora do simulado do dia
   await t('Simulado do dia tem 5 questões de cada banco revisado, sem repetir', () => {
     const it = T.itensSimDia(H);
-    igual(it.length, bRev.length * 5, 'total:');
-    for (const bb of bRev) igual(it.filter((x) => x.b === bb.id).length, 5, bb.id + ':');
+    igual(it.length, bDia.length * 5, 'total:');
+    ok(it.every((x) => !T.provasLista().some((p) => p.id === x.b)), 'entrou questão de prova na íntegra');
+    for (const bb of bDia) igual(it.filter((x) => x.b === bb.id).length, 5, bb.id + ':');
     igual(new Set(it.map((x) => x.b + '#' + x.n)).size, it.length, 'repetidas:');
     ok(it.every((x) => x.b !== 'iamspe' && !T.S.gerados.some((g) => g.id === x.b)), 'entrou Engenharia Reversa ou Quiz de PDF');
     ok(it.every((x) => bRev.find((bb) => bb.id === x.b).porN.get(x.n)), 'questão inexistente');
@@ -133,7 +135,7 @@ window.__casos = async (T) => {
     T.SIM.lista.delete(T.simDiaId(H)); T.SIM.atual = null;
     T.abrirSimDia('real');
     const s = T.SIM.atual;
-    igual([s.id, s.doDia, s.estilo, s.limiteSeg, s.itens], [T.simDiaId(H), true, 'real', bRev.length * 5 * 120, T.itensSimDia(H)]);
+    igual([s.id, s.doDia, s.estilo, s.limiteSeg, s.itens], [T.simDiaId(H), true, 'real', bDia.length * 5 * 120, T.itensSimDia(H)]);
     const alt = document.querySelector('#v-simulados .alts .alt'); alt.click(); const L0 = T.SIM.atual.marcadas[0];
     ok(L0, 'não marcou a alternativa');
     [...document.querySelectorAll('#v-simulados .examhead button')].find((x) => x.textContent === 'Pausar').click();
@@ -148,6 +150,30 @@ window.__casos = async (T) => {
     T.SIM.atual = null; T.SIM.modo = 'montar'; T.SIM.lista.delete(T.simDiaId(H)); T.go('inicio');
   });
 
+
+  // ---------- v97: provas na íntegra na aba Prova ----------
+  await t('Aba Prova mostra a IAMSPE 2026 e "Fazer a prova" abre as 60 questões na ordem, com 2 min por questão', async () => {
+    const pv = T.provasLista().find((b) => b.id === 'prova-iamspe-2026');
+    ok(pv && pv.total === 60, 'banco da prova não carregou');
+    T.go('prova'); T.renderPlanoProva();
+    const card = document.querySelector('#pv-provas [data-prova="prova-iamspe-2026"]');
+    ok(card && /IAMSPE 2026/.test(card.textContent) && /60 questões/.test(card.textContent), 'cartão: ' + card?.textContent);
+    ok(/ressalva/.test(card.textContent), 'sem aviso das ressalvas');
+    [...card.querySelectorAll('button')].find((x) => /modo padrão/.test(x.textContent)).click();
+    const s = T.SIM.atual;
+    igual([s.provaId, s.estilo, s.total, s.limiteSeg, s.itens.map((x) => x.n).join(',')], ['prova-iamspe-2026', 'real', 60, 7200, Array.from({ length: 60 }, (_, i) => i + 1).join(',')]);
+    T.SIM.atual.marcadas[0] = 'D'; T.SIM.lista.set(s.id, JSON.parse(JSON.stringify(T.SIM.atual)));
+    T.SIM.atual = null; T.SIM.modo = 'montar'; T.go('prova'); T.renderPlanoProva();
+    const c2 = document.querySelector('#pv-provas [data-prova="prova-iamspe-2026"]');
+    ok(/Em andamento: 1 de 60/.test(c2.textContent), 'status: ' + c2.textContent);
+    ok([...c2.querySelectorAll('button')].some((x) => x.textContent === 'Continuar a prova'), 'sem botão Continuar');
+    T.SIM.lista.delete(s.id); T.go('inicio');
+  });
+  await t('Questão com ressalva mostra o quadro "Ressalva sobre o gabarito"', async () => {
+    const pv = T.provasLista()[0]; const q = pv.porN.get(3);
+    ok(q.ressalva && /peso/.test(q.ressalva), 'questão 3 sem ressalva');
+    ok(pv.questoes.filter((x) => x.ressalva).length === 9, 'esperava 9 ressalvas');
+  });
 
   // ---------- v79: revisão do dia (20 questões; dúvidas e chutes sobem aos poucos até 50%) ----------
   {
