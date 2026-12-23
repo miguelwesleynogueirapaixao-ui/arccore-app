@@ -55,6 +55,10 @@
   // bancos da aba Bancos, do total do topo, da Prova e do padrão dos Simulados. O banco Engenharia Reversa (id 'iamspe')
   // fica na aba dele, com o mesmo cartão de banco, e aparece como opção desmarcada nos Simulados (pedidos do Miguel, 2026-12-13)
   const bancosLista = () => S.bancos.filter((b) => b.id !== 'iamspe');
+  // v98: Banco R1, Cirurgia ilustrada e Prova IAMSPE 2026 ("aparte": true no index.json) saem da tela inicial e ficam
+  // na aba Outros bancos (Estudar). Continuam em Simulados, Estatísticas, Prova e busca como antes (pedido do Miguel, 2026-12-23)
+  const bancosInicio = () => bancosLista().filter((b) => !b.aparte);
+  const bancosAparte = () => bancosLista().filter((b) => b.aparte);
   const listaCtx = (id) => (banco(id)?.gerado ? S.gerados : S.bancos);
 
   // ---------- v61: leitura sem teto de 1.000 ----------

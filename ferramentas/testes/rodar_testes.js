@@ -267,10 +267,20 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
     caso('Link direto #apostilas marca o grupo Consultar', e.view === 'apostilas' && e.grupo === 'consultar', e);
     await p.click('#tab-inicio'); e = await estado();
     caso('Início esconde as sub-abas', e.view === 'inicio' && e.grupo === null, e);
-    for (const v of ['quiz', 'simulados', 'cronograma', 'pontofraco', 'caderno', 'busca', 'anatomia', 'classificacoes', 'apostilas', 'pdfquiz', 'iamspe', 'estatisticas', 'prova']) {
+    // v98: Banco R1, Cirurgia ilustrada e Prova IAMSPE 2026 ficam na aba Outros bancos, fora da tela inicial
+    const APARTE = ['Banco R1', 'Cirurgia ilustrada', 'Prova IAMSPE 2026'];
+    const ini = await p.evaluate(() => ({ h: [...document.querySelectorAll('#banks .bank h2')].map((x) => x.textContent), atalho: !document.querySelector('#home-aparte').hidden, nomes: document.querySelector('#home-aparte-nomes').textContent }));
+    caso('Tela inicial sem Banco R1, Cirurgia ilustrada e IAMSPE 2026, com atalho para Outros bancos', ini.h.length >= 8 && !ini.h.some((t) => APARTE.some((n) => t.includes(n))) && ini.atalho && APARTE.every((n) => ini.nomes.includes(n)), ini);
+    await p.click('#home-aparte'); e = await estado();
+    const ap = await p.evaluate(() => [...document.querySelectorAll('#v-aparte .bank h2')].map((x) => x.textContent));
+    caso('Atalho abre Outros bancos (Estudar) com os três bancos', e.view === 'aparte' && e.grupo === 'estudar' && e.subs.includes('aparte') && ap.length === 3 && APARTE.every((n) => ap.some((t) => t.includes(n))), { e, ap });
+    await p.click('#v-aparte .bank .actions .btn.primary'); e = await estado();
+    caso('Começar num banco de Outros bancos abre o Resolver', e.view === 'quiz', e);
+    await p.click('#tab-inicio'); e = await estado();
+    for (const v of ['quiz', 'simulados', 'cronograma', 'pontofraco', 'caderno', 'busca', 'anatomia', 'classificacoes', 'apostilas', 'pdfquiz', 'iamspe', 'estatisticas', 'prova', 'aparte']) {
       await p.goto('http://localhost:8790/#' + v); await p.waitForTimeout(300);
     }
-    caso('As 13 telas abrem sem erro de JavaScript', !erros.length, erros);
+    caso('As 14 telas abrem sem erro de JavaScript', !erros.length, erros);
     await p.goto('http://localhost:8790/#flashcards'); await p.waitForTimeout(300); e = await estado();
     const fc = await p.evaluate(() => ({ aba: !!document.querySelector('[data-go="flashcards"]'), txt: /flashcard/i.test(document.body.innerText) }));
     caso('Flashcards retirados: sem aba, link antigo volta ao Início', e.view === 'inicio' && !fc.aba && !fc.txt, { e, fc });

@@ -380,14 +380,14 @@ window.__casos = async (T) => {
     const b = T.S.bancos.find((x) => x.id === 'banco-r1'); ok(b, 'Banco R1 não carregou');
     ok(b.questoes.length > 400 && b.temas.length >= 20, `questões ${b.questoes.length}, temas ${b.temas.length}`);
     ok(b.questoes.every((q) => q.alternativas[q.gabarito]), 'gabarito fora das alternativas');
-    T.go('inicio'); await new Promise((r) => setTimeout(r, 50));
-    ok(document.querySelector('.bank.com-capa[data-banco="banco-r1"]'), 'sem cartão com capa');
+    T.go('aparte'); await new Promise((r) => setTimeout(r, 50)); // v98: fica na aba Outros bancos
+    ok(document.querySelector('#v-aparte .bank.com-capa[data-banco="banco-r1"]'), 'sem cartão com capa');
   });
   await t('Cirurgia ilustrada: a questão mostra a imagem com o crédito, e ela amplia ao tocar', async () => {
     const b = T.S.bancos.find((x) => x.id === 'cirurgia-ilustrada'); ok(b, 'banco Cirurgia ilustrada não carregou');
     ok(b.questoes.length >= 45 && b.questoes.every((q) => q.imagem && q.imagem.arquivo), 'questão sem imagem');
-    T.go('inicio'); await new Promise((r) => setTimeout(r, 50));
-    ok(document.querySelector('.bank.com-capa[data-banco="cirurgia-ilustrada"]'), 'sem cartão com capa');
+    T.go('aparte'); await new Promise((r) => setTimeout(r, 50)); // v98: fica na aba Outros bancos
+    ok(document.querySelector('#v-aparte .bank.com-capa[data-banco="cirurgia-ilustrada"]'), 'sem cartão com capa');
     T.abrirQuestao('cirurgia-ilustrada', 1);
     let img = null;
     for (let i = 0; i < 60 && !(img && img.complete && img.naturalWidth); i++) { await new Promise((r) => setTimeout(r, 100)); img = document.querySelector('#sheet .qfig img'); }

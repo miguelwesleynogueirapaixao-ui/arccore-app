@@ -17,8 +17,19 @@
     $('#hero').replaceChildren(heroInicio());
     $('#hoje').replaceChildren(...[faixaRevd(), faixaSimDia(), faixaProva(), faixaCrono(), painelHoje()].filter(Boolean));
     const box = $('#banks'); box.replaceChildren();
-    for (const b of bancosLista()) box.append(cartaoBanco(b));
+    for (const b of bancosInicio()) box.append(cartaoBanco(b));
     for (const b of S.preparo || []) box.append(cartaoPreparo(b));
+    const ap = bancosAparte();
+    $('#home-aparte').hidden = !ap.length;
+    $('#home-aparte-nomes').textContent = ap.map((b) => b.titulo).join(', ');
+  }
+  // v98: aba Outros bancos (grupo Estudar): os bancos marcados "aparte" no index.json, com o mesmo cartão da tela inicial
+  function renderAparte() {
+    const ap = bancosAparte();
+    $('#v-aparte').replaceChildren(
+      el('div', { class: 'stats-head' }, el('div', {}, el('span', { class: 'eyebrow', text: 'Separados da tela inicial' }), el('h1', { text: 'Outros bancos' }))),
+      el('p', { class: 'aparte-txt', text: 'As respostas destes bancos contam nas Estatísticas, nos Simulados e na Prova como as dos outros.' }),
+      ap.length ? el('div', { class: 'banks' }, ...ap.map(cartaoBanco)) : el('p', { class: 'muted', text: 'Nenhum banco aqui por enquanto.' }));
   }
   // cartão de um banco (aba Bancos e aba Engenharia Reversa)
   // v72: ícone de cada subespecialidade (traço 1,8; partes com class "ac" ficam preenchidas)
