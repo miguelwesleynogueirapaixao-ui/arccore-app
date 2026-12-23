@@ -2,6 +2,8 @@
   // Todo dia um simulado com 5 questões sorteadas de cada banco revisado (sem Engenharia Reversa e sem Quiz de PDF).
   // O sorteio usa a data como semente: o mesmo dia dá sempre as mesmas questões, em qualquer aparelho e ao reabrir.
   const SIMDIA_POR_BANCO = 5;
+  // v97: provas na íntegra (campo `prova`) ficam de fora, para não serem gastas 5 questões por dia
+  const bancosSimDia = () => bancosLista().filter((b) => !b.prova);
   const simDiaId = (dia = hoje()) => 'sim-dia-' + dia;
   function sementeRng(txt) {
     let h = 1779033703 ^ txt.length;
@@ -12,7 +14,7 @@
   function embaralharCom(a, rnd) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
   function itensSimDia(dia = hoje()) {
     const itens = [];
-    for (const b of bancosLista()) {
+    for (const b of bancosSimDia()) {
       const ns = b.questoes.map((q) => q.n).sort((x, y) => x - y);
       embaralharCom(ns, sementeRng(dia + '|' + b.id)).slice(0, SIMDIA_POR_BANCO).forEach((n) => itens.push({ b: b.id, n }));
     }
@@ -29,7 +31,7 @@
     criarSim(cfgPadrao(), itens, estilo === 'estudo' ? 0 : 120, estilo, { manterOrdem: true, id: simDiaId(), titulo: tituloSimDia(), dia: hoje(), doDia: true });
   }
   function estadoSimDia() {
-    const s = simDoDia(); const total = s ? s.itens.length : bancosLista().length * SIMDIA_POR_BANCO;
+    const s = simDoDia(); const total = s ? s.itens.length : bancosSimDia().length * SIMDIA_POR_BANCO;
     if (!s) return { s, total, txt: `${total} questões, ${SIMDIA_POR_BANCO} de cada banco · ainda não começou` };
     if (s.status === 'entregue') return { s, total, txt: `entregue · ${pct(s.acertos, s.total)}% (${s.acertos} de ${s.total})` };
     const r = Object.keys(s.marcadas || {}).length;
@@ -37,7 +39,7 @@
   }
   // faixa na tela inicial
   function faixaSimDia() {
-    if (!bancosLista().length) return null;
+    if (!bancosSimDia().length) return null;
     const x = estadoSimDia(); const feito = x.s?.status === 'entregue';
     return el('div', { class: 'pv-faixa-ini sd-ini' + (x.s ? '' : ' pend') + (feito ? ' feito' : '') },
       el('span', {}, el('b', { text: 'Simulado do dia' }), x.txt),
@@ -47,9 +49,9 @@
   }
   // cartão na aba Simulados
   function cartaoSimDia() {
-    if (!bancosLista().length) return null;
+    if (!bancosSimDia().length) return null;
     const x = estadoSimDia(); const feito = x.s?.status === 'entregue';
-    const nb = bancosLista().length;
+    const nb = bancosSimDia().length;
     return el('div', { class: 'card sd-card', id: 'sd-card' },
       el('span', { class: 'eyebrow', text: fmtCurto(hoje()) }),
       el('h2', { text: 'Simulado do dia' }),

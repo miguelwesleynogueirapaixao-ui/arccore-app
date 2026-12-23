@@ -134,6 +134,7 @@
       if (q.raciocinio) ex.append(el('div', { class: 'block' }, el('h3', { text: 'Comentário' }), hz(rich(q.raciocinio), 'rac')));
       if (q.perola) ex.append(el('div', { class: 'block pearl' }, el('h3', { text: 'Pérola' }), hz(rich(q.perola), 'perola')));
       // "por que as outras estão erradas" agora aparece dentro de cada alternativa (altExpl)
+      if (q.ressalva) ex.append(el('div', { class: 'block trap ressalva' }, el('h3', { text: 'Ressalva sobre o gabarito' }), hz(rich(q.ressalva), 'ress')));
       if (q.pegadinhas) ex.append(el('div', { class: 'block trap' }, el('h3', { text: 'Pegadinhas de prova' }), hz(rich(q.pegadinhas), 'peg')));
       if (q.resumo) ex.append(el('div', { class: 'block resumo' }, el('h3', { text: 'Resumo para revisão' }), hz(rich(q.resumo), 'res')));
       if (q.apostila || q.evidencias) ex.append(el('div', { class: 'block fontes' }, el('details', {},

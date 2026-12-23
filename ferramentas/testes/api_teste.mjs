@@ -114,7 +114,7 @@ await t('Chargeback do pacote tira os créditos que sobraram', async () => { awa
 await t('Aluno sem créditos → 402 sem_credito', async () => { const r = await chamar(ia, 'tok-ativo', {}, { prompt: IAM + ' Nesta ETAPA 1 de 3' }); return r.s === 402 && /sem_credito/.test(r.corpo); });
 await t('Dono usa qualquer geração, sem crédito e com o modelo principal', async () => { const r = await chamar(ia, 'tok-dono', {}, { prompt: 'Quiz de PDF...' }); return r.s === 200 && ultimoModelo === 'claude-opus-5-5' || JSON.stringify([r.s, ultimoModelo]); });
 // ---- Quiz de PDF: 1 crédito a cada 10 questões
-const QUIZ = (k, extra = '') => `você é um professor titular de cirurgia...\n<pdf>texto</pdf>\n\n=== TAREFA DESTA ETAPA (instruções do aplicativo de estudo) ===\nCrie exatamente ${k} questões inéditas ${extra}`;
+const QUIZ = (k, extra = '') => `Você é professor titular de Cirurgia, especialista na elaboração de questões...\n<pdf>texto</pdf>\n\n=== TAREFA DESTA ETAPA (instruções do aplicativo de estudo) ===\nCrie exatamente ${k} questões inéditas ${extra}`;
 const saldo = async () => JSON.parse((await chamar(ia, 'tok-ativo', {}, null)).corpo);
 await t('Quiz: sem créditos → 402 com aviso de 10 questões por crédito', async () => { const r = await chamar(ia, 'tok-ativo', {}, { prompt: QUIZ(4) }); return r.s === 402 && /10 questões/.test(r.corpo) || JSON.stringify([r.s, r.corpo]); });
 await t('Quiz de 10 questões (lotes 4+3+3) gasta 1 crédito só', async () => {
