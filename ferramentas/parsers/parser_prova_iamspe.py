@@ -1,15 +1,19 @@
 import re, json, sys
-# Parser do PDF "ARCCORE IAMSPE 2026 — 60 questões comentadas" (prova real, uma questão por página).
+# Parser dos PDFs "ARCCORE IAMSPE <ano> — 60 questões comentadas" (2025 e 2026) (prova real, uma questão por página).
 # Página: "QUESTÃO NN | Título", enunciado, A)–E), "GABARITO: X | ...", "RACIOCÍNIO E REVISÃO", "ANÁLISE DAS ALTERNATIVAS",
 # caixas "ATENÇÃO — ..." (ressalvas sobre o gabarito) e "PONTO DE PROVA". Referências [n] no fim do PDF.
-# Uso: pdftotext <PDF> prova.txt && python3 parser_prova_iamspe.py prova.txt bancos/prova-iamspe-2026.json
-src, out = sys.argv[1], sys.argv[2]
-NOISE = [r'^IAMSPE 2026 • Gabarito', r'^ARCCORE$', r'^R\+ DE CIRURGIA$', r'^ARCCORE / R\+ DE CIRURGIA', r'^\d{1,2}$']
-BLOCOS = [(1, 7, 'Trauma, queimaduras e hérnias'), (8, 14, 'Técnica operatória e cirurgia digestiva'), (15, 20, 'Cirurgia pediátrica'),
-          (21, 26, 'Cirurgia plástica'), (27, 33, 'Cirurgia torácica e cardiovascular'), (34, 40, 'Cirurgia vascular'), (41, 47, 'Urologia'),
-          (48, 54, 'Cabeça e pescoço'), (55, 60, 'Terapia intensiva e neurocirurgia')]
+# Uso: python3 parser_prova_iamspe.py <PDF da prova> bancos/prova-iamspe-AAAA.json   (precisa do pdftotext)
+# Os blocos (temas) saem do "MAPA DA PROVA" da página 2: "01–07   Nome do bloco   p. 3–9".
+import subprocess
+pdf, out = sys.argv[1], sys.argv[2]
+txt = lambda *a: subprocess.run(['pdftotext', *a, pdf, '-'], capture_output=True, text=True, check=True).stdout
+NOISE = [r'^IAMSPE 20\d\d • Gabarito', r'^ARCCORE$', r'^R\+ DE CIRURGIA$', r'^ARCCORE / R\+ DE CIRURGIA', r'^\d{1,2}$']
+BLOCOS = [(int(m.group(1)), int(m.group(2)), m.group(3).strip()) for m in re.finditer(r'^\s*(\d\d)–(\d\d)\s{2,}(.+?)\s{2,}p\. ', txt('-layout'), re.M)]
+assert BLOCOS and BLOCOS[0][0] == 1, BLOCOS
+ANO = re.search(r'^IAMSPE\s*\n\s*(20\d\d)', txt(), re.M).group(1)
+GAB = {int(a): b for a, b in re.findall(r'\b(\d\d) ([A-E])\b', txt('-layout').split('MAPA DA PROVA', 1)[1].split('QUESTÃO 01', 1)[0])}
 NOMES = {b for _, _, b in BLOCOS} | {'REFERÊNCIAS'}
-raw = [l.replace('\f', '').strip() for l in open(src, encoding='utf-8')]
+raw = [l.replace('\f', '').strip() for l in txt().splitlines()]
 L = [l for l in raw if l and l not in NOMES and not any(re.match(p, l) for p in NOISE)]
 def junta(ls):
     o = ''
@@ -74,7 +78,7 @@ for a, b in zip(heads, heads[1:]):
         if art: k = art[-1]
         elif re.match(r'^[A-E]$', tk[k - 1]): k -= 1
         cab = ' '.join(tk[:k]).replace('ATENÇÃO — ', '').replace('ATENÇÃO', '').strip(' —')
-        cab = cab[:1] + cab[1:].lower() if cab else 'Atenção'
+        cab = re.sub(r'\b([a-e])\b', lambda m: m.group(1).upper(), cab[:1] + cab[1:].lower()) if cab else 'Atenção'  # "Alternativa C plausível"
         ress.append(f"{cab}: {' '.join(tk[k:])}")
     fp = next((i for i in ats if i > ip), len(resto))
     per = junta(resto[ip:fp])[len('PONTO DE PROVA'):].strip()
@@ -82,11 +86,12 @@ for a, b in zip(heads, heads[1:]):
     rac = re.sub(r'\s*\[\d+\]', '', rac).strip()
     bloco = next(nm for i0, i1, nm in BLOCOS if i0 <= n <= i1)
     q = {'n': n, 'enunciado': junta(blk[ie:ia]), 'alternativas': {k: junta(v) for k, v in alts.items()}, 'gabarito': gab,
-         'tema': bloco + ' — ' + t1.replace(' — ', ': '), 'perfil': 'IAMSPE', 'prova': 'IAMSPE 2026',
+         'tema': bloco + ' — ' + t1.replace(' — ', ': '), 'perfil': 'IAMSPE', 'prova': 'IAMSPE ' + ANO,
          'raciocinio': rac, 'analise': analise, 'perola': per}
     if ress: q['ressalva'] = '\n'.join('• ' + r for r in ress)
     if refs: q['evidencias'] = '\n'.join(refTxt(k) for k in refs)
     Q.append(q)
 assert [q['n'] for q in Q] == list(range(1, 61)), [q['n'] for q in Q]
+assert len(GAB) == 60 and all(GAB[q['n']] == q['gabarito'] for q in Q), 'gabarito diferente do mapa da prova'
 json.dump(Q, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(Q), 'questões;', sum('ressalva' in q for q in Q), 'com ressalva;', sum('evidencias' in q for q in Q), 'com referência')

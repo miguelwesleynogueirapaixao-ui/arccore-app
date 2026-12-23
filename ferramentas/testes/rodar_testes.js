@@ -268,12 +268,12 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
     await p.click('#tab-inicio'); e = await estado();
     caso('Início esconde as sub-abas', e.view === 'inicio' && e.grupo === null, e);
     // v98: Banco R1, Cirurgia ilustrada e Prova IAMSPE 2026 ficam na aba Outros bancos, fora da tela inicial
-    const APARTE = ['Banco R1', 'Cirurgia ilustrada', 'Prova IAMSPE 2026'];
+    const APARTE = ['Banco R1', 'Cirurgia ilustrada', 'Prova IAMSPE 2026', 'Prova IAMSPE 2025']; // v99: + IAMSPE 2025
     const ini = await p.evaluate(() => ({ h: [...document.querySelectorAll('#banks .bank h2')].map((x) => x.textContent), atalho: !document.querySelector('#home-aparte').hidden, nomes: document.querySelector('#home-aparte-nomes').textContent }));
     caso('Tela inicial sem Banco R1, Cirurgia ilustrada e IAMSPE 2026, com atalho para Outros bancos', ini.h.length >= 8 && !ini.h.some((t) => APARTE.some((n) => t.includes(n))) && ini.atalho && APARTE.every((n) => ini.nomes.includes(n)), ini);
     await p.click('#home-aparte'); e = await estado();
     const ap = await p.evaluate(() => [...document.querySelectorAll('#v-aparte .bank h2')].map((x) => x.textContent));
-    caso('Atalho abre Outros bancos (Estudar) com os três bancos', e.view === 'aparte' && e.grupo === 'estudar' && e.subs.includes('aparte') && ap.length === 3 && APARTE.every((n) => ap.some((t) => t.includes(n))), { e, ap });
+    caso('Atalho abre Outros bancos (Estudar) com os quatro bancos', e.view === 'aparte' && e.grupo === 'estudar' && e.subs.includes('aparte') && ap.length === APARTE.length && APARTE.every((n) => ap.some((t) => t.includes(n))), { e, ap });
     await p.click('#v-aparte .bank .actions .btn.primary'); e = await estado();
     caso('Começar num banco de Outros bancos abre o Resolver', e.view === 'quiz', e);
     await p.click('#tab-inicio'); e = await estado();

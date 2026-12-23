@@ -1,0 +1,1504 @@
+[
+ {
+  "n": 1,
+  "enunciado": "No estudo OPRAH, assinale a alternativa correta:",
+  "alternativas": {
+   "A": "Pacientes com estádio III e IV receberam randomicamente terapia de indução seguido de quimiorradioterapia ou quimiorradioterapia seguido de quimioterapia de consolidação.",
+   "B": "Pacientes que obtiveram resposta completa após o término do tratamento foi oferecido a possibilidade de observação (watch and wait).",
+   "C": "A retossigmoidectomia com excisão total do mesorreto foi recomendado em todos os pacientes.",
+   "D": "A maior parcela dos pacientes alocados em observação (watch and wait) recrudesceram a doença nos primeiros 9 meses.",
+   "E": "O trabalho conclui que terapia neodjuvante no câncer de reto deve ser utilizada apenas no estádio III."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia digestiva e oncologia I — Câncer de reto: estudo OPRA e preservação de órgão",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "OPRA (Organ Preservation in Rectal Adenocarcinoma) foi estudo randomizado de fase II com 324 pacientes de adenocarcinoma retal estágios II e III submetidos a tratamento neoadjuvante total (TNT). Comparou quimioterapia de indução seguida de quimiorradioterapia (QT→QRT) com QRT seguida de quimioterapia de consolidação (QRT→QT). Após reestadiamento por toque, endoscopia e RM, resposta clínica completa ou quase completa permitia oferecer vigilância watch and wait (WW); resposta incompleta indicava excisão total do mesorreto (TME). No seguimento de cinco anos, sobrevida livre de doença foi semelhante (71% versus 69%); sobrevida livre de TME favoreceu consolidação (54% versus 39%). Dos pacientes com recrescimento, 94% ocorreram em até dois anos, e 99% até três. WW não significa ausência de tratamento nem alta: exige vigilância especializada e possibilidade de resgate.",
+  "analise": {
+   "A": "Incorreta; estágios II/III, não III/IV.",
+   "B": "Correta; resposta completa ou quase completa permitiu WW.",
+   "C": "TME indicada para resposta incompleta ou recrescimento selecionado, não para todos.",
+   "D": "A maior parte dos pacientes em WW não necessariamente recresceu em nove meses; a maioria dos recrescimentos ocorreu em dois anos.",
+   "E": "Não restringe TNT a estádio III."
+  },
+  "perola": "OPRA: TNT, consolidação aumenta preservação de órgão, WW somente em resposta apropriada e seguimento rigoroso.",
+  "evidencias": "• [1] Verheij FS et al. Long-Term Results of Organ Preservation in Patients with Rectal Adenocarcinoma Treated with Total Neoadjuvant Therapy: OPRA trial. J Clin Oncol. https://pubmed.ncbi.nlm.nih.gov/37883738/"
+ },
+ {
+  "n": 2,
+  "enunciado": "Segundo os critérios de Fukuoka para IPNM são consideradas características exceto:",
+  "alternativas": {
+   "A": "Pancreatite aguda prévia.",
+   "B": "Cisto > 3 cm.",
+   "C": "Crescimento do cisto.",
+   "D": "Elevação do CA 19.9 sérico.",
+   "E": "Icterícia."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia digestiva e oncologia I — IPMN: características preocupantes versus estigmas de alto risco",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "A neoplasia papilífera mucinosa intraductal comunica-se com ductos pancreáticos e pode ser de ducto principal, ramos laterais ou mista. Fukuoka 2017 separa estigmas de alto risco (HRS) de características preocupantes (WF). HRS: icterícia obstrutiva relacionada a cisto na cabeça pancreática; nódulo mural realçante ≥5 mm; ducto principal ≥10 mm. WF: pancreatite relacionada à lesão, cisto ≥3 cm, nódulo mural realçante <5 mm, parede espessada/realçante, ducto 5–9 mm, mudança abrupta de calibre com atrofia distal, linfonodomegalia, CA 19-9 elevado e crescimento >5 mm/2 anos. HRS geralmente leva à avaliação para ressecção em aptos; WF indica ecoendoscopia e estratificação. Kyoto 2024 atualiza critérios, incluindo citologia suspeita/positiva como HRS e crescimento ≥2,5 mm/ano, diabetes recente/agravado como WF. [2,3]",
+  "analise": {
+   "A": "Pancreatite atribuível ao IPMN = WF.",
+   "B": "Cisto ≥3 cm = WF.",
+   "C": "Crescimento significativo = WF.",
+   "D": "CA 19-9 elevado = WF.",
+   "E": "Gabarito; icterícia obstrutiva por lesão cefálica é HRS, não WF."
+  },
+  "perola": "WF → ecoendoscopia/avaliação; HRS → avaliar cirurgia. Icterícia + cisto cefálico = HRS.",
+  "ressalva": "• Enunciado incompleto: Se “características” significar todos os critérios de Fukuoka, a icterícia também consta. A intenção provável é identificar a exceção entre as características preocupantes. Não generalizar qualquer icterícia como HRS."
+ },
+ {
+  "n": 3,
+  "enunciado": "Sobre gastrectomia total no adenocarcinoma gástrico é correto afirmar:",
+  "alternativas": {
+   "A": "Só é curativa se associada a linfadenectomia a D2.",
+   "B": "Podemos utilizar a via videolaparoscópica sem comprometimento da taxa de cura.",
+   "C": "Sempre deve ser realizada em adenocarcinoma de células em anel de sinete.",
+   "D": "A gastrectomia total apresenta a mesma taxa de fístula de anastomose da gastrectomia parcial.",
+   "E": "Devemos associar em todos os casos de intuito curativo a excisão da fáscia pancreática."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia digestiva e oncologia I — Adenocarcinoma gástrico: gastrectomia total",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Extensão da gastrectomia depende de localização, margens, extensão infiltrativa e possibilidade de reconstrução. Total quando não se consegue margem oncológica adequada preservando estômago; distal/subtotal é apropriada para tumores distais com margem livre. D2 é padrão para doença cT2–T4 ou cN+ ressecável, com extensão específica à gastrectomia; câncer precoce cT1N0 pode requerer D1/D1+ ou ressecção endoscópica quando criteriosamente indicado. Laparoscopia oferece menor trauma e recuperação mais rápida, sem prejuízo oncológico em pacientes selecionados e equipes experientes. A evidência é mais robusta em doença inicial e gastrectomia distal; a indicação de total laparoscópica depende de estágio, experiência e diretriz. JGCA 2025 recomenda total/proximal laparoscópica para cStage I com qualificação técnica.",
+  "analise": {
+   "A": "Falso absoluto; D2 não é necessária em todo câncer inicial tratado por gastrectomia.",
+   "B": "Correta, via minimamente invasiva pode ser oncologicamente apropriada em selecionados.",
+   "C": "Anel de sinete exige atenção a infiltração e margem, não total em todo caso.",
+   "D": "Fístula esofagojejunal e gastroduodenal/gastrojejunal têm riscos distintos.",
+   "E": "Dissecção de fáscia pancreática/bursectomia não é mandatória de rotina."
+  },
+  "perola": "Gastrectomia total por extensão/margem; D2 conforme estágio. Via laparoscópica não é contraindicação oncológica absoluta.",
+  "evidencias": "• [4] Japanese Gastric Cancer Association. Japanese gastric cancer treatment guidelines 2025 (7th edition). https://doi.org/10.1007/s10120-025-01698-4"
+ },
+ {
+  "n": 4,
+  "enunciado": "Segundo à classificação de Todani na doença cística biliar, a coledococele é classificado como:",
+  "alternativas": {
+   "A": "Tipo I.",
+   "B": "Tipo II.",
+   "C": "Tipo III.",
+   "D": "Tipo Iva.",
+   "E": "Tipo IVb."
+  },
+  "gabarito": "C",
+  "tema": "Cirurgia digestiva e oncologia I — Cistos de colédoco: classificação de Todani",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Todani: I = dilatação extra-hepática, geralmente fusiforme/cística (subtipos Ia/Ib/Ic); II = divertículo verdadeiro extra-hepático; III = coledococele, dilatação cística do segmento intraduodenal distal do colédoco; IVa = múltiplas dilatações intra e extra-hepáticas; IVb = múltiplas dilatações apenas extra-hepáticas; V = doença de Caroli, dilatações intra-hepáticas. Cistos biliares podem cursar com dor, colangite, pancreatite e risco aumentado de malignidade, sobretudo I/IV. Colangiorressonância define a anatomia. Tipos I e IV frequentemente requerem excisão da via biliar extra-hepática afetada e hepaticojejunostomia em Y de Roux; coledococele selecionada pode ser tratada endoscopicamente por esfincterotomia, após avaliação da anatomia e risco.",
+  "analise": {
+   "A": "Tipo I, extra-hepático.",
+   "B": "Divertículo.",
+   "C": "Correta, coledococele.",
+   "D": "Intra + extra-hepática.",
+   "E": "Apenas múltiplos cistos extra-hepáticos."
+  },
+  "perola": "I fusiforme; II divertículo; III intraduodenal; IV múltiplo; V Caroli."
+ },
+ {
+  "n": 5,
+  "enunciado": "Paciente de 55 anos de idade realizou endoscopia digestiva alta com achado de numerosos pólipos em primeiro, segunda e terceira porção duodenal. Realizada biópsia, com achados de diferentes graus de displasia. A conduta apropriada é:",
+  "alternativas": {
+   "A": "Apenas seguimento clínico dado ao baixo risco de malignização.",
+   "B": "Realização de endoscopias mensais para biópsias seriadas.",
+   "C": "Tratamento com inibidor de bomba de próton em alta dose.",
+   "D": "Realização de gastroduodenopancreatectomia.",
+   "E": "Mucosectomia total duodenal com preservação de papila."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia digestiva e oncologia I — Polipose duodenal: risco de transformação maligna",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Múltiplos adenomas duodenais displásicos levantam suspeita de polipose adenomatosa familiar (PAF/APC), inclusive após colectomia. Classificação de Spigelman considera número, tamanho, arquitetura (tubular/tubulovilosa/vilosa) e grau de displasia, com escore 0–12 e estágios 0–IV. Estágio IV (9–12) tem maior risco de câncer, exigindo discussão de cirurgia e possibilidade de tratamento endoscópico especializado em casos selecionados. A papila deve ser avaliada separadamente. Lesões invasivas ou carga de doença de alto risco não controlável endoscopicamente podem indicar duodenopancreatectomia cefálica; duodenectomia poupadora de pâncreas é alternativa em polipose benigna selecionada. Adenomas esporádicos não invasivos são frequentemente tratados por ressecção endoscópica.",
+  "analise": {
+   "A": "Displasia múltipla não permite presumir baixo risco.",
+   "B": "Endoscopia mensal indiscriminada não é padrão.",
+   "C": "IBP não trata adenomas.",
+   "D": "Gabarito, ressecção cirúrgica possível em polipose duodenal avançada/incontrolável ou câncer.",
+   "E": "Mucosectomia de todo o duodeno não é intervenção padrão segura."
+  },
+  "perola": "Spigelman: número + tamanho + histologia + displasia. Doença avançada ou invasiva pode requerer cirurgia.",
+  "ressalva": "• Dados insuficientes: Número exato, dimensões, histologia, displasia máxima, papila e invasão não foram informados. Não é possível definir Spigelman IV ou obrigatoriedade de Whipple apenas com o enunciado. Investigar cólon, história familiar e genética.",
+  "evidencias": "• [5] ESGE. Endoscopic management of polyposis syndromes, 2019. https://www.esge.com/assets/downloads/pdfs/guidelines/2019_a-0965-0605.pdf"
+ },
+ {
+  "n": 6,
+  "enunciado": "O motivo para realizar vacinação no pré-operatório de esplenectomias é:",
+  "alternativas": {
+   "A": "A queda da maturação de linfócito T.",
+   "B": "A queda da produção de opsonina.",
+   "C": "A queda da produção de linfócito B.",
+   "D": "A queda da taxa de destruição das hemácias.",
+   "E": "A elevação de leucócitos."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia digestiva e oncologia I — Esplenectomia: imunização contra encapsulados",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Baço filtra microrganismos e hemácias anormais, contém macrófagos da polpa vermelha e células B da zona marginal importantes para resposta a antígenos polissacarídicos. Asplenia reduz depuração e resposta opsonizante a bactérias encapsuladas, predispondo a infecção fulminante pós-esplenectomia (OPSI). Vacinas contra pneumococo, meningococo (ACWY e B) e Haemophilus influenzae tipo b são fundamentais, além de influenza e calendário atualizado. Preferir imunizar ≥14 dias antes de esplenectomia eletiva; se urgente, não atrasar cirurgia e vacinar quando estável conforme protocolo. Vacinação não zera risco: orientar avaliação imediata de febre e estratégias de prevenção individualizadas.",
+  "analise": {
+   "A": "Baço não é órgão primário de maturação T (timo).",
+   "B": "Correta; prejuízo na opsonização/depuração de encapsulados.",
+   "C": "Não cessa produção de B, embora haja disfunção de B da zona marginal.",
+   "D": "Menor depuração de hemácias não explica vacinação.",
+   "E": "Leucocitose pós-esplenectomia não é motivo."
+  },
+  "perola": "Encapsulados: pneumococo, meningococo, Hib. Em eletiva, vacinar idealmente duas semanas antes.",
+  "evidencias": "• [6] CDC. Altered Immunocompetence: vaccination and anatomic/functional asplenia. https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html"
+ },
+ {
+  "n": 7,
+  "enunciado": "Os principais marcadores imunohistoquímicos do GIST são:",
+  "alternativas": {
+   "A": "CD117 e DOG1.",
+   "B": "CD34 e desmina.",
+   "C": "DOG1 e proteína S100.",
+   "D": "SMA e CD34.",
+   "E": "PKC-theta e Proteína S100."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia digestiva e oncologia I — GIST: imunohistoquímica e perfil molecular",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "GIST origina-se de células intersticiais de Cajal ou precursores mesenquimais; estômago é sítio mais frequente, seguido de intestino delgado. Imunohistoquímica típica: KIT/CD117 e DOG1 positivos; CD34 frequentemente positivo, mas menos específico. Diagnósticos diferenciais: leiomioma/leiomiossarcoma (desmina, actina muscular lisa), schwannoma (S100/SOX10). Mutações KIT e PDGFRA orientam terapia alvo; PDGFRA D842V é resistente ao imatinibe e pode responder a avapritinibe conforme indicação. Risco de recidiva depende de tamanho, sítio, índice mitótico e ruptura. Ressecção com margem negativa evitando romper pseudocápsula; linfadenectomia rotineira não é necessária na maioria. Imatinibe neoadjuvante/adjuvante depende de risco, ressecabilidade e sensibilidade molecular.",
+  "analise": {
+   "A": "Correta, dupla mais característica.",
+   "B": "Desmina favorece tumor muscular.",
+   "C": "S100 favorece schwannoma.",
+   "D": "SMA pode ser variável, mas não é dupla principal.",
+   "E": "PKC-theta pode auxiliar, S100 não é marcador clássico."
+  },
+  "perola": "GIST = DOG1/CD117; risco = tamanho, mitoses, localização, ruptura.",
+  "evidencias": "• [7] 2023 GEIS Guidelines for gastrointestinal stromal tumors. https://pmc.ncbi.nlm.nih.gov/articles/PMC10467260/"
+ },
+ {
+  "n": 8,
+  "enunciado": "Sobre o adenocarcinoma gástrico da junção esofagogástrica pode-se afirmar:",
+  "alternativas": {
+   "A": "Com advento da ecoendoscopia, determinar a margem proximal do tumor tornou-se uma etapa fundamental e sem dificuldades no planejamento cirúrgico.",
+   "B": "Para tumores classificados como Siewert I deve-se realizar apenas a linfadenectomia do mediastino inferior, além da linfadenectomia abdominal.",
+   "C": "Cirurgia minimamente invasiva mostra-se superior a cirurgia aberta com menores complicações cardiopulmonares, menos dor pós-operatória, melhor qualidade de vida, melhor recuperação funcional e maior sobrevida global.",
+   "D": "São pontos fundamentais no pré-operatório para avaliação e planejamento cirúrgico: drenagem linfática linfadenectomia do tumor correspondente, com a margem proximal adequada e reconstrução do trato gastrointestinal permitindo uma anastomose de boa qualidade.",
+   "E": "A utilização do anti-PD1 (Nivolumab) e anti HER2 (Transtuzumab) como imunoterapias foram desconsiderados no tratamento adjuvante do câncer de transição esofagogástrico pela toxicidade elevada e melhor indicação para tumores precoces."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia digestiva e oncologia II — Adenocarcinoma da junção esofagogástrica: planejamento",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Siewert usa epicentro tumoral em relação à junção anatômica: I, 1–5 cm acima; II, de 1 cm acima a 2 cm abaixo (cárdia verdadeira); III, 2–5 cm abaixo. Planejar ressecção R0, extensão de esôfago e estômago, drenagem linfática mediastinal/abdominal conforme localização e extensão esofágica, reconstrução com perfusão e ausência de tensão. Tipo I frequentemente tratado como câncer esofágico por esofagectomia e linfadenectomia adequada; tipo III segue princípios gástricos; tipo II exige decisão individualizada. EUS é útil no estadiamento locorregional selecionado, não elimina dificuldades de extensão. Terapia perioperatória ou neoadjuvante depende de estágio e sítio; nivolumabe adjuvante após QRT neoadjuvante e ressecção R0 com doença residual é indicação específica; trastuzumabe é anticorpo anti-HER2 em doença avançada HER2 positiva, não equivalente a anti-PD1. [4,8]",
+  "analise": {
+   "A": "Definição de margem não é isenta de dificuldades.",
+   "B": "Tipo I pode demandar dissecção mediastinal mais ampla, não apenas inferior.",
+   "C": "Menor morbidade é plausível, superioridade universal de sobrevida não estabelecida.",
+   "D": "Correta, integra margem, linfonodos e reconstrução.",
+   "E": "Imunoterapia/terapia alvo têm indicações definidas; não são descartadas por toxicidade nem preferidas apenas em tumor precoce."
+  },
+  "perola": "Siewert I: esofágico; II: junção; III: gástrico. Planejamento = R0 + drenagem linfática + reconstrução segura."
+ },
+ {
+  "n": 9,
+  "enunciado": "As neoplasias intraductais papilíferas mucinosas de pâncreas (IPMN´s) são lesões com potencial de malignização. Pelo consenso de Fukuoka considera-se estigma de alto risco:",
+  "alternativas": {
+   "A": "Cisto maior que 3 cm.",
+   "B": "Cisto com parede espessada.",
+   "C": "Aumento do marcador CA19,9.",
+   "D": "Taxa de crescimento do cisto maior que 5 mm em 2 anos.",
+   "E": "Icterícia obstrutiva com lesão cística em cabeça do pâncreas."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia digestiva e oncologia II — IPMN: estigma de alto risco",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Fukuoka 2017 identifica três HRS: icterícia obstrutiva por lesão cística de cabeça do pâncreas, nódulo mural realçante ≥5 mm e ducto principal ≥10 mm. Representam probabilidade elevada de displasia de alto grau/invasão; em aptos, avaliação para ressecção. Características preocupantes incluem cisto ≥3 cm, parede espessada/realçante, CA 19-9 elevado, crescimento >5 mm em dois anos, pancreatite, ducto 5–9 mm, nódulo <5 mm, atrofia distal após mudança abrupta de calibre e linfonodos suspeitos. A RM/colangio-RM caracteriza ductos; EUS avalia nodularidade, vascularização e risco. Kyoto 2024 incorpora citologia suspeita/positiva a HRS. [2,3]",
+  "analise": {
+   "A": "WF, não HRS.",
+   "B": "WF quando espessada/realçante.",
+   "C": "WF.",
+   "D": "WF no Fukuoka 2017.",
+   "E": "Correta, icterícia obstrutiva relacionada a IPMN cefálico."
+  },
+  "perola": "HRS clássicos: icterícia, nódulo ≥5 mm realçante, ducto ≥10 mm; memorizar também citologia no Kyoto."
+ },
+ {
+  "n": 10,
+  "enunciado": "Em relação a neoplasia neuroendócrina gastrointestinal pode-se afirmar:",
+  "alternativas": {
+   "A": "Tumores neuroendócrinos de pâncreas funcionantes são mais frequentes que os não funcionantes, sendo o insulinoma seu principal representante.",
+   "B": "O gastrinoma, embora raro, tem o pâncreas como principal sítio de acometimento.",
+   "C": "Insulinomas de até 2 cm e em contato com o ducto pancreático principal podem ser enucleados.",
+   "D": "Ki-67 é o principal marcador tumoral para seguimento pré e pós-operatório nos tumores neuroendócrinos de pâncreas.",
+   "E": "Tamanho do tumor, funcionalidade, índice mitótico e grau de diferenciação tumoral são critérios utilizados para definição cirúrgica nos tumores neuroendócrinos de pâncreas."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia digestiva e oncologia II — Tumores neuroendócrinos pancreáticos",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "PanNETs são bem diferenciados ou, no espectro de neoplasias neuroendócrinas, carcinomas pouco diferenciados (NEC). Classificação WHO dos NET G1: Ki-67 <3% e <2 mitoses/2 mm²; G2: Ki-67 3–20% ou 2–20 mitoses; G3: >20% e/ou >20 mitoses, preservada diferenciação. NEC é pouco diferenciado, de alto grau. Não funcionantes predominam; insulinoma é tumor funcionante mais comum e causa tríade de Whipple. Gastrinoma frequentemente é duodenal (triângulo do gastrinoma), sobretudo na MEN1, e causa síndrome de Zollinger-Ellison. Enucleação de insulinoma pequeno exige distância segura do ducto pancreático principal, geralmente ≥2–3 mm, pois contato aumenta risco de fístula/lesão ductal. PanNET não funcionante pequeno, sem fatores de risco, pode ser acompanhado em selecionados; >2 cm, sintomas, crescimento, grau ou invasão favorecem cirurgia/abordagem individualizada.",
+  "analise": {
+   "A": "Não funcionantes são mais comuns.",
+   "B": "Duodeno é sítio frequente/majoritário dos gastrinomas.",
+   "C": "Contato com ducto torna enucleação arriscada.",
+   "D": "Ki-67 é índice proliferativo histológico, não marcador sérico seriado.",
+   "E": "Correta, critérios clínicos e histológicos orientam conduta."
+  },
+  "perola": "NET: diferenciação + Ki-67/mitoses; insulinoma próximo ao ducto não é bom candidato à enucleação."
+ },
+ {
+  "n": 11,
+  "enunciado": "Em relação ao tratamento cirúrgico de metástase hepática por câncer colorretal pode-se afirmar:",
+  "alternativas": {
+   "A": "Fígado remanescente final (FRF) de 30% é suficiente para uma cirurgia segura independente da condição prévia do fígado.",
+   "B": "Apesar do desenvolvimento da cirurgia de fígado e das quimioterapias não houve impacto na sobrevida global do paciente com câncer de cólon ou reto metastático para fígado.",
+   "C": "Os critérios de Fong (Fong Clinical Risk Score) fornecem informações, entre outras, quanto a sobrevida após a ressecção de metástases hepáticas de câncer colorretal.",
+   "D": "A deprivação hepática pode ser realizada como opção tática cirúrgica para reduzir o tamanho do tumor e aumentar a ressecabilidade nas cirurgias hepáticas.",
+   "E": "ALPPS (Associating Liver Partition and Portal Vein Ligation for Staged Hepatectomy) mostra-se uma técnica segura e com baixa morbimortalidade principalmente em pacientes idosos."
+  },
+  "gabarito": "C",
+  "tema": "Cirurgia digestiva e oncologia II — Metástases hepáticas de câncer colorretal: escore de Fong",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Hepatectomia pode ser potencialmente curativa em metástases hepáticas colorretais ressecáveis, preservando remanescente com fluxo arterial/portal, drenagem venosa e biliar suficientes. Fong Clinical Risk Score, um ponto por: linfonodos positivos no primário, intervalo livre de doença <12 meses, >1 metástase hepática, maior lesão >5 cm, CEA >200 ng/mL. Escore prognostica após ressecção, não contraindica cirurgia isoladamente. FRF necessário depende do fígado: cerca de ≥20% normal, ≥30% após quimioterapia/esteatose, ≥40% em cirrose ou lesão significativa, conforme avaliação funcional. Embolização portal e deprivação venosa hepática (embolização portal + veia hepática) promovem hipertrofia do futuro remanescente. ALPPS acelera hipertrofia por ligadura portal e partição, mas tem risco relevante, exige seleção rigorosa. [9,42]",
+  "analise": {
+   "A": "30% não é adequado a todo fígado.",
+   "B": "Estratégias modernas melhoraram sobrevida de selecionados.",
+   "C": "Correta.",
+   "D": "Deprivação objetiva hipertrofia do FRF, não redução tumoral direta.",
+   "E": "ALPPS não tem risco baixo universal, sobretudo em idosos/frágeis."
+  },
+  "perola": "Fong = N+, intervalo <12 meses, múltiplas, >5 cm, CEA >200. Operabilidade depende de remanescente funcional e ressecabilidade."
+ },
+ {
+  "n": 12,
+  "enunciado": "Em relação aos exames de imagens, marcador tumoral e exames endoscópicos no estadiamento e seguimento do câncer colorretal pode-se afirmar:",
+  "alternativas": {
+   "A": "A tomografia computadorizada com emissão de pósitrons (PET-TC) é recomendada para o estadiamento inicial de todos os pacientes com câncer colorretal, independente do estágio clínico realizado.",
+   "B": "A ressonância magnética de pelve é o exame de escolha para avaliação de profundidade de invasão em cânceres de reto, permitindo em estadiamentos iniciais a ressecção local endoanal.",
+   "C": "A elevação do marcador tumoral no pós-operatório, antígeno carcinoembrionário (CEA), em pacientes submetidos previamente a ressecção do câncer colorretal primário indica provável metástase hepática, porém exclui possibilidade de metástase peritoneal.",
+   "D": "A ultrassonografia endoscópica retal mostra um alto valor preditivo positivo para o estudo do acometimento linfonodal perirretal e de estruturas adjacentes ao reto, sendo um exame importante na decisão de neoadjuvância nos cânceres de reto.",
+   "E": "O exame de colonoscopia dever ser indicado após 3 meses da cirurgia do câncer colorretal e, em seguida, anualmente no seguimento dos pacientes visando a vigilância de recidivas locais."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia digestiva e oncologia II — Estadiamento e seguimento do câncer colorretal",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Colonoscopia com biópsia define diagnóstico e lesões sincrônicas; TC tórax/abdome/pelve avalia metástases, CEA basal auxilia prognóstico e seguimento. Para câncer do reto, RM pélvica com protocolo dedicado é método de escolha do estadiamento local, avaliando T, fáscia mesorretal/margem circunferencial, EMVI, esfíncter e linfonodos. Ecoendoscopia endorretal é complementar e especialmente útil para distinguir T1 de T2 em lesões iniciais. A decisão de ressecção local depende de estágio superficial, tamanho, ausência de fatores histológicos de risco e linfonodos suspeitos. PET-TC não é rotina inicial; uso seletivo em situações duvidosas. Colonoscopia de vigilância geralmente em um ano após cirurgia ou colonoscopia de clareamento, depois três e cinco anos se normal; exame 3–6 meses se cólon não examinado antes por obstrução.",
+  "analise": {
+   "A": "PET-TC não universal.",
+   "B": "RM é escolha para estadiamento global do reto; ressecção local exige seleção clínica/histológica, EUS pode distinguir T1/T2.",
+   "C": "CEA não localiza nem exclui metástases peritoneais.",
+   "D": "Chave fornecida, EUS pode contribuir ao estadiamento local; porém sua melhor aplicação é T inicial, não superioridade para linfonodos/estruturas adjacentes.",
+   "E": "Intervalo descrito não é rotina."
+  },
+  "perola": "Reto: RM pélvica; T1/T2 superficial: EUS complementar. Colonoscopia geralmente após um ano.",
+  "ressalva": "• Possível divergência: B tem fundamentação importante, enquanto D exagera o valor para estadiamento nodal e decisão de neoadjuvância. Preservar D como gabarito histórico, mas destacar RM como padrão e EUS como complemento; não usar isoladamente para N.",
+  "evidencias": "• [10] ASCRS. Clinical Practice Guidelines for the Management of Rectal Cancer (2020). https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982025/all/Management_of_Rectal_Cancer__2020_"
+ },
+ {
+  "n": 13,
+  "enunciado": "De acordo com o consenso de Brisbane (2000) que padronizou a nomenclatura das ressecções hepáticas, deve-se chamar a ressecção simultânea dos segmentos 5 e 8 de:",
+  "alternativas": {
+   "A": "Bissegmentectomia.",
+   "B": "Setorectomia anterior direita.",
+   "C": "Setorectomia medial direita.",
+   "D": "Hepatectomia direita.",
+   "E": "Setorectomia posterior direita."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia digestiva e oncologia II — Ressecções hepáticas: Brisbane 2000",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Couinaud divide fígado em oito segmentos funcionais com pedículos portobiliares próprios. Linha de Cantlie (fossa vesicular à veia cava) corresponde ao plano da veia hepática média e divide hemifígados. Hemifígado direito = V–VIII, esquerdo = II–IV, segmento I caudado independente. Veia hepática direita separa seções anterior (V/VIII) e posterior (VI/VII). Esquerda lateral II/III e medial IV. Brisbane padroniza “sectionectomy” (sectorectomia/seccionectomia anterior direita) para V+VIII, posterior direita para VI+VII, lateral esquerda para II+III. Hepatectomia direita V–VIII; esquerda II–IV; trissetorectomia direita IV–VIII, esquerda II–V e VIII, podendo incluir I conforme extensão.",
+  "analise": {
+   "A": "Bissegmentectomia é descritiva, mas Brisbane prefere nome anatômico da seção.",
+   "B": "Correta.",
+   "C": "Medial direita é terminologia histórica, não Brisbane.",
+   "D": "Remove quatro segmentos.",
+   "E": "Posterior = VI/VII."
+  },
+  "perola": "V e VIII → anterior direita; VI e VII → posterior direita; II e III → lateral esquerda.",
+  "evidencias": "• [11] Farid SG et al. Operative terminology and post-operative management approaches applied to hepatic surgery: Brisbane terminology. https://www.wjgnet.com/1948-9366/full/v5/i5/146.htm"
+ },
+ {
+  "n": 14,
+  "enunciado": "Paciente de 43 anos, em 14º dia de pós-operatório de gastrectomia vertical para tratamento de obesidade mórbida, vem ao pronto-socorro do hospital com dor abdominal, fraqueza, inapetência e febre. Ao exame físico: FC: 120 bpm, PA: 120 x 80 mmHg, temperatura axilar 37º. Tomografia computadorizada - TC de abdome mostrando uma coleção líquida de cerca de 300 ml em hipocôndrio esquerdo com presença de gás no interior, cavidade abdominal sem demais achados. Diante de quadro clínico, pode-se propor como tratamento para o caso apresentado:",
+  "alternativas": {
+   "A": "Laparotomia exploradora com gastrectomia total.",
+   "B": "Antibioticoterapia endovenosa de amplo espectro.",
+   "C": "Angio – TC de vasos pulmonares com protocolo para tromboembolismo pulmonar (TEP).",
+   "D": "Confecção de curativo à vácuo passado por endoscopia para drenagem transgástrica.",
+   "E": "Punção transparietal de coleção cavitária com posicionamento de dreno de pigtail guiado por imagem, seguido pela passagem de prótese endoscópica digestiva alta."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia digestiva e oncologia II — Fístula após sleeve: coleção perigástrica",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Taquicardia pós-bariátrica (>120), dor, febre e coleção com gás junto ao estômago indicam suspeita elevada de leak da linha de grampeamento, frequentemente próximo ao ângulo de His. No 14º dia, paciente normotenso com coleção localizada de 300 mL: estabilizar, antibiótico IV conforme gravidade, jejum/suporte nutricional, controle de foco por drenagem percutânea guiada ou interna endoscópica, e tratar o defeito conforme anatomia. Prótese metálica coberta pode desviar conteúdo; alternativas incluem drenagem interna por duplo pigtail, vacuoterapia e septotomia em cenários selecionados. Instabilidade, peritonite difusa ou falha de controle exigem cirurgia. Gastrectomia total é resgate excepcional.",
+  "analise": {
+   "A": "Excessiva como primeira conduta nesse cenário.",
+   "B": "Antibiótico isolado não controla grande coleção infectada.",
+   "C": "TEP é diferencial de taquicardia, mas TC demonstra provável foco abdominal.",
+   "D": "Vácuo endoscópico é válido em casos selecionados; não necessariamente suficiente sozinho com coleção volumosa.",
+   "E": "Correta entre as opções, drenagem + terapia endoscópica."
+  },
+  "perola": "Leak pós-sleeve = taquicardia + coleção subfrênica esquerda; controle de foco primeiro, tratamento endoscópico/individualizado se estável.",
+  "evidencias": "• [12] WSES/IFSO. Operative management of acute abdomen after bariatric surgery in the emergency setting: OBA guidelines. https://pmc.ncbi.nlm.nih.gov/articles/PMC9516804/"
+ },
+ {
+  "n": 15,
+  "enunciado": "Na correção cirúrgica de onfalocele gigante, a técnica de fechamento em estágios é frequentemente utilizada para evitar complicações relacionadas ao aumento da pressão intra-abdominal. Sobre o manejo cirúrgico da onfalocele gigante, é correto afirmar:",
+  "alternativas": {
+   "A": "O fechamento em estágios utiliza inicialmente a colocação de um silo de material sintético, permitindo a redução gradual das vísceras para a cavidade abdominal sem comprometer a função respiratória.",
+   "B": "A utilização de telas biológicas na onfalocele gigante é preferível para fechamento primário, pois permite menor risco de infecção e eliminação da necessidade de cirurgias adicionais.",
+   "C": "O fechamento primário da onfalocele gigante é considerado o padrão-ouro, independentemente do tamanho do defeito, para reduzir o tempo de internação hospitalar.",
+   "D": "O uso de plastia abdominal com tração contínua não é indicado em onfalocele gigante devido ao risco elevado de isquemia da parede abdominal.",
+   "E": "A técnica cirúrgica em um único tempo é mais frequentemente utilizada em pacientes com onfalocele gigante, priorizando a reparação completa do defeito ainda no período neonatal."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia pediátrica — Onfalocele gigante: fechamento em estágios",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Onfalocele é defeito mediano do anel umbilical com saco (âmnio/peritônio), inserção do cordão no saco, podendo conter fígado. Gigante geralmente implica grande defeito e herniação hepática com desproporção víscero-abdominal, risco de hipoplasia pulmonar e hipertensão pulmonar. Forçar redução primária aumenta pressão intra-abdominal, interfere no retorno venoso, ventilação, perfusão renal/mesentérica, podendo causar síndrome compartimental. Silo ou estratégias de redução gradual permitem acomodação; em sacos íntegros selecionados, paint and wait promove epitelização e correção tardia da hérnia ventral. Avaliar anomalias cardíacas, cromossômicas e síndrome de Beckwith-Wiedemann. Proteger saco, evitar perdas térmicas, descompressão gástrica e suporte respiratório.",
+  "analise": {
+   "A": "Correta, redução progressiva pode reduzir risco fisiológico.",
+   "B": "Tela biológica não garante menor infecção ou ausência de novas cirurgias.",
+   "C": "Fechamento primário depende da relação conteúdo/cavidade.",
+   "D": "Técnicas de tração podem ser utilizadas em centros especializados.",
+   "E": "Um tempo nem sempre é viável ou seguro."
+  },
+  "perola": "Onfalocele gigante: não forçar fechamento; silo ou tratamento tardio conforme saco, anatomia e fisiologia.",
+  "evidencias": "• [13] Abdominal Wall Defects—Current Treatments. https://pmc.ncbi.nlm.nih.gov/articles/PMC7926339/"
+ },
+ {
+  "n": 16,
+  "enunciado": "Paciente recém-nascido, sexo masculino, 40 semanas de idade gestacional, apresenta onfalocele gigante contendo fígado e intestino, associada à extrofia de cloaca. A respeito do manejo cirúrgico dessa complexa condição, assinale a alternativa correta:",
+  "alternativas": {
+   "A": "A técnica de fechamento primário da onfalocele com redução do conteúdo visceral e fechamento da parede abdominal em um único tempo cirúrgico é a mais indicada, mesmo nos casos de onfalocele gigante.",
+   "B": "A gastrosquise, por ser um defeito da parede abdominal mais grave que a onfalocele gigante, apresenta maior risco de infecção e complicações pós-operatórias.",
+   "C": "A utilização de curativos tópicos com antissépticos, como a sulfadiazina de prata, é contraindicada no tratamento da onfalocele gigante devido ao risco de absorção sistêmica e toxicidade.",
+   "D": "O uso de silo de silicone para fechamento gradual da onfalocele gigante, associado à técnica de \"paint and wait\" com aplicação de soluções antissépticas na pele ao redor do defeito, pode ser uma opção para evitar a síndrome compartimental abdominal.",
+   "E": "A correção cirúrgica da extrofia de cloaca deve ser realizada em um segundo tempo cirúrgico, após a completa resolução da onfalocele gigante e estabilização clínica do paciente."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia pediátrica — Onfalocele gigante e extrofia de cloaca",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Extrofia cloacal integra complexo OEIS (omphalocele, exstrophy, imperforate anus, spinal defects). Pode apresentar hemibexigas abertas separadas por placa intestinal, ânus imperfurado e disrafismo; demanda equipe multidisciplinar com cirurgia pediátrica, urologia, ortopedia e neurocirurgia. Prioridades iniciais: proteção estéril das vísceras e mucosas, estabilização ventilatória/hemodinâmica, preservação de intestino, drenagem urinária e planejamento sequencial. Onfalocele gigante com desproporção pode requerer redução em silo ou tratamento conservador tópico para epitelização do saco íntegro, evitando hipertensão abdominal. Paint and wait e silo são estratégias distintas e podem integrar planos escalonados, não combinação obrigatória; agentes tópicos exigem monitoramento de toxicidade (iodo, prata). Reconstrução cloacal/intestinal/urinária pode demandar intervenção precoce, não aguardar necessariamente resolução completa do onfalocele.",
+  "analise": {
+   "A": "Fechamento primário forçado inseguro.",
+   "B": "Gastrosquise não é categoricamente mais grave; riscos são diferentes.",
+   "C": "Sulfadiazina de prata já foi empregada; toxicidade deve ser monitorada, contraindicação absoluta é exagerada.",
+   "D": "Melhor opção pelo princípio de redução progressiva e prevenção de compartimental.",
+   "E": "Cronologia depende da anatomia/fisiologia, não necessariamente esperar resolução total."
+  },
+  "perola": "OEIS: onfalocele + extrofia + ânus imperfurado + anomalia espinal.",
+  "ressalva": "• Atenção: Paint and wait aplica-se ao saco íntegro, não à pele adjacente como única medida; em extrofia cloacal, o plano deve ser individualizado em centro especializado.",
+  "evidencias": "• [13] Abdominal Wall Defects—Current Treatments. https://pmc.ncbi.nlm.nih.gov/articles/PMC7926339/"
+ },
+ {
+  "n": 17,
+  "enunciado": "Paciente de 3 meses, portador de hidrocefalia por Síndrome de Dandy-Walker, apresentou três episódios de disfunção valvar por obstrução do cateter proximal em derivação ventriculoperitoneal programável gravitacional. Após avaliação por neuroimagem e análise do líquor, verifica-se alta concentração proteica (350 mg/dL) e debris intraventriculares. Em relação à melhor conduta terapêutica específica para este caso, selecione a alternativa que representa o sistema de derivação mais apropriado para reduzir o risco de nova obstrução:",
+  "alternativas": {
+   "A": "Sistema de derivação com válvula de pressão diferencial e cateter ventricular impregnado com antibiótico.",
+   "B": "Sistema de derivação com válvula anti-sifão distal e cateter ventricular revestido com prata.",
+   "C": "Sistema de derivação com válvula anti-refluxo e cateter ventricular de silicone convencional.",
+   "D": "Sistema de derivação com válvula programável e cateter ventricular com superfície rugosa.",
+   "E": "Sistema de derivação com válvula gravitacional e cateter ventricular com membrana microporosa."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia pediátrica — Hidrocefalia: obstrução recorrente da derivação",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Dandy-Walker associa desenvolvimento anormal do vermis cerebelar, dilatação cística do quarto ventrículo e, frequentemente, hidrocefalia. DVP pode falhar por obstrução proximal por tecido do plexo coroide, células, sangue e debris, ou distal, desconexão, infecção e problemas de válvula. Hiperproteinorraquia pode estar associada a falha, mas a evidência é heterogênea e não define automaticamente um dispositivo ideal. Válvulas programáveis ajustam pressão; gravitacionais/antissifão visam evitar hiperdrenagem postural; impregnação antibiótica reduz infecção, não garante prevenção de obstrução mecânica. Investigar infecção, posição do cateter e anatomia ventricular; tratar a causa e discutir revisão, eventual derivação temporária ou alternativas endoscópicas conforme elegibilidade.",
+  "analise": {
+   "A": "Antibiótico reduz infecção, não especificamente depósito proteico.",
+   "B": "Prata/antissifão não comprova efeito antidebris.",
+   "C": "Silicone convencional não resolve a causa.",
+   "D": "Superfície rugosa não é vantagem estabelecida.",
+   "E": "Letra do gabarito, por suposta filtragem de debris; não foi encontrada validação clínica suficiente dessa combinação como escolha padrão."
+  },
+  "perola": "Diferenciar obstrução, infecção e hiperdrenagem; não confundir tipo de válvula com prevenção comprovada de obstrução do cateter.",
+  "ressalva": "• Evidência insuficiente: Não há base segura no enunciado para recomendar válvula gravitacional com membrana microporosa como solução comprovada. Marcar o item para revisão antes de publicar.",
+  "evidencias": "• [41] Ventriculoperitoneal Shunt Failure and Cerebrospinal Fluid Protein: A Meta-Analysis and Systematic Review, 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC10945464/"
+ },
+ {
+  "n": 18,
+  "enunciado": "Um paciente de 3 anos de idade é encaminhado para avaliação de fissura palatina. Após exame clínico detalhado, é diagnosticada a presença de fissura palatina submucosa. Qual a melhor técnica cirúrgica para o tratamento dessa condição?",
+  "alternativas": {
+   "A": "Palatoplastia de Veau, com acesso através de incisões na região do palato mole e palato duro.",
+   "B": "Palatoplastia de Furlow, com reposicionamento muscular do palato mole e encerramento da fissura em camadas.",
+   "C": "Palatoplastia de von Langenbeck, com liberação do palato mole do palato duro e fechamento em camadas.",
+   "D": "Palatoplastia de Kriens, com reconstrução do esfíncter velofaríngeo por meio de retalhos musculares.",
+   "E": "Palatorrafia de Sommerlad, com alongamento do palato mole e encerramento da fissura em duas camadas."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia pediátrica — Fissura palatina submucosa: palatoplastia de Furlow",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Fissura submucosa pode ter mucosa íntegra com falha de união muscular do levantador do véu palatino. Tríade de Calnan: úvula bífida, zona pelúcida central e entalhe ósseo na borda posterior do palato duro; nem sempre completa. Pode cursar com insuficiência velofaríngea, hipernasalidade e otite média por disfunção tubária. Avaliação fonoaudiológica e nasofibroscopia/videofluoroscopia quando apropriadas definem função. Furlow utiliza dupla zetaplastia oposta, reorganizando musculatura e alongando palato mole, útil em submucosa sintomática. Veloplastia intravelar (Kriens/Sommerlad) também pode reconstruir anel muscular; escolha depende de anatomia, gap e experiência. Fissura assintomática não requer cirurgia automaticamente.",
+  "analise": {
+   "A": "Veau não é opção mais específica.",
+   "B": "Correta; Furlow alonga e reposiciona musculatura.",
+   "C": "Von Langenbeck é técnica com retalhos mucoperiosteais, não a escolha mais específica.",
+   "D": "Kriens representa reconstrução muscular válida, porém Furlow é resposta esperada.",
+   "E": "Sommerlad também é opção em casos selecionados, descrição não define superioridade."
+  },
+  "perola": "Calnan: úvula bífida, zona pelúcida, entalhe posterior. Furlow = dupla zetaplastia oposta."
+ },
+ {
+  "n": 19,
+  "enunciado": "A abordagem cirúrgica inicial recomendada para o tratamento da obstrução intestinal congênita em neonatos com má-rotação intestinal e volvo é:",
+  "alternativas": {
+   "A": "Cirurgia de Ladd, incluindo a divisão das bandas de Ladd, desvolvulação do intestino e correção da má-rotação com uma apendicectomia de rotina.",
+   "B": "Ressecção segmentar do intestino com anastomose primária.",
+   "C": "Enterostomia temporária para descompressão do intestino e posterior reconstrução eletiva.",
+   "D": "Anastomose duodeno-jejunal com divisão das bandas de Ladd e fixação do intestino para evitar recidivas de volvo.",
+   "E": "Resseção do intestino envolvido com sutura contínua para restabelecimento imediato do trânsito intestinal."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia pediátrica — Má-rotação intestinal com volvo: procedimento de Ladd",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Má-rotação resulta de rotação/fixação anômala do intestino médio ao redor da artéria mesentérica superior, deixando raiz mesentérica curta e predisposição a volvo. RN com vômito bilioso é emergência até excluir obstrução/volvo; imagem contrastada do trato alto em estável mostra junção duodenojejunal mal posicionada, aspecto em saca-rolhas; US pode mostrar whirlpool. Instabilidade/peritonite ou forte suspeita de isquemia não deve atrasar cirurgia. Ladd: destorção (geralmente anti-horária), divisão de bandas de Ladd que comprimem duodeno, ampliação da base mesentérica, posicionamento não rotado (delgado à direita, cólon à esquerda), apendicectomia clássica pela localização atípica, e avaliação de viabilidade. Ressecar apenas segmentos inviáveis, considerando second look em casos limítrofes.",
+  "analise": {
+   "A": "Correta.",
+   "B": "Ressecção apenas se necrose irreversível, não corrige raiz estreita.",
+   "C": "Estoma não trata volvo primário.",
+   "D": "Anastomose não é necessária de rotina, fixação isolada não resolve.",
+   "E": "Ressecção indiscriminada arrisca intestino curto."
+  },
+  "perola": "Vômito bilioso neonatal + volvo = cirurgia urgente; Ladd alarga mesentério, não busca rotação anatômica normal.",
+  "evidencias": "• [14] MSD Manual Professional. Malrotation of the Bowel. https://www.msdmanuals.com/professional/pediatrics/congenital-gastrointestinal-anomalies/malrotation-of-the-bowel"
+ },
+ {
+  "n": 20,
+  "enunciado": "A correção cirúrgica da hérnia diafragmática congênita apresenta diferentes abordagens. Assinale a alternativa que descreve corretamente um aspecto técnico relevante da abordagem cirúrgica para essa condição:",
+  "alternativas": {
+   "A": "A técnica de toracotomia lateral é frequentemente utilizada, permitindo acesso direto ao diafragma e à redução do conteúdo abdominal, seguido pelo fechamento do defeito com uma tela sintética para suporte.",
+   "B": "Durante a correção cirúrgica, a redução do conteúdo herniado deve ser realizada sob visão direta, e o fechamento do defeito diafragmático é feito com sutura contínua utilizando fio não absorvível para garantir a durabilidade da reparação.",
+   "C": "A abordagem laparoscópica é considerada a técnica padrão, pois permite uma visualização otimizada e menor trauma torácico, embora possa ser desafiadora em casos de hérnias grandes.",
+   "D": "A técnica de reparo envolve a ressecção do saco herniário e o fechamento primário do defeito diafragmático, sendo crucial evitar a compressão pulmonar durante o procedimento.",
+   "E": "O uso de drenos torácicos é essencial após a cirurgia para prevenir a formação de seromas e facilitar a drenagem de fluidos, independentemente da técnica utilizada."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia pediátrica — Hérnia diafragmática congênita: reparo",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Defeito mais comum posterolateral (Bochdalek, geralmente esquerda), com herniação de vísceras, hipoplasia pulmonar e hipertensão pulmonar. Prioridade é estabilização cardiopulmonar neonatal, intubação e descompressão gástrica, ventilação protetora, sem ventilação com máscara se possível; cirurgia após estabilidade. Reparo abdominal aberto permanece referência em muitos RN, especialmente grandes defeitos/instáveis. Toracoscopia ou laparoscopia pode ser opção em selecionados; risco de hipercapnia e recidiva deve ser ponderado. Reduzir conteúdo sob visão, preservar bordas e fechar sem tensão com fios não absorvíveis quando possível (pontos separados são comuns; sutura contínua depende de técnica). Defeitos grandes requerem patch ou retalho muscular.",
+  "analise": {
+   "A": "Toracotomia não é via mais comum universal e tela depende do defeito.",
+   "B": "Correta segundo a chave, redução controlada e fio não absorvível; padrão de pontos não é absoluto.",
+   "C": "Laparoscopia não é padrão universal.",
+   "D": "Saco não existe em todos, sua ressecção não é mandatória e nem todo defeito é fechável primariamente.",
+   "E": "Dreno pós-operatório não é obrigatório indiscriminadamente."
+  },
+  "perola": "HDC = estabilizar primeiro; fechar sem tensão, patch se necessário.",
+  "ressalva": "• Atenção: A banca escolheu B; o detalhe “sutura contínua” não é regra universal. Não transpor versões de outras provas que afirmem laparoscopia como padrão.",
+  "evidencias": "• [15] Canadian Congenital Diaphragmatic Hernia Collaborative. Diagnosis and management of congenital diaphragmatic hernia: 2023 update. https://fn.bmj.com/content/109/3/239"
+ },
+ {
+  "n": 21,
+  "enunciado": "Na mastopexia com prótese, a técnica cirúrgica que permite a suspensão das mamas com reposicionamento adequado do complexo aréolomamilar, associando maior suporte ao tecido glandular, é:",
+  "alternativas": {
+   "A": "Mastopexia com uso de retalho glandular em técnica de pedículo superior.",
+   "B": "Mastopexia com inclusão de prótese e técnica de pedículo inferior.",
+   "C": "Mastopexia sem uso de prótese e técnica de incisão periareolar.",
+   "D": "Mastopexia com ressecção glandular em técnica de pedículo lateral.",
+   "E": "Mastopexia com inclusão de prótese e técnica de lifting subglandular simples."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia plástica — Mastopexia com implante: pedículos e suporte",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Mastopexia corrige ptose por remodelamento, ressecção cutânea e reposicionamento do complexo aréolo-mamilar (CAM), preservando vascularização e sensibilidade. Implante acrescenta volume, especialmente no polo superior; pode aumentar tensão e risco de deiscência, necrose e recorrência de ptose. Pedículo superior ou superomedial sustenta o CAM e pode associar-se a retalhos glandulares de remodelamento; os sistemas vasculares incluem perfurantes da torácica interna, torácica lateral e ramos intercostais. Pedículos inferior, medial, lateral ou superior são alternativas dependendo de distâncias de transposição, volume, cicatrizes, perfusão e necessidade de suporte. Regnault: I, CAM ao nível do sulco; II, abaixo do sulco mas acima do contorno inferior; III, no ponto mais inferior; pseudoptose, CAM acima do sulco com glândula inferiorizada. Técnica de cicatriz (periareolar, vertical, T invertido) é decisão diferente do pedículo.",
+  "analise": {
+   "A": "Correta conforme a chave, retalho glandular pedículo superior.",
+   "B": "Pedículo inferior também pode ser usado; não é necessariamente inferior, mas não é a técnica especificamente pedida.",
+   "C": "Não inclui prótese.",
+   "D": "Pedículo lateral/ressecção não descreve objetivo específico.",
+   "E": "Lifting subglandular simples não garante remodelamento/sustentação do CAM."
+  },
+  "perola": "Distinguir pedículo do CAM, padrão de pele, plano do implante e retalho de suporte. Não existe pedículo universalmente superior para toda paciente."
+ },
+ {
+  "n": 22,
+  "enunciado": "Durante transplante facial total em paciente vítima de trauma balístico com perda das estruturas do terço médio e inferior da face, no momento da dissecção microcirúrgica do retalho do doador, considerando a sequência técnica e preservação vascular, selecione a afirmativa correta:",
+  "alternativas": {
+   "A": "A dissecção das artérias carótidas externas deve ser iniciada após a identificação do nervo facial em seu tronco principal, com preservação mandatória da artéria temporal superficial para perfusão do retalho ósseo.",
+   "B": "O retalho miocutâneo deve ser elevado em plano subfascial na região cervical para preservação do plexo venoso superficial, mantendo-se distância de 2 cm das artérias faciais para evitar espasmo vascular.",
+   "C": "A sequência de anastomoses deve priorizar as veias jugulares externas bilateralmente, seguidas das artérias faciais e linguais, permitindo perfusão precoce e redução do tempo de isquemia fria.",
+   "D": "A dissecção do ramo marginal mandibular do nervo facial é realizada após identificação da veia facial anterior, em plano profundo à glândula submandibular, para minimizar lesão neural iatrogênica.",
+   "E": "O tempo de isquemia fria tolerável do retalho facial é de até 6 horas quando utilizada solução de preservação HTK (Custodiol) a 4°C, com dissecção simultânea das equipes do doador e receptor."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia plástica — Transplante facial: preservação e isquemia",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Transplante facial é alotransplante composto vascularizado (VCA) de pele, gordura, músculo, nervos, vasos e, quando indicado, osso, destinado a defeitos complexos não reconstruíveis de forma funcional/estética adequada por técnicas convencionais. Avaliação exige compatibilidade, consentimento, seleção clínica/psicossocial, imunossupressão permanente, reabilitação, vigilância de rejeição e risco infeccioso/neoplásico. Planejamento entre equipes concentra-se em preservar pedículos adequados, nervos sensitivos/motores, minimizar tempo de isquemia e reperfundir com segurança. Soluções de preservação frias podem diminuir metabolismo, mas tecidos compostos têm tolerâncias diferentes (músculo especialmente sensível). Consenso internacional não define limite universal de tempo de isquemia tolerável para todos os transplantes faciais.",
+  "analise": {
+   "A": "Temporal superficial não é obrigatória para todos os componentes ósseos; pedículos variam.",
+   "B": "Distância de 2 cm não é regra comprovada.",
+   "C": "Sequência venosa/arterial e vasos escolhidos dependem do desenho do enxerto.",
+   "D": "Marginal mandibular não tem relação fixa profunda à glândula como descrito.",
+   "E": "Chave fornecida, coordenação das equipes e minimização de isquemia são princípios válidos; prazo rígido de seis horas/HTK não está estabelecido universalmente."
+  },
+  "perola": "VCA = tecidos múltiplos vascularizados, imunossupressão e reabilitação de longo prazo; reduzir isquemia é essencial.",
+  "ressalva": "• Informação não validada: Não ensinar “6 horas a 4°C” como garantia de viabilidade. O consenso de transplante facial destaca ausência de ponto de corte consolidado.",
+  "evidencias": "• [16] International consensus recommendations on face transplantation: a 2-step Delphi study. https://pmc.ncbi.nlm.nih.gov/articles/PMC10881406/"
+ },
+ {
+  "n": 23,
+  "enunciado": "Paciente feminina, 52 anos, procura atendimento queixando-se de excesso de pele nas pálpebras superiores, com sensação de peso e dificuldade para abrir os olhos. Ao exame físico, observa-se dermatocalase e pseudoptose palpebral bilateral. Considerando a técnica cirúrgica clássica para blefaroplastia superior, qual o tempo cirúrgico em que se utiliza a tesoura de Stevens para realizar a incisão na prega palpebral superior?",
+  "alternativas": {
+   "A": "Hemostasia.",
+   "B": "Síntese.",
+   "C": "Divulsão.",
+   "D": "Incisão.",
+   "E": "Ressecção."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia plástica — Blefaroplastia superior: tempos operatórios",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Dermatocalase é excesso de pele palpebral relacionado à idade, podendo causar pseudoptose, peso e perda de campo superior. Diferenciar de ptose verdadeira (alteração do levantador/MR) e ptose de supercílio; avaliar superfície ocular, olho seco, simetria e fechamento palpebral. A incisão é a diérese que abre a pele na prega superior planejada. Tesoura delicada de Stevens é usada em cirurgia plástica/oftálmica para corte e dissecção de tecidos delicados; em muitos protocolos, pele é incisada com lâmina e tesoura auxilia ressecção e dissecção. Evitar ressecção excessiva, que pode provocar lagoftalmo. Hematoma orbitário com dor intensa e perda visual é complicação rara, urgente.",
+  "analise": {
+   "A": "Hemostasia controla sangramento.",
+   "B": "Síntese aproxima os bordos.",
+   "C": "Divulsão separa tecidos rombamente, diferente de incisão.",
+   "D": "Correta pelo comando explícito “realizar a incisão”.",
+   "E": "Ressecção é retirada de tecido delimitado; tesoura também pode ser usada nesta etapa."
+  },
+  "perola": "Diérese (incisão/dissecção) → hemostasia → exérese quando indicada → síntese.",
+  "ressalva": "• Atenção: Não atribuir à tesoura de Stevens uso exclusivo ou obrigatório para incisão cutânea; a resposta decorre do tempo operatório descrito."
+ },
+ {
+  "n": 24,
+  "enunciado": "A tendência crescente na cirurgia plástica em 2024 é a utilização de técnicas que promovem resultados mais naturais e menos invasivos. Uma das inovações que permite ao cirurgião planejar melhor os procedimentos e visualizar resultados potenciais antes da cirurgia é:",
+  "alternativas": {
+   "A": "Lipoaspiração tradicional.",
+   "B": "Tecnologia de imagem 3D.",
+   "C": "Implantes mamários de silicone.",
+   "D": "Abdominoplastia convencional.",
+   "E": "Enxerto de gordura autólogo."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia plástica — Cirurgia plástica: aquisição e simulação 3D",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Fotografia tridimensional e escaneamento de superfície permitem documentar formas, medidas, volumes, assimetrias e relações anatômicas; simulação pré-operatória pode apoiar comunicação e planejamento de rinoplastia, mamoplastia e contorno corporal. Diferenciar aquisição tridimensional (captura de superfície), reconstrução a partir de exames e simulação digital (estimativa de resultado). Simulações não reproduzem perfeitamente cicatrização, fibrose, edema, elasticidade ou remodelamento. Não constituem garantia de desfecho. Fotografias padronizadas, exame físico e discussão realista de limitações continuam fundamentais.",
+  "analise": {
+   "A": "Lipoaspiração é procedimento, não ferramenta preditiva.",
+   "B": "Correta; visualização/simulação 3D.",
+   "C": "Prótese é material terapêutico.",
+   "D": "Abdominoplastia é técnica operatória.",
+   "E": "Enxertia de gordura é intervenção, não planejamento visual."
+  },
+  "perola": "Imagem 3D melhora planejamento e comunicação, mas não promete resultado."
+ },
+ {
+  "n": 25,
+  "enunciado": "Em pacientes com queimaduras graves no membro superior, a escarotomia é realizada com o objetivo de:",
+  "alternativas": {
+   "A": "Realizar incisão transversal no membro superior, para liberar a restrição da pele queimada e melhorar a flexão do cotovelo. Incorreta, pois a escarotomia é realizada com incisão longitudinal, não transversal.",
+   "B": "Realizar incisão circular no membro superior, para aliviar a restrição da pele queimada na região. Incorreta, pois a escarotomia envolve incisão longitudinal, não circular.",
+   "C": "Realizar incisão longitudinal no membro superior, para permitir a abdução e flexão do ombro. Correta, essa é a técnica e objetivo da escarotomia no membro superior.",
+   "D": "Realizar incisão em zigue-zague no membro superior, para facilitar a mobilidade dos dedos. Incorreta, pois a escarotomia visa melhorar a mobilidade do ombro, não dos dedos.",
+   "E": "Realizar incisão na região axilar, para liberar a pele queimada e permitir a rotação do ombro. Incorreta, pois a incisão da escarotomia é realizada no membro superior, não na região axilar."
+  },
+  "gabarito": "C",
+  "tema": "Cirurgia plástica — Queimaduras: escarotomia",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Em queimaduras profundas circunferenciais (especialmente espessura total), a escara inelástica associada ao edema da reanimação torna-se constritiva. Nos membros, pode comprometer retorno venoso e perfusão arterial, causando isquemia; no tórax, restringir expansão ventilatória. Avaliar enchimento capilar, temperatura, sensibilidade, turgor, Doppler e dor (pulsos podem persistir até fases tardias). Escarotomia é incisão longitudinal através da escara para liberar restrição externa, não se destina primariamente a aumentar amplitude articular. Fasciotomia é abertura de compartimentos fasciais quando síndrome compartimental muscular persiste/está demonstrada, mais provável em lesão elétrica ou esmagamento. Reavaliar perfusão depois do procedimento.",
+  "analise": {
+   "A": "Incisão transversal não é técnica de liberação longitudinal habitual.",
+   "B": "Circular é inadequada.",
+   "C": "Gabarito por mencionar incisão longitudinal; a finalidade descrita (abdução/flexão do ombro) é incorreta/incompleta como objetivo central.",
+   "D": "Zigue-zague para dedos não descreve escarotomia clássica.",
+   "E": "Liberação isolada axilar para rotação não trata constrição circunferencial."
+  },
+  "perola": "Escarotomia abre escara; fasciotomia abre fáscia. Prevenir isquemia/restrição ventilatória, não tratar contratura tardia.",
+  "ressalva": "• Erro conceitual: As alternativas já trazem comentários no PDF original. A chave C não deve ensinar que principal indicação é mobilidade do ombro: é restaurar perfusão e, no tórax, ventilação.",
+  "evidencias": "• [17] American Burn Association. Advanced Burn Life Support Course Manual, 2023, seção de escarotomia. https://studylib.net/doc/28164455/688716873-aba-abls-manual-08112023"
+ },
+ {
+  "n": 26,
+  "enunciado": "Na reconstrução de mão após lesão por esmagamento, a técnica cirúrgica e os instrumentais específicos utilizados para garantir a adequada perfusão dos tecidos e a preservação da funcionalidade incluem:",
+  "alternativas": {
+   "A": "A técnica de retalho neurovascular, mobilizando retalhos de tecido com seu suprimento vascular e nervoso intactos, garantindo a perfusão e a sensibilidade dos tecidos reconstruídos.",
+   "B": "A utilização de ganchos de Farabeuf para retração dos tecidos moles e visualização das estruturas ósseas durante a fixação interna com placas e parafusos.",
+   "C": "A técnica de dermolipectomia para remover excesso de pele e tecido subcutâneo, promovendo a remodelação estética da mão.",
+   "D": "A aplicação de fios de Kirschner para fixação temporária de fraturas, permitindo a mobilização precoce dos dedos e a recuperação da função motora.",
+   "E": "O uso de implantes metálicos articulados para substituir as articulações danificadas, restaurando a mobilidade e a força da mão."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia plástica — Trauma complexo da mão: retalhos neurovasculares",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Esmagamento pode lesar pele, vasos, nervos, tendões, ossos e articulações. Estratégia reconstrutiva preserva viabilidade, sensibilidade protetora, função de pinça/preensão e deslizamento tendíneo. Após avaliação e desbridamento de tecido inviável, revascularização quando indicada, estabilização esquelética e reparo de estruturas, cobertura deve ser vascularizada quando tendão/osso expostos sem paratendão/periósteo. Retalho neurovascular mantém pedículo arterial/venoso e componente sensitivo escolhido, oferecendo cobertura sensível; exemplos incluem retalhos digitais em ilha neurovascular selecionados. Enxerto cutâneo exige leito vascularizado e não restaura necessariamente sensibilidade original. Fios de Kirschner são úteis para estabilização fraturária, mas não resolvem cobertura/perfusão. Reabilitação precoce quando estabilidade permite é essencial.",
+  "analise": {
+   "A": "Correta, cobertura perfundida e potencial sensibilidade.",
+   "B": "Farabeuf é afastador útil, não solução de viabilidade.",
+   "C": "Dermolipectomia estética não corresponde.",
+   "D": "Fixação pode ser indicada, mas não é método de cobertura neurovascular.",
+   "E": "Artroplastia pode ser seletiva, sem resolver tecidos moles."
+  },
+  "perola": "Reconstrução funcional: desbridar, estabilizar, revascularizar/reparar e cobrir; retalho vascularizado para leitos avasculares."
+ },
+ {
+  "n": 27,
+  "enunciado": "Em pacientes com carcinoma broncogênico de lobo superior do pulmão direito, a técnica cirúrgica indicada para ressecção do tumor com margem de segurança é a:",
+  "alternativas": {
+   "A": "Lobectomia superior direita com ressecção do arco costal.",
+   "B": "Pneumonectomia direita com reconstrução da parede torácica.",
+   "C": "Lobectomia superior direita com linfadenectomia mediastinal.",
+   "D": "Segmentectomia superior direita com preservação do parênquima pulmonar.",
+   "E": "Bilobectomia superior e média direita com reconstrução brônquica."
+  },
+  "gabarito": "C",
+  "tema": "Cirurgia torácica e cardiovascular — Câncer de pulmão: lobectomia oncológica",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Carcinoma broncogênico ressecável sem invasão de estruturas que exijam ampliação: lobectomia anatômica com avaliação linfonodal hilar e mediastinal é abordagem clássica, preservando parênquima não acometido, realizando R0 e adequado estadiamento patológico. Estadiamento requer TC, PET-TC conforme indicação, avaliação mediastinal invasiva quando indicada e função pulmonar (VEF1, DLCO, reserva prevista). Em tumores periféricos ≤2 cm cN0 selecionados, segmentectomia anatômica ou sublobar apropriada pode oferecer resultados equivalentes; tumores centrais ou >2 cm sólidos geralmente favorecem lobectomia. Ressecção de parede só se invasão; pneumonectomia reserva-se quando menor ressecção não atinge margens.",
+  "analise": {
+   "A": "Arco costal não se retira sem invasão.",
+   "B": "Pneumonectomia é exagerada sem extensão indicada.",
+   "C": "Correta como tratamento clássico.",
+   "D": "Segmentectomia é opção em critérios específicos não informados.",
+   "E": "Bilobectomia não se justifica sem envolvimento do lobo médio/brônquios."
+  },
+  "perola": "Lobectomia + linfonodos; sublobar para pequenos periféricos bem selecionados, não universal.",
+  "evidencias": "• [18] CHEST. Management of Patients With Early-Stage Non-Small Cell Lung Cancer: Clinical Practice Guideline, 2025. https://journal.chestnet.org/article/S0012-3692%2825%2900737-8/fulltext"
+ },
+ {
+  "n": 28,
+  "enunciado": "Paciente masculino, 52 anos, apresenta tumor carcinoide atípico de 2,8 cm em brônquio intermediário direito com extensão para brônquio lobar inferior, evidenciado em broncoscopia rígida. Tomografia computadorizada mostra preservação do parênquima distal e ausência de metástases linfonodais. Na programação da broncoplastia com preservação pulmonar, selecione a afirmativa correta:",
+  "alternativas": {
+   "A": "A linfadenectomia sistemática das estações 4R, 7 e 11R deve ser realizada após a anastomose brônquica para minimizar a desvascularização da região a ser reconstruída.",
+   "B": "A margem proximal de ressecção deve ser confirmada por análise de congelação com mínimo de 0,5 cm, sendo a dissecção circunferencial limitada a 2 cm para preservação da vascularização brônquica.",
+   "C": "O uso de sutura contínua com PDS 4-0 na porção membranosa e pontos separados de polidioxanona 3-0 na cartilaginosa reduz o risco de deiscência pós-operatória.",
+   "D": "A liberação do brônquio intermediário através da secção do ligamento pulmonar inferior e dissecção hilar posterior permite redução da tensão anastomótica sem necessidade de liberação pericárdica.",
+   "E": "A anastomose deve ser iniciada pela parede posterior membranosa com pontos separados extramucosos de polipropileno 4-0, seguida pela parede cartilaginosa com tensão graduada nos nós."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia torácica e cardiovascular — Carcinoide atípico central: broncoplastia",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Carcinoide típico: <2 mitoses/2 mm² e ausência de necrose; atípico: 2–10 mitoses e/ou necrose focal. Atípico tem maior risco nodal e de metástases, portanto requer ressecção R0 e avaliação/sistematização linfonodal. Quando lesão central e parênquima distal útil, sleeve/broncoanastomose pode evitar pneumonectomia, se margens negativas e reconstrução viável. Margens devem ser avaliadas por congelação quando indicada. Princípios de anastomose: mínima dissecção circunferencial para não desvascularizar, alinhamento da porção membranosa/cartilaginosa, ausência de tensão, adequada aposição e teste de estanqueidade; liberação hilar/pericárdica conforme necessidade. Pontos separados ou contínuos e fios absorvíveis ou não variam por técnica e equipe.",
+  "analise": {
+   "A": "Não há regra de linfadenectomia exclusivamente após anastomose.",
+   "B": "Margem histológica negativa é mais relevante que 0,5 cm fixo e não há limite universal de dissecção de 2 cm.",
+   "C": "Combinação específica de fios não é comprovadamente superior.",
+   "D": "Liberação pode ajudar, mas às vezes é necessário pericárdio.",
+   "E": "Gabarito, sequência posterior membranosa e cartilaginosa descrita; é uma técnica possível, não única."
+  },
+  "perola": "Carcinoide atípico → R0 + linfonodos; broncoplastia se tecnicamente segura e oncologicamente adequada.",
+  "ressalva": "• Atenção: Pormenores de sutura de manual não foram comprovados como superiores; não publicar como recomendação universal.",
+  "evidencias": "• [19] A multidisciplinary approach to the work up and management of pulmonary carcinoid tumors and DIPNECH: narrative review. https://pmc.ncbi.nlm.nih.gov/articles/PMC9830261/"
+ },
+ {
+  "n": 29,
+  "enunciado": "A utilização de técnicas minimamente invasivas na cirurgia torácica tem se tornado cada vez mais comum, especialmente em procedimentos que envolvem a ressecção pulmonar. A técnica que permite a realização de ressecções pulmonares com menor trauma cirúrgico e recuperação mais rápida é:",
+  "alternativas": {
+   "A": "Toracotomia convencional.",
+   "B": "Videotoracoscopia (VATS).",
+   "C": "Cirurgia robótica assistida.",
+   "D": "Drenagem torácica convencional.",
+   "E": "Lobectomia aberta."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia torácica e cardiovascular — Videotoracoscopia (VATS)",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "VATS (video-assisted thoracoscopic surgery) permite ressecções pulmonares com câmera e portais evitando afastamento costal amplo. Em câncer de pulmão inicial, abordagem minimamente invasiva é recomendada quando técnica e oncologia permitem, com menor dor e tempo de recuperação comparado à toracotomia. RATS (robot-assisted thoracic surgery) também é minimamente invasiva, com visão tridimensional e instrumentos articulados, mas maior custo e necessidade de plataforma. Conversão aberta é decisão de segurança, por sangramento, aderências, anatomia ou margens. Em ambos os casos preservar princípios de ressecção anatômica R0 e estadiamento linfonodal.",
+  "analise": {
+   "A": "Toracotomia aberta causa maior trauma de parede.",
+   "B": "Correta segundo gabarito.",
+   "C": "Robótica também permite menor trauma e recuperação comparada à aberta; o enunciado não a exclui.",
+   "D": "Drenagem pleural não resseca pulmão.",
+   "E": "Lobectomia aberta é via convencional."
+  },
+  "perola": "VATS = vídeo; RATS = robô; ambas preservam princípio oncológico.",
+  "ressalva": "• Ambiguidade: B e C são técnicas minimamente invasivas. VATS é resposta clássica, mas o enunciado não diferencia VATS de RATS com clareza.",
+  "evidencias": "• [18] CHEST. Management of Patients With Early-Stage Non-Small Cell Lung Cancer: Clinical Practice Guideline, 2025. https://journal.chestnet.org/article/S0012-3692%2825%2900737-8/fulltext"
+ },
+ {
+  "n": 30,
+  "enunciado": "Na abordagem cirúrgica de uma fístula broncopleural persistente após lobectomia superior direita, a técnica avançada mais indicada para o fechamento da fístula e restauração da função pulmonar é:",
+  "alternativas": {
+   "A": "Fechamento da fístula com retalho pediculado de grande omento através de toracotomia, garantindo cobertura vascularizada e suporte estrutural.",
+   "B": "Ressecção segmentar do lobo afetado com anastomose bronquial primária e reforço com retalho muscular intercostal.",
+   "C": "Ressecção dos tecidos necrosados ao redor da fístula e colocação de dreno torácico permanente para evacuação contínua de secreções.",
+   "D": "Aplicação de cola de fibrina no orifício fistuloso seguido por pleurodese química para adesão das superfícies pleurais.",
+   "E": "Utilização de prótese expansível para vedar a fístula e promover a regeneração do tecido bronquial ao longo do tempo."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia torácica e cardiovascular — Fístula broncopleural pós-lobectomia",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Comunicação anormal entre árvore brônquica e espaço pleural após ressecção, associada a deiscência de coto, isquemia, infecção, radiação, diabetes e desnutrição. Suspeitar de fuga aérea importante/persistente, empiema, dispneia, febre, pneumotórax e, após pneumonectomia, queda inesperada do nível hidroaéreo. TC e broncoscopia localizam coto e dimensionam defeito; drenagem pleural, antimicrobianos se infectada, suporte nutricional e prevenção de inundação do pulmão contralateral são fundamentais. Em paciente operável com fístula extensa/persistente, fechamento/revisão do coto com tecido bem vascularizado (omento, intercostal, grande dorsal, serrátil) protege a sutura e ajuda no controle de cavidade. Métodos endoscópicos (selantes, válvulas, stents) são opções seletivas, sobretudo pequenas fístulas ou alto risco.",
+  "analise": {
+   "A": "Correta, omento pediculado é excelente opção de tecido vascularizado.",
+   "B": "Ressecção segmentar não fecha obrigatoriamente coto lobar.",
+   "C": "Dreno isolado não é tratamento definitivo quando operável.",
+   "D": "Cola/pleurodese têm indicações limitadas.",
+   "E": "Stent não garante regeneração nem é escolha universal."
+  },
+  "perola": "Fístula broncopleural = controle de foco + fechamento de comunicação + reforço vascularizado conforme indicação.",
+  "evidencias": "• [20] Bronchopleural Fistula. StatPearls, NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK534765/"
+ },
+ {
+  "n": 31,
+  "enunciado": "Paciente masculino, 32 anos, vítima de acidente automobilístico com trauma torácico fechado, apresenta drenagem pleural persistente de líquido leitoso pelo dreno de tórax à direita, com débito superior a 1000 ml/dia após 72 horas de observação. A análise do líquido pleural confirma a presença de quilotórax. Considerando a necessidade de tratamento cirúrgico para este caso, qual a conduta mais adequada no intraoperatório para a identificação precisa do ducto torácico e sua ligadura?",
+  "alternativas": {
+   "A": "Toracotomia póstero-lateral direita com realização de pleurodese química com talco.",
+   "B": "Videotoracoscopia direita com clipagem profilática do ducto torácico na sua porção supradiafragmática.",
+   "C": "Mediastinoscopia para ligadura do ducto torácico na sua porção cervical.",
+   "D": "Toracotomia antero-lateral direita com ligadura dos vasos mamários internos.",
+   "E": "Videotoracoscopia direita com injeção de azul de metileno via cateter nasoentérico para visualização e ligadura do ducto torácico."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia torácica e cardiovascular — Quilotórax traumático: identificação do ducto torácico",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "O quilotórax é acúmulo pleural de linfa rica em quilomícrons. Líquido leitoso não é obrigatório; triglicerídeos >110 mg/dL sustentam diagnóstico, e quilomícrons confirmam em dúvida; pseudoquilotórax é rico em colesterol. Ducto torácico ascende à direita entre aorta e ázigos, cruza à esquerda em torno de T5–T6 e termina no ângulo venoso esquerdo, com variações. Débito >1 L/dia persistente, falha conservadora ou deterioração nutricional/metabólica favorecem intervenção (embolização linfática ou ligadura cirúrgica). VATS direita para ligadura supradiafragmática é abordagem frequente. Ingestão/infusão enteral de creme ou alimento gorduroso pré-operatório pode tornar quilo mais visível; linfangiografia e técnicas de fluorescência selecionadas também auxiliam.",
+  "analise": {
+   "A": "Talco não identifica/fecha diretamente o ducto.",
+   "B": "Ligadura supradiafragmática é plausível, mas “profilática” não descreve identificação do ponto de fuga.",
+   "C": "Ligadura cervical não é abordagem padrão nesse trauma torácico.",
+   "D": "Vasos mamários internos não são ducto.",
+   "E": "Gabarito, VATS direita e estratégia de visualização; azul de metileno via nasoentérica não é método rotineiro validado para identificar ducto."
+  },
+  "perola": "Quilomícrons confirmam; alto débito persistente → considerar ligadura/embolização; abordagem direita supradiafragmática clássica.",
+  "ressalva": "• Detalhe técnico não confirmado: Fonte cirúrgica consultada usa substrato gorduroso enteral; não considera necessária injeção de corante. Não ensinar azul de metileno enteral como padrão.",
+  "evidencias": "• [21] Iowa Head and Neck Protocols. Thoracic Duct Ligation: Operative Techniques. https://iowaprotocols.medicine.uiowa.edu/protocols/thoracic-duct-ligation-operative-techniques"
+ },
+ {
+  "n": 32,
+  "enunciado": "Na cirurgia de revascularização miocárdica, a escolha da técnica e do enxerto é crucial para o sucesso do procedimento. Analise as alternativas abaixo, considerando uma técnica específica utilizada nesse contexto:",
+  "alternativas": {
+   "A": "O uso de enxertos venosos, como a veia safena, é desaconselhado na revascularização miocárdica moderna, pois apresenta uma taxa de patência superior aos enxertos arteriais, especialmente em pacientes com doença arterial coronariana extensa.",
+   "B": "A técnica de cirurgia minimamente invasiva para revascularização miocárdica geralmente não utiliza a artéria mamária interna, pois a abordagem é limitada em termos de acesso e visualização das estruturas torácicas.",
+   "C": "O uso de enxertos de artérias radiais tem demonstrado eficácia semelhante à artéria mamária interna, porém sua utilização é limitada devido ao risco de complicações pós-operatórias, como trombose e espasmo arterial.",
+   "D": "A técnica de enxerto arterial com a artéria mamária interna é considerada a padrão-ouro na revascularização miocárdica, devido à sua maior patência a longo prazo e menor incidência de infarto do miocárdio em comparação aos enxertos venosos.",
+   "E": "A revascularização miocárdica com o uso de técnicas de circulação extracorpórea não é recomendada em pacientes idosos, pois aumenta significativamente o risco de complicações neurológicas e cardíacas nesse grupo etário."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia torácica e cardiovascular — Revascularização miocárdica: escolha do enxerto",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Artéria torácica interna esquerda (mamária) para descendente anterior é enxerto de referência por durabilidade e melhores desfechos de longo prazo em comparação à safena. Enxerto de radial é opção arterial preferida à safena para segundo alvo adequado, especialmente com estenose importante para evitar fluxo competitivo; espasmo pode ser prevenido/manejado. Safena continua útil pela disponibilidade e comprimento, apesar de falha por trombose precoce, hiperplasia intimal e aterosclerose tardia. Esternotomia convencional e técnicas minimamente invasivas podem utilizar mamária. Uso de circulação extracorpórea versus off-pump depende de anatomia, experiência, comorbidades e avaliação individual, não idade isolada.",
+  "analise": {
+   "A": "Safena permanece utilizada e patência geralmente é inferior à arterial.",
+   "B": "Mamária é largamente usada em técnicas minimamente invasivas.",
+   "C": "Radial é boa opção, mas comparação universal com mamária sem qualificação é imprecisa.",
+   "D": "Correta, padrão de referência mamária-DA.",
+   "E": "CEC não é contraindicada simplesmente por idade."
+  },
+  "perola": "Mamária interna esquerda → DA; radial para alvos selecionados; safena tem maior falência tardia."
+ },
+ {
+  "n": 33,
+  "enunciado": "É o tipo de tumor pleural que é frequentemente associado à exposição ao amianto e apresenta células fusiformes e padrão de crescimento sarcomatoide:",
+  "alternativas": {
+   "A": "Carcinoma de pequenas células.",
+   "B": "Mesotelioma pleural.",
+   "C": "Adenocarcinoma.",
+   "D": "Tumor neuroendócrino.",
+   "E": "Linfoma não-Hodgkin."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia torácica e cardiovascular — Mesotelioma pleural sarcomatoide",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Mesotelioma maligno surge do mesotélio, principalmente pleura, com forte associação a fibras de amianto e latência frequentemente de décadas. Apresenta dor torácica, dispneia, derrame recorrente e espessamento pleural nodular/difuso que pode envolver pulmão. Subtipos: epitelioide (mais comum, prognóstico geralmente melhor), sarcomatoide (fusiforme, agressivo) e bifásico. Confirmar por biópsia pleural adequada; imunohistoquímica combina marcadores mesoteliais (calretinina, WT1, D2-40, CK5/6, variáveis no sarcomatoide) e negativos de carcinoma; perda de BAP1/MTAP ou deleção CDKN2A auxiliam malignidade em contexto apropriado. Tratamento moderno é multidisciplinar, incluindo imunoterapia ou quimioterapia conforme cenário; cirurgia altamente selecionada, benefício não universal.",
+  "analise": {
+   "A": "Carcinoma de pequenas células é neoplasia neuroendócrina pulmonar, não fusiforme pleural clássica.",
+   "B": "Correta.",
+   "C": "Adenocarcinoma metastático é diferencial, mas associação descrita favorece mesotelioma.",
+   "D": "Neuroendócrino não caracteriza amianto.",
+   "E": "Linfoma pleural é menos provável."
+  },
+  "perola": "Amianto + espessamento pleural + células fusiformes = mesotelioma sarcomatoide."
+ },
+ {
+  "n": 34,
+  "enunciado": "Durante o tratamento endovascular de aneurisma abdominal, a técnica de \"chimney\" é utilizada para:",
+  "alternativas": {
+   "A": "Tratar lesões da aorta infrarrenal com envolvimento da artéria renal esquerda.",
+   "B": "Realizar angioplastia da artéria ilíaca comum.",
+   "C": "Implantar stent na artéria femoral.",
+   "D": "Tratar aneurismas saculares da aorta torácica descendente.",
+   "E": "Realizar embolização da artéria mesentérica inferior."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia vascular — EVAR complexo: técnica chimney",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "A endoprótese de aorta abdominal precisa de zonas de selamento proximal e distal suficientes. Aneurisma justarrenal/pararrenal pode ter colo curto ou ausente, exigindo preservar óstios renais/viscerais durante extensão da zona de selamento. Chimney (enxerto paralelo ou chaminé) utiliza stent coberto em ramo que corre paralelo à endoprótese aórtica para manter perfusão. Alternativas incluem reparo aberto, endopróteses fenestradas/ramificadas, conforme anatomia, urgência e experiência. Gutter entre dispositivos pode causar endoleak tipo Ia; também há risco de oclusão renal e reintervenção. ESVS recomenda restringir técnicas paralelas em geral a emergência/resgate, idealmente poucas chaminés.",
+  "analise": {
+   "A": "Correta pelo objetivo de preservar artéria renal em reparo de aorta com envolvimento do ramo.",
+   "B": "Angioplastia ilíaca não define chimney.",
+   "C": "Stent femoral não.",
+   "D": "Pode haver técnicas paralelas torácicas, mas não é o cenário perguntado.",
+   "E": "Embolização da mesentérica inferior não é finalidade."
+  },
+  "perola": "Chimney = enxerto paralelo para preservar ramo visceral/renal quando selamento aórtico cobre seu óstio.",
+  "evidencias": "• [22] ESVS 2024 Clinical Practice Guidelines on the Management of Abdominal Aorto-Iliac Artery Aneurysms. https://iris.unito.it/retrieve/6f776ee6-73cf-4149-bb9a-ea9fb6303188/ESVS%20Guidelines%20AAA%202024.pdf"
+ },
+ {
+  "n": 35,
+  "enunciado": "Na avaliação de fluxo em pacientes com doença arterial periférica (DAP), qual das seguintes técnicas e instrumentais específicos é utilizada para medir o índice tornozelo-braquial (ITB) com precisão e avaliação não invasiva da gravidade da doença?",
+  "alternativas": {
+   "A": "Ultrassonografia Doppler colorida, que utiliza ondas sonoras de alta frequência para avaliar a velocidade do fluxo sanguíneo e identificar estenoses ou oclusões arteriais.",
+   "B": "Angiografia por ressonância magnética, que emprega campos magnéticos e ondas de rádio para criar imagens detalhadas das artérias sem exposição à radiação ionizante.",
+   "C": "Tomografia computadorizada angiografia, que combina raios-X e tecnologia computacional para visualizar e quantificar o fluxo sanguíneo nas artérias periféricas.",
+   "D": "Teste de caminhada de seis minutos, que avalia a capacidade funcional e a claudicação intermitente, mas não quantifica diretamente o fluxo sanguíneo arterial.",
+   "E": "Teste de caminhada de seis minutos, que avalia a capacidade funcional e a claudicação intermitente, mas não quantifica diretamente o fluxo sanguíneo arterial."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia vascular — Doença arterial periférica: mensuração do ITB",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "ITB é razão entre pressão sistólica do tornozelo e pressão braquial. Medir em repouso supino com manguitos e Doppler de onda contínua: obter ambas as pressões braquiais; em cada perna, usar maior sistólica entre tibial posterior e dorsal do pé dividida pela maior braquial. Valores: ≤0,90 anormal; 0,91–0,99 limítrofe; 1,00–1,40 normal; >1,40 artérias não compressíveis, considerar índice hálux-braquial (≤0,70 anormal). Se claudicação com ITB normal/limítrofe, considerar ITB pós-exercício. Duplex colorido mapeia anatomia/velocidade para localizar lesões; não é substituto conceitual da aferição pressórica.",
+  "analise": {
+   "A": "Gabarito; Doppler é instrumental relevante, embora o método descrito seja duplex colorido/velocimetria, não cálculo do ITB propriamente.",
+   "B": "Angio-RM avalia anatomia, não mede ITB.",
+   "C": "Angio-TC também não.",
+   "D": "Caminhada mede função.",
+   "E": "Duplicata de D no original."
+  },
+  "perola": "Maior sistólica do tornozelo ÷ maior sistólica braquial, em cada membro.",
+  "ressalva": "• Precisão técnica: Não memorizar que velocidade do duplex, isoladamente, é ITB. ITB = pressão sistólica com manguito e Doppler.",
+  "evidencias": "• [23] ACC/AHA et al. 2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease. https://doi.org/10.1016/j.jacc.2024.02.013"
+ },
+ {
+  "n": 36,
+  "enunciado": "O índice tornozelo-braquial (ITB) é utilizado para avaliar a presença de insuficiência arterial nos membros inferiores. Um valor de ITB inferior a 0,90 sugere:",
+  "alternativas": {
+   "A": "Presença de doença arterial periférica leve.",
+   "B": "Insuficiência arterial moderada a grave.",
+   "C": "Normalidade na perfusão arterial.",
+   "D": "Presença de trombose venosa profunda.",
+   "E": "Necessidade de cirurgia de revascularização imediata."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia vascular — ITB inferior a 0,90: interpretação",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "ITB ≤0,90 é anormal e sustenta DAP em contexto compatível; não define automaticamente gravidade moderada/grave. Valores em torno de 0,70–0,90 são frequentemente associados a doença leve; 0,40–0,69 a moderada e <0,40 a grave, mas categorias variam e não substituem quadro clínico. Isquemia crônica ameaçadora do membro envolve dor isquêmica em repouso, ferida que não cicatriza ou gangrena associada a DAP objetivamente comprovada. Diabetes e doença renal podem produzir calcificação e ITB falsamente elevado; índice hálux-braquial e testes de perfusão tecidual ajudam. Indicação de revascularizar depende de sintomas, ameaça ao membro e anatomia, não ITB isolado.",
+  "analise": {
+   "A": "Pode ser verdadeira para alguns valores <0,90, mas não todos.",
+   "B": "Gabarito, porém também não é válida para qualquer valor <0,90.",
+   "C": "Limiar anormal.",
+   "D": "Não diagnostica TVP.",
+   "E": "Não é indicação universal de cirurgia."
+  },
+  "perola": "ITB ≤0,90 = DAP; não é sinônimo de isquemia moderada/grave.",
+  "ressalva": "• Questão conceitualmente falha: Resposta cientificamente precisa seria “sugere DAP”, ausente nas opções. Grau não pode ser inferido sem valor específico. Manter B apenas como chave histórica.",
+  "evidencias": "• [23] ACC/AHA et al. 2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease. https://doi.org/10.1016/j.jacc.2024.02.013"
+ },
+ {
+  "n": 37,
+  "enunciado": "Paciente feminina, 58 anos, portadora de doença venosa crônica avançada, apresenta úlcera ativa em região maleolar medial direita há 8 meses, com bordas irregulares e tecido de granulação, associada a eczema, lipodermatoesclerose e corona flebectática. Duplex scan venoso evidencia refluxo em veia safena magna com incompetência de veia perfurante maleolar medial calibrosa (4,2 mm). Na avaliação pela classificação CEAP avançada e definição terapêutica, selecione a afirmativa correta:",
+  "alternativas": {
+   "A": "A presença de corona flebectática associada à lipodermatoesclerose classifica como C5, Es, Ad, Po, indicando tratamento endovascular da safena magna com oclusão química da perfurante.",
+   "B": "A classificação C6, Es, As, Pr3 indica abordagem da perfurante incompetente por técnica de Linton modificada como primeiro tempo cirúrgico, seguida de safenectomia magna após cicatrização.",
+   "C": "O diagnóstico C6, Es, As, Pr3, 4 determina tratamento por termoablação endovenosa da safena magna com crossectomia, associado à ligadura subfascial da perfurante no mesmo tempo cirúrgico.",
+   "D": "O padrão anatômico As, Pr3 com úlcera ativa requer embolização com espuma da perfurante sob guia ultrassonográfico antes do tratamento da safena magna para redução do refluxo local.",
+   "E": "A classificação C6, Es, As, Pr3 associada a perfurante > 4 mm indica tratamento cirúrgico com ligadura epifascial da perfurante por miniflebo, precedendo a termoablação da safena magna."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia vascular — Úlcera venosa: CEAP e perfurante incompetente",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Úlcera ativa = C6; C5 cicatrizada, C4a eczema/pigmentação, C4b lipodermatoesclerose/atrofia branca, C4c corona phlebectatica. E etiologia (primária Ep, secundária Es quando causa identificada, congênita Ec); A anatomia (As superficial, Ad profunda, Ap perfurante); P fisiopatologia (Pr refluxo, Po obstrução, Pr,o ambos). Safena magna e perfurante incompetente devem ser descritas As,p e Pr; não presumir Es sem etiologia. Perfurante patológica próxima à úlcera frequentemente tem diâmetro >3,5 mm e refluxo externo >0,5 s. Avaliar componente arterial antes de compressão, cuidar de ferida, iniciar compressão quando segura e tratar refluxo superficial precocemente; abordagem concomitante da perfurante pode ser considerada em selecionados, mas sequência e técnica dependem de anatomia. Linton é ligadura subfascial aberta histórica, com maior morbidade de ferida.",
+  "analise": {
+   "A": "C5 errado, úlcera ativa é C6; Ad/Po não demonstrados.",
+   "B": "Letra da banca; C6 correto, mas Es e As isolado são incompletos e Linton primeiro não é padrão atual.",
+   "C": "Crossectomia e ligadura subfascial não são obrigatórias.",
+   "D": "Tratamento prévio da perfurante não é regra.",
+   "E": "Diâmetro sozinho não impõe ligadura prévia."
+  },
+  "perola": "C6 = úlcera ativa; C5 = cicatrizada; As,p + Pr se refluxo superficial e perfurante.",
+  "ressalva": "• Divergência forte: Nenhuma alternativa expressa integralmente a classificação e estratégia atual. Ablação precoce do refluxo superficial associada à compressão tem melhor respaldo; considerar perfurante conforme quadro. Não utilizar B como recomendação clínica.",
+  "evidencias": "• [24] De Maeseneer MG et al. ESVS 2022 Clinical Practice Guidelines on Chronic Venous Disease of the Lower Limbs. https://doi.org/10.1016/j.ejvs.2021.12.024"
+ },
+ {
+  "n": 38,
+  "enunciado": "Paciente masculino, 62 anos, com diagnóstico recente de adenocarcinoma de pulmão, apresenta quadro de edema e dor em membro inferior direito. A ultrassonografia com Doppler confirma a presença de trombose venosa profunda (TVP) femoropoplítea. Considerando o risco aumentado de tromboembolismo venoso em pacientes oncológicos, qual a conduta mais adequada em relação à anticoagulação?",
+  "alternativas": {
+   "A": "Heparina não fracionada endovenosa em dose plena por 5 dias, seguida de warfarina oral por 3 meses, com alvo de INR entre 2,0 e 3,0.",
+   "B": "Rivaroxabana oral em dose terapêutica por 3 meses, seguida de dose profilática por tempo indeterminado.",
+   "C": "Apixabana oral em dose terapêutica por 6 meses, seguida de avaliação para suspensão ou manutenção do tratamento.",
+   "D": "Enoxaparina subcutânea em dose terapêutica por 12 meses, com posterior reavaliação do risco trombótico.",
+   "E": "Filtro de veia cava inferior, associado à aspirina em dose antiagregante plaquetária por tempo indeterminado."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia vascular — TVP associada ao câncer: anticoagulação",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Adenocarcinoma ativo aumenta risco trombótico por hipercoagulabilidade, terapia, cateteres e imobilidade (tríade de Virchow). TVP proximal femoropoplítea requer anticoagulação terapêutica, na ausência de contraindicação. Heparina de baixo peso molecular (HBPM) e anticoagulantes orais diretos (apixabana, rivaroxabana, edoxabana) são opções baseadas em evidência; escolher por risco de sangramento GI/GU, função renal, interação com antineoplásicos, absorção, preferência e custo. Tratar por pelo menos 3–6 meses (muitas diretrizes para câncer recomendam ≥6 meses), reavaliando periodicamente e em geral mantendo enquanto câncer ativo/tratamento e benefício superar risco. Filtro de cava reserva-se a casos selecionados, sobretudo contraindicação absoluta temporária à anticoagulação.",
+  "analise": {
+   "A": "Varfarina é menos preferida e três meses podem ser insuficientes.",
+   "B": "Redução automática para dose profilática aos três meses não é padrão para câncer ativo.",
+   "C": "Apixabana terapêutica seis meses + reavaliação é opção contemporânea válida, particularmente câncer de pulmão sem contraindicação.",
+   "D": "Gabarito; HBPM terapêutica é válida, mas 12 meses fixos sem reavaliação precoce não é exigência universal.",
+   "E": "Filtro/aspirina não substituem anticoagulação."
+  },
+  "perola": "TVP oncológica: DOAC ou HBPM conforme perfil; manter enquanto risco ativo, com reavaliação.",
+  "ressalva": "• Alternativa C plausível: A escolha D reflete estratégia com HBPM, mas C também tem respaldo; revisar o item antes de publicação.",
+  "evidencias": "• [25] ASH 2021 guidelines for management of venous thromboembolism: prevention and treatment in patients with cancer. https://ashpublications.org/bloodadvances/article/5/4/927/475194/American-Society-of-Hematology-2021-guidelines-for"
+ },
+ {
+  "n": 39,
+  "enunciado": "Na abordagem cirúrgica minimamente invasiva para tratamento de varizes por meio de escleroterapia com espuma densa, o método consiste em:",
+  "alternativas": {
+   "A": "Injeção de espuma esclerosante com compressão elástica contínua apenas em telangiectasias.",
+   "B": "Injeção de solução hipertônica diretamente em microvarizes sem auxílio de ultrassonografia.",
+   "C": "Aplicação de laser transdérmico associado à espuma esclerosante em veias superficiais.",
+   "D": "Uso de glicose hipertônica associada a solução anestésica em veias safenas dilatadas.",
+   "E": "Injeção de espuma esclerosante sob controle ultrassonográfico para veias calibrosas."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia vascular — Escleroterapia ecoguiada com espuma",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Esclerosante (p. ex., polidocanol ou tetradecil sulfato de sódio conforme contexto) em espuma desloca sangue, aumenta contato com endotélio e produz lesão controlada, trombose e fibrose/oclusão venosa. EcoDoppler orienta punção, distribuição e proteção de conexões com sistema profundo no tratamento de tributárias calibrosas, safenas e perfurantes selecionadas. A técnica não térmica é alternativa à termoablação e cirurgia, mas em grandes troncos pode apresentar recanalização mais frequente; escolha depende de anatomia, diâmetro, sintomas e preferência. Riscos incluem tromboflebite, pigmentação, recanalização, trombose e sintomas neurológicos/visuais raros; contraindicações e volume/concentração são definidos por protocolo.",
+  "analise": {
+   "A": "Espuma não se restringe a telangiectasias.",
+   "B": "Solução hipertônica sem US não define técnica de espuma densa.",
+   "C": "Laser pode tratar outros vasos, não componente obrigatório.",
+   "D": "Glicose anestésica não é técnica usual para safena.",
+   "E": "Correta."
+  },
+  "perola": "Espuma ecoguiada = esclerosante em espuma aplicado sob ultrassom a veias selecionadas.",
+  "evidencias": "• [24] De Maeseneer MG et al. ESVS 2022 Clinical Practice Guidelines on Chronic Venous Disease of the Lower Limbs. https://doi.org/10.1016/j.ejvs.2021.12.024"
+ },
+ {
+  "n": 40,
+  "enunciado": "Durante a avaliação clínica de um paciente com doença arterial obstrutiva periférica, o principal sinal e sintoma característico de claudicação é:",
+  "alternativas": {
+   "A": "Dor em repouso no membro acometido.",
+   "B": "Parestesia e formigamento na região distal.",
+   "C": "Surgimento de dor muscular durante a deambulação",
+   "D": "Diminuição da temperatura cutânea no membro afetado.",
+   "E": "Ausência de pulsos periféricos palpáveis no membro comprometido."
+  },
+  "gabarito": "C",
+  "tema": "Cirurgia vascular — DAP: claudicação intermitente",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Claudicação vascular é dor, cãibra ou fadiga muscular reprodutível após esforço/deambulação, por oferta de oxigênio insuficiente à demanda, aliviada com alguns minutos de repouso. Localização sugere nível: glútea/coxa em aortoilíaca (síndrome de Leriche: claudicação glútea, pulsos femorais reduzidos, disfunção erétil), panturrilha em femoropoplítea. Diferenciar claudicação neurogênica (dependente de postura, melhora ao flexionar coluna), venosa (sensação de tensão, melhora com elevação) e musculoesquelética. ITB confirma DAP. Tratamento inclui cessar tabagismo, exercício estruturado, estatina e terapia antitrombótica conforme indicação; revascularização para sintomas limitantes apesar de medidas ou ameaça ao membro.",
+  "analise": {
+   "A": "Dor de repouso sugere isquemia mais avançada.",
+   "B": "Parestesia é inespecífica.",
+   "C": "Correta; dor muscular com deambulação.",
+   "D": "Pele fria pode ocorrer, mas não define claudicação.",
+   "E": "Pulsos reduzidos são sinal de DAP, não sintoma característico."
+  },
+  "perola": "Dor ao esforço, melhora ao parar = claudicação. Dor em repouso/lesão trófica = avaliar ameaça ao membro.",
+  "evidencias": "• [23] ACC/AHA et al. 2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease. https://doi.org/10.1016/j.jacc.2024.02.013"
+ },
+ {
+  "n": 41,
+  "enunciado": "Um paciente de 32 anos apresenta dor lombar à esquerda, principalmente após ingestão de líquidos em grandes volumes, acompanhada de episódios ocasionais de hematúria macroscópica. Exames de imagem, incluindo ultrassonografia e tomografia computadorizada com contraste, revelam hidronefrose no lado esquerdo, sem falha de enchimento ou cálculo e ureter normal sem dilatação. O exame de função renal sérica é normal. Qual a abordagem inicial mais adequada para confirmar o diagnóstico e avaliar a indicação terapêutica neste caso?",
+  "alternativas": {
+   "A": "Ultrassonografia com Doppler para avaliar a presença de compressão vascular na junção uretero-piélica.",
+   "B": "Cintilografia renal com diurético para avaliar a função renal diferencial e a presença de obstrução na junção uretero-piélica",
+   "C": "Ressonância magnética da pelve renal para excluir outras causas de obstrução e avaliar a presença de fibrose ureteral.",
+   "D": "Cistoscopia com biópsia ureteral para confirmar a presença de tecido fibroso ou tumores obstrutivos.",
+   "E": "Angiotomografia computadorizada para avaliação detalhada da anatomia vascular renal e possíveis variações anatômicas."
+  },
+  "gabarito": "B",
+  "tema": "Urologia — Estenose de junção ureteropiélica: renograma diurético",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Hidronefrose com ureter não dilatado sugere obstrução na junção ureteropiélica (JUP/UPJ). Dor no flanco após grande ingesta hídrica (crise de Dietl) resulta de aumento de produção urinária contra drenagem limitada. Etiologias incluem segmento intrínseco aperistáltico/estenótico e vaso polar inferior cruzando a junção. Creatinina normal não exclui perda funcional unilateral, pois o rim contralateral compensa. Renograma dinâmico com diurético (preferencialmente MAG3) avalia função diferencial e eliminação do radiofármaco após furosemida, distinguindo dilatação não obstrutiva de obstrução funcional; interpretar curva, imagens, esvaziamento, hidratação e função, não apenas T½. Pieloplastia desmembrada de Anderson-Hynes é opção clássica para obstrução sintomática, função deteriorando, infecções ou cálculos associados.",
+  "analise": {
+   "A": "Doppler pode identificar vaso cruzado, mas não quantifica obstrução funcional.",
+   "B": "Correta.",
+   "C": "RM detalha anatomia, não prioritária após TC.",
+   "D": "Endoscopia/biópsia não é indicada sem suspeita tumoral.",
+   "E": "Angio-TC pode mapear vasos, mas não substitui renograma."
+  },
+  "perola": "Dilatação sem ureterectasia + dor pós-diurese = JUP; renograma diurético avalia obstrução e função diferencial.",
+  "evidencias": "• [26] SNMMI/EANM Practice Guideline for Diuretic Renal Scintigraphy in Adults With Suspected Upper Urinary Tract Obstruction. https://pmc.ncbi.nlm.nih.gov/articles/PMC6020824/"
+ },
+ {
+  "n": 42,
+  "enunciado": "Um paciente de 45 anos apresenta quadro de febre persistente, perda de peso, dor lombar esquerda e episódios recorrentes de infecção urinária com presença de piúria. A tomografia computadorizada revela aumento do volume renal esquerdo, com áreas hipodensas em forma de “anel” e múltiplas calcificações internas. Qual das alternativas a seguir é a hipótese diagnóstica mais provável e o achado característico da condição descrita?",
+  "alternativas": {
+   "A": "Pielonefrite xantogranulomatosa, caracterizada por destruição do parênquima renal e presença de infiltrado inflamatório crônico.",
+   "B": "Pielonefrite crônica, caracterizada por fibrose renal difusa e caliectasia moderada",
+   "C": "Nefrolitíase complicada com abscesso perirrenal, caracterizada por cálculo impactado e destruição do parênquima renal",
+   "D": "Carcinoma de células renais, associado a lesões císticas com captação de contraste heterogênea.",
+   "E": "Hidronefrose secundária a estenose ureteral, com dilatação piélica acentuada e espessamento da parede ureteral."
+  },
+  "gabarito": "A",
+  "tema": "Urologia — Pielonefrite xantogranulomatosa",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Inflamação renal crônica destrutiva relacionada em geral a obstrução urinária, infecção recorrente e cálculo coraliforme, com substituição do parênquima por macrófagos espumosos ricos em lipídios (xantoma), inflamação e fibrose. Pode apresentar febre, dor lombar, perda ponderal, anemia, piúria e massa renal. Proteus mirabilis e E. coli são agentes frequentes, porém culturas podem ser negativas. TC: rim aumentado, arquitetura destruída, múltiplas áreas hipodensas arredondadas com bordas realçadas (sinal da pata de urso), cálculos, extensão perirrenal/retroperitoneal. Diferenciar de abscesso, carcinoma renal e tuberculose. Forma difusa em rim não funcionante frequentemente requer nefrectomia após controle de infecção; formas focais podem permitir tratamento poupador em selecionados.",
+  "analise": {
+   "A": "Correta.",
+   "B": "Pielonefrite crônica simples tende a rim retraído, cicatrizes e deformidade calicial.",
+   "C": "Cálculo/abscesso não explica tão bem o padrão destrutivo difuso típico.",
+   "D": "Neoplasia é diferencial, mas ITU recorrente e calcificações favorecem XGP.",
+   "E": "Hidronefrose isolada não causa padrão inflamatório característico."
+  },
+  "perola": "Rim aumentado + cálculo coraliforme + sinal da pata de urso = pielonefrite xantogranulomatosa.",
+  "evidencias": "• [27] Xanthogranulomatous Pyelonephritis: A Narrative Review with Current Perspectives on Diagnostic Imaging and Management. https://pmc.ncbi.nlm.nih.gov/articles/PMC8434833/"
+ },
+ {
+  "n": 43,
+  "enunciado": "Em relação a Litotripsia extracorpórea (LECO), das situações abaixo listadas, apenas uma não configura contraindicação a sua realização",
+  "alternativas": {
+   "A": "Gestantes.",
+   "B": "Crianças menores de 10 anos.",
+   "C": "Obesidade mórbida.",
+   "D": "Uso de anticoagulantes.",
+   "E": "Presença de aneurisma de aorta abdominal."
+  },
+  "gabarito": "B",
+  "tema": "Urologia — Litotripsia extracorpórea: contraindicações",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "LECO/SWL fragmenta cálculos por ondas de choque focalizadas. Indicação depende de tamanho, localização (polo inferior menos favorável), densidade (HU), composição, distância pele-cálculo e anatomia de drenagem. Contraindicações incluem gestação, coagulopatia não corrigida/anticoagulação sem manejo seguro, infecção urinária não tratada, obstrução anatômica distal, aneurisma arterial na proximidade do caminho das ondas e obesidade/deformidade severa que impeça focalização. Crianças podem receber LECO em centros experientes, conforme cálculo/anatomia, com anestesia e proteção apropriadas. Cálculos de cistina, brushita e oxalato de cálcio monohidratado tendem a ser mais resistentes.",
+  "analise": {
+   "A": "Gestação contraindica.",
+   "B": "Correta por ser a exceção; idade inferior a dez anos isoladamente não contraindica.",
+   "C": "Obesidade mórbida pode inviabilizar focalização, não contraindicação absoluta em toda situação.",
+   "D": "Risco hemorrágico, deve-se manejar anticoagulante ou escolher alternativa.",
+   "E": "Aneurisma próximo ao trajeto das ondas contraindica/eleva risco, não qualquer aneurisma distante."
+  },
+  "perola": "LECO possível em pediatria; gestação, coagulopatia não corrigida, infecção ativa, obstrução distal e impossibilidade de focalização são impeditivos.",
+  "evidencias": "• [28] EAU Guidelines on Urolithiasis. https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
+ },
+ {
+  "n": 44,
+  "enunciado": "Paciente de 50 anos procura o Urologista com queixa de curvatura peniana importante há 02 anos. Refere que no início sentia dor, mas há 06 meses cessou e já não percebe progressão da deformidade, entretanto, não tem relações sexuais pois a curvatura impede a penetração. Traz um exame de Ultrassom Doppler Peniano com Fármaco Indução realizado há 1 mês sem demonstrar alteração do fluxo arterial e venoso. No laudo, havia uma informação adicional em relação a curvatura durante a ereção induzida: 75 graus dorsal uniplanar. Em relação ao tratamento desse paciente, pode-se afirmar:",
+  "alternativas": {
+   "A": "Ainda é cedo para propor tratamento cirúrgico e o ideal é prescrever Vitamina E por 90 dias.",
+   "B": "Após a interpretação do exame trazido pelo paciente, a melhor conduta é o implante de prótese peniana",
+   "C": "Pelo grau de curvatura e fase da doença, a melhor conduta é a correção cirúrgica sem utilização de enxerto.",
+   "D": "Pela fase da doença, a melhor conduta é o tratamento clínico com a utilização de Fentolamina e Colchina por 6 meses.",
+   "E": "Pelo grau de curvatura e fase da doença, a melhor conduta é a correção cirúrgica com utilização de enxerto (são possibilidades: enxertos autólogos, enxertos alógenos, enxertos sintéticos e xenoenxertos)."
+  },
+  "gabarito": "E",
+  "tema": "Urologia — Doença de Peyronie: correção cirúrgica com enxerto",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Fibrose da túnica albugínea desencadeia placa, curvatura adquirida, encurtamento e deformidade, podendo causar disfunção erétil. Fase ativa: dor e progressão; estável: deformidade sem mudança por meses (tipicamente ≥3–6), geralmente após 9–12 meses do início. Cirurgia indicada se estável e interfere na penetração. Com boa rigidez e curvatura menos intensa/sem deformidade complexa, plicatura/encurtamento tunical (Nesbit e variantes); curvatura severa (frequentemente >60°), deformidade ampulheta ou encurtamento importante, com ereção preservada, pode favorecer incisão parcial da placa e enxerto para alongar lado côncavo, com risco de disfunção erétil. Prótese peniana é indicada quando disfunção erétil refratária coexiste, podendo associar correção.",
+  "analise": {
+   "A": "Fase estável há seis meses, vitamina E não corrigirá deformidade severa.",
+   "B": "Não há disfunção vascular/erétil refratária documentada.",
+   "C": "Plicatura possível em selecionados, porém 75° favorece enxerto para minimizar encurtamento.",
+   "D": "Farmacoterapia citada não é padrão eficaz para deformidade estável.",
+   "E": "Correta; cirurgia com enxerto é opção adequada. Materiais variam; sintéticos não são preferidos de rotina por risco de fibrose/infecção."
+  },
+  "perola": "Peyronie estável + boa ereção: plicatura para menos severa, enxerto para severa/complexa; prótese se disfunção erétil refratária.",
+  "evidencias": "• [29] EAU Guidelines on Sexual and Reproductive Health: Penile Curvature. https://uroweb.org/guidelines/sexual-and-reproductive-health-2022/chapter/penile-curvature"
+ },
+ {
+  "n": 45,
+  "enunciado": "Paciente masculino, de 65 anos é encaminhado para o ambulatório de uro-oncologia do IAMSPE com diagnóstico de neoplasia de próstata, trazendo os seguintes exames: -Antígeno prostático específico (psa): 12,55 ng/dl -Biópsia de próstata: Gleason 4+4 (ISUP 4) -Ressonância de abdome e pelve: nódulo periférico de 1.4 cm em base esquerda, que tangência, porém não ultrapassa à capsula prostática. Vesículas seminais livres, ausência de lesões ósseas e presença de linfonodo pélvico com 18 mm de diâmetro em cadeia ilíaca externa esquerda. Cintilografia óssea: ausência de lesões sugestivas de acometimento ósseo por doença neoplásica. Pode-se afirmar:",
+  "alternativas": {
+   "A": "Trata-se de um paciente com doença de risco intermediário desfavorável pela classificação de D Amico, uma vez que apresenta Gleason 4+4.",
+   "B": "Trata-se de um paciente com doença de risco favorável pela classificação de D Amico, uma vez que apresenta PSA < 20 ng/dl.",
+   "C": "Somente com essas informações não podemos classificá-lo quanto ao prognóstico da doença.",
+   "D": "Trata-se de um paciente metastático de alto volume, uma vez que já apresenta linfonodo pélvico clinicamente suspeito maior que 15 mm.",
+   "E": "Trata-se de um paciente com doença localmente avançada, uma vez que já apresenta linfonodo pélvico clinicamente suspeito."
+  },
+  "gabarito": "E",
+  "tema": "Urologia — Câncer de próstata: doença cN1 M0",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Gleason 4+4 = ISUP 4 (alto risco mesmo PSA <20). Na classificação clássica D'Amico para doença localizada, alto risco por PSA >20 ou Gleason ≥8 ou cT2c (critérios variam entre sistemas); N+ regional muda o estágio/prognóstico para locorregional avançado. Linfonodos pélvicos regionais, como ilíaca externa, significam suspeita cN1; não são metástase distante M1a, que corresponde a linfonodos não regionais. M1b osso, M1c outros órgãos. Cintilografia sem lesões não exclui micrometástases; PSMA PET pode refinar estadiamento. Para cN1 M0 convencional, radioterapia próstata/pelve e ADT prolongada com intensificação sistêmica (abiraterona em elegíveis) têm suporte; cirurgia pode integrar decisão multidisciplinar em situações selecionadas, não tratamento isolado padrão.",
+  "analise": {
+   "A": "Gleason 8 = alto risco, não intermediário.",
+   "B": "PSA <20 não anula alto grau.",
+   "C": "Dados permitem reconhecer cN1 suspeito e alto risco.",
+   "D": "Linfonodo regional não define M1 alto volume.",
+   "E": "Correta, doença locorregional/locamente avançada cN1 M0."
+  },
+  "perola": "ISUP 4 = Gleason 8; linfonodo ilíaco externo = N regional, não M1.",
+  "evidencias": "• [30] EAU Guidelines on Prostate Cancer: Treatment. https://uroweb.org/guidelines/prostate-cancer/chapter/treatment"
+ },
+ {
+  "n": 46,
+  "enunciado": "Com relação a formação de cálculos urinários, apenas uma alternativa NÃO apresenta um fator considerado como litogênicos (favorecendo a formação de cálculos):",
+  "alternativas": {
+   "A": "Obesidade.",
+   "B": "Hipocitratúria.",
+   "C": "Ingesta de cálcio",
+   "D": "Gastroplastia “bypass”",
+   "E": "Hiperparatireidismo."
+  },
+  "gabarito": "C",
+  "tema": "Urologia — Litíase urinária: cálcio dietético e fatores litogênicos",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Precipitação de cristais depende de supersaturação urinária, volume, pH, excreção de cálcio, oxalato, urato e inibidores como citrato. Cálcio alimentar em quantidade adequada liga oxalato intestinal, reduzindo sua absorção e oxalúria; restringir exageradamente cálcio pode piorar cálculos de oxalato e saúde óssea. Suplementação excessiva, especialmente fora de refeições, não equivale a ingestão alimentar normal e pode aumentar risco em alguns. Hipocitratúria reduz complexação de cálcio e inibição da cristalização. Bypass gástrico em Y de Roux pode causar hiperoxalúria entérica (ácidos graxos ligam cálcio, oxalato livre é absorvido), menor volume e hipocitratúria. Hiperparatireoidismo aumenta calcemia/hipercalciúria. Obesidade/síndrome metabólica associam-se a urina ácida e cálculo de ácido úrico.",
+  "analise": {
+   "A": "Fator associado a risco.",
+   "B": "Litogênica.",
+   "C": "Correta como NÃO litogênica no contexto de cálcio alimentar adequado.",
+   "D": "Bypass aumenta risco de hiperoxalúria.",
+   "E": "Hiperparatireoidismo favorece cálculo cálcico."
+  },
+  "perola": "Não restringir indiscriminadamente cálcio dietético; cálcio normal nas refeições ajuda a quelar oxalato.",
+  "evidencias": "• [31] EAU Guidelines on Urolithiasis: Metabolic Evaluation and Recurrence Prevention. https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention"
+ },
+ {
+  "n": 47,
+  "enunciado": "O Câncer de bexiga músculo invasivo, não metastático tem como principal forma de tratamento a cistectomia radical. Com relação a este grupo de pacientes podemos afirmar que:",
+  "alternativas": {
+   "A": "A quimioterapia neoadjuvante, a base de platina, aumenta a sobrevida.",
+   "B": "A Imunoterapia neoadjuvante com pembrolizumabe, se disponível, deverá ser realizada.",
+   "C": "Na reconstrução com derivação ortotópica devemos realizar uma uretrocistografia miccional para confecção da neo bexiga",
+   "D": "Em pacientes não elegíveis a cistectomia radical, por falta de condições clínicas, o protocolo de preservação vesical consiste na instilação mensal intra-vesical de BCG (Bacilo de Calmette-Guérin).",
+   "E": "O carcinoma urotelial escamoso apresenta melhor prognóstico que o carcinoma urotelial papilífero."
+  },
+  "gabarito": "A",
+  "tema": "Urologia — Câncer vesical músculo-invasivo: neoadjuvância",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Carcinoma urotelial invadindo muscular própria (T2) é músculo-invasivo. Estadiar por TC e avaliação clínica; tratamento definitivo clássico para cT2–T4a N0 M0 ressecável é cistectomia radical com linfadenectomia pélvica, precedida por quimioterapia combinada baseada em cisplatina em elegíveis, com benefício absoluto de sobrevida em cinco anos demonstrado em metanálises. Carboplatina não é substituta neoadjuvante validada na mesma lógica. Preservação vesical trimodal em selecionados: RTU máxima + radioterapia + radiossensibilizante, acompanhamento e resgate quando indicado. BCG intravesical é para não músculo-invasivo de risco apropriado. Derivação ortotópica depende de uretra oncologicamente segura, função renal/hepática, capacidade de esvaziamento e preferência.",
+  "analise": {
+   "A": "Correta, especificamente quimioterapia neoadjuvante baseada em cisplatina.",
+   "B": "Pembrolizumabe isolado não é obrigação neoadjuvante universal.",
+   "C": "Avaliação uretral é necessária, uretrocistografia miccional não é requisito universal.",
+   "D": "BCG mensal não trata MIBC.",
+   "E": "Diferenciação escamosa/subtipos não implicam prognóstico melhor universal."
+  },
+  "perola": "MIBC ressecável: cisplatina neoadjuvante quando elegível + cistectomia; trimodal em selecionados.",
+  "ressalva": "• Atualização: Diretrizes contemporâneas incorporam estratégias perioperatórias como cisplatina/gemcitabina + durvalumabe em elegíveis e enfortumabe vedotina + pembrolizumabe em contextos específicos; elegibilidade e regulação local exigem análise. A permanece correta para a prova.",
+  "evidencias": "• [32] EAU Guidelines on Muscle-invasive and Metastatic Bladder Cancer: Disease Management. https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer/chapter/disease-management"
+ },
+ {
+  "n": 48,
+  "enunciado": "A submandibulectomia requer técnicas anestésicas que ofereçam excelente controle da dor, adequada exposição cirúrgica e proteção das vias aéreas. Qual alternativa descreve corretamente uma técnica anestésica frequentemente utilizada nesse procedimento e sua relação com a anatomia regional?",
+  "alternativas": {
+   "A": "Anestesia local com bloqueio do nervo alveolar inferior, garantindo analgesia na região submandibular por sua conexão com o plexo cervical.",
+   "B": "Bloqueio de nervos cervicais superficiais com lidocaína, promovendo analgesia limitada ao nervo auricular maior e áreas periauriculares.",
+   "C": "Bloqueio do plexo cervical superficial para analgesia na pele e tecido subcutâneo, associado à anestesia geral para manejo das vias aéreas e conforto cirúrgico.",
+   "D": "Anestesia local infiltrativa no nervo hipoglosso, promovendo relaxamento muscular e analgesia na região submandibular profunda.",
+   "E": "Bloqueio do plexo cervical profundo para analgesia das regiões inervadas por ramos do C2 e C3, associado à anestesia geral para cobertura completa da cirurgia."
+  },
+  "gabarito": "E",
+  "tema": "Cabeça e pescoço — Submandibulectomia: anestesia e anatomia",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Submandibulectomia ocorre no triângulo digástrico: borda inferior da mandíbula e ventres anterior/posterior do digástrico. Relações relevantes: ramo marginal mandibular do facial (movimentos lábio inferior), nervo lingual (sensibilidade lingual), hipoglosso (motor da língua), ducto de Wharton e vasos faciais. Anestesia geral com via aérea protegida é habitual; bloqueio superficial do plexo cervical (ramos cutâneos C2–C4: occipital menor, auricular maior, cervical transverso e supraclaviculares) pode prover analgesia cutânea complementar, não completa da dissecção profunda. Bloqueio cervical profundo tem maior risco de bloqueio frênico, vascular e complicações neuraxiais, não é requisito para cirurgia glandular. Abordagem depende de via aérea, comorbidades e equipe.",
+  "analise": {
+   "A": "Alveolar inferior (V3) anestesia principalmente dentes mandibulares, não todo campo cervical.",
+   "B": "Plexo superficial não limita analgesia ao auricular maior.",
+   "C": "Opção plausível e usual como adjuvante, embora não ofereça bloqueio profundo completo.",
+   "D": "Hipoglosso é motor, bloqueio não oferece analgesia profunda apropriada.",
+   "E": "Chave fornecida, bloqueio cervical profundo associado à anestesia geral pode complementar analgesia de planos profundos, mas não garante cobertura completa e tem maior risco."
+  },
+  "perola": "Plexo cervical superficial = sensibilidade cutânea cervical; anestesia geral protege via aérea. Proteger marginal mandibular, lingual e hipoglosso.",
+  "ressalva": "• Alternativa C plausível: O enunciado não define necessidade de bloqueio profundo. C também é defensável, enquanto E exige seleção e expertise; não ensinar que bloqueio profundo é obrigatório.",
+  "evidencias": "• [40] The cervical plexus. Review of anatomy and regional anaesthesia. https://pmc.ncbi.nlm.nih.gov/articles/PMC9845551/"
+ },
+ {
+  "n": 49,
+  "enunciado": "Um paciente do sexo masculino, 60 anos, tabagista de longa data, apresenta rouquidão persistente há 3 meses. A laringoscopia indireta revela uma lesão ulcerada na corda vocal esquerda. A biópsia confirma o diagnóstico de carcinoma epidermoide. Qual das seguintes características está mais frequentemente associada a este tipo de tumor de laringe?",
+  "alternativas": {
+   "A": "Incidência mais elevada em mulheres.",
+   "B": "Associação com o vírus do papiloma humano (HPV).",
+   "C": "Bom prognóstico, mesmo em estádios avançados.",
+   "D": "Predileção por localizações supraglóticas.",
+   "E": "Forte correlação com o consumo de álcool."
+  },
+  "gabarito": "E",
+  "tema": "Cabeça e pescoço — Carcinoma epidermoide de laringe",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Maioria dos tumores malignos de laringe é carcinoma de células escamosas, associado sobretudo a tabaco e álcool, com efeito sinérgico. Predomínio histórico masculino. HPV tem associação muito mais forte com carcinoma orofaríngeo (amígdala/base da língua), não principal eixo etiológico da laringe. Glote (pregas vocais verdadeiras e comissuras) manifesta disfonia precocemente e baixa drenagem linfática nos estágios iniciais; supraglote tem mais risco de linfonodos e apresentação tardia como disfagia/odinofagia. Avaliar laringoscopia, biópsia e imagem de extensão; tratamentos vão de radioterapia ou ressecção endoscópica nos iniciais a cirurgia/RT/QT combinadas ou preservação de órgão nos avançados conforme função e extensão.",
+  "analise": {
+   "A": "Predominância masculina histórica.",
+   "B": "HPV não associação mais típica.",
+   "C": "Estádios avançados têm prognóstico pior.",
+   "D": "Caso é glótico, não supraglótico; glote é localização frequente.",
+   "E": "Correta, álcool é fator causal associado ao tabaco."
+  },
+  "perola": "Rouquidão persistente em tabagista → laringoscopia. Tabaco + álcool → CEC laríngeo; HPV sobretudo orofaringe.",
+  "evidencias": "• [33] NCI PDQ. Oral Cavity, Oropharynx, Hypopharynx, and Larynx Cancer Prevention. https://www.cancer.gov/types/head-and-neck/hp/oral-prevention-pdq"
+ },
+ {
+  "n": 50,
+  "enunciado": "Paciente de 28 anos, vítima de acidente automobilístico, apresenta trauma facial grave. Na avaliação tomográfica em cortes axial, coronal e sagital, para diferenciação entre os tipos de fratura de Le Fort, assinale a alternativa correta:",
+  "alternativas": {
+   "A": "Na fratura Le Fort II, a separação ocorre na sutura pterigomaxilar sem envolver a junção zigomaticomaxilar, diferenciando-a da Le Fort III.",
+   "B": "A fratura Le Fort III caracteriza-se pela disjunção craniofacial completa ao nível dos ossos nasais, sutura zigomaticofrontal e arco zigomático.",
+   "C": "O sinal patognomônico da fratura Le Fort I é o traço horizontal único acima dos ápices dentários, sem envolvimento do septo nasal.",
+   "D": "Na fratura Le Fort II, o traço de fratura envolve necessariamente a parede lateral da órbita e o arco zigomático bilateralmente",
+   "E": "A visualização do traço através da sutura nasofrontal e processo pterigóide é suficiente para caracterizar uma fratura Le Fort III."
+  },
+  "gabarito": "B",
+  "tema": "Cabeça e pescoço — Trauma facial: classificação de Le Fort",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Fraturas Le Fort são padrões de disjunção do terço médio, com envolvimento de processos/placas pterigoides, embora lesão pterigoide isolada não seja suficiente. I: horizontal acima dos ápices dentários, separa palato/maxila alveolar do restante da face (palato flutuante); envolve parede do seio, septo inferior e pilares maxilares. II: piramidal, passa pela junção nasofrontal/nasomaxilar, parede e rebordo infraorbitário, maxila e pterigoides. III: disjunção craniofacial, envolve nasofrontal, paredes orbitárias medial/lateral, sutura zigomaticofrontal/arcos zigomáticos e pterigoides. TC multiplanar define padrões, frequentemente assimétricos/associados. Prioridades: ABC, trauma cervical/crânio, avaliação ocular, controle de sangramento e restauração da oclusão/pilares estruturais.",
+  "analise": {
+   "A": "II envolve estruturas centrais, infraorbitárias e pilares maxilozigomáticos, não apenas pterigomaxilar.",
+   "B": "Correta, III disjunção completa.",
+   "C": "Septo nasal inferior pode estar envolvido em I.",
+   "D": "Arco zigomático e parede lateral orbitária são mais típicos de III.",
+   "E": "Nasofrontal/pterigoide não distinguem sozinhos II de III."
+  },
+  "perola": "I horizontal; II piramidal; III face flutuante. Todas envolvem pterigoides, mas avaliar conjunto do traço.",
+  "evidencias": "• [34] LeFort Fractures. https://pmc.ncbi.nlm.nih.gov/articles/PMC8604624/"
+ },
+ {
+  "n": 51,
+  "enunciado": "Um paciente de 45 anos apresenta sinusite crônica refratária ao tratamento clínico e é indicado para cirurgia endoscópica nasossinusal. Considerando a técnica e a metodologia desse procedimento, assinale a alternativa correta:",
+  "alternativas": {
+   "A": "A cirurgia é realizada sob anestesia geral, com a necessidade de intubação endotraqueal, para garantir a ventilação adequada durante o procedimento.",
+   "B": "O endoscópio é inserido pela cavidade oral, permitindo acesso direto aos seios paranasais, facilitando a remoção de pólipos e secreções.",
+   "C": "O procedimento envolve a identificação e desobstrução dos óstios dos seios nasais, utilizando instrumentos específicos sob visão endoscópica, sem necessidade de incisões externas.",
+   "D": "Durante a cirurgia, o uso de cautério elétrico é contraindicado, pois pode causar danos irreversíveis às estruturas adjacentes.",
+   "E": "A recuperação pós-operatória é imediata, permitindo que o paciente retorne às suas atividades normais em 24 horas."
+  },
+  "gabarito": "C",
+  "tema": "Cabeça e pescoço — Cirurgia endoscópica nasossinusal funcional",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "FESS (functional endoscopic sinus surgery) busca restaurar ventilação/drenagem dos seios paranasais pelos óstios naturais, remover doença selecionada e facilitar medicamentos tópicos em rinossinusite crônica refratária a tratamento clínico apropriado. Planejamento inclui endoscopia e TC dos seios, identificando complexo ostiomeatal, lâmina papirácea, base do crânio, nervo óptico e artéria carótida conforme extensão. Via endonasal transnasal sem incisões externas na técnica habitual; anestesia geral é frequente, mas anestesia local/sedação pode ser usada em selecionados. Riscos incluem sangramento, sinéquias, lesão orbitária, fístula liquórica e infecção. Pós-operatório envolve lavagem nasal, seguimento e tratamento da inflamação; retorno não é necessariamente em 24h.",
+  "analise": {
+   "A": "Anestesia geral/intubação frequentemente utilizadas, mas não requisito absoluto/definição.",
+   "B": "Endoscópio entra pela cavidade nasal, não oral.",
+   "C": "Correta, desobstrução endonasal dos óstios sob visão.",
+   "D": "Cautério pode ser utilizado com cautela.",
+   "E": "Recuperação varia."
+  },
+  "perola": "FESS = via nasal endoscópica, ventilação e drenagem pelos óstios, preservação de estruturas críticas."
+ },
+ {
+  "n": 52,
+  "enunciado": "Durante um exame de imagem de rotina, é identificado um tumor sólido, bem delimitado, no terço médio do esôfago de um paciente assintomático. Qual o tipo de tumor benigno de esôfago mais provável nesse caso?",
+  "alternativas": {
+   "A": "Leiomioma.",
+   "B": "Cisto de duplicação esofágica.",
+   "C": "Lipoma.",
+   "D": "Fibroma.",
+   "E": "Pólipo esofágico."
+  },
+  "gabarito": "A",
+  "tema": "Cabeça e pescoço — Tumores benignos do esôfago: leiomioma",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Leiomioma é tumor benigno mesenquimal mais comum do esôfago, originado da musculatura lisa, frequentemente nos terços médio/inferior. Geralmente assintomático e subepitelial; se grande, disfagia, dor ou sensação de plenitude. EUS demonstra lesão hipoecoica, homogênea, bem delimitada, frequentemente na muscular própria (quarta camada); TC pode mostrar massa sólida sem invasão. Leiomioma imunohistoquímico: actina muscular lisa e desmina positivos, KIT/DOG1 tipicamente negativos (diferencial GIST). Cistos de duplicação são líquidos, lipomas hiperecogênicos/submucosos. Lesões pequenas assintomáticas com diagnóstico seguro podem ser acompanhadas ou não conforme diretriz; sintomáticas, grandes ou indeterminadas exigem avaliação de ressecção/enucleação conforme risco.",
+  "analise": {
+   "A": "Correta.",
+   "B": "Cisto é predominantemente conteúdo líquido, não massa sólida típica.",
+   "C": "Lipoma pode ser sólido, mas incomum e possui gordura característica.",
+   "D": "Fibroma raro.",
+   "E": "Pólipo fibrovascular geralmente pediculado intraluminal e cervical."
+  },
+  "perola": "Leiomioma = benigno mais frequente, muscular própria, desmina/SMA; GIST = CD117/DOG1."
+ },
+ {
+  "n": 53,
+  "enunciado": "Um paciente de 45 anos apresenta-se com paralisia facial completa à direita, de início súbito há 72 horas, associada a otalgia ipsilateral e disgeusia. O exame físico revela ausência total de movimento facial à direita, incluindo a fronte, e vesículas no conduto auditivo externo direito. Considerando a síndrome de Ramsay Hunt como diagnóstico provável, qual das seguintes afirmações melhor descreve a avaliação e manejo deste quadro?",
+  "alternativas": {
+   "A": "A detecção do DNA do vírus varicela-zoster por PCR no líquor tem sensibilidade superior a 95% nas primeiras 72 horas da doença, sendo essencial para confirmar o diagnóstico e iniciar o tratamento antiviral.",
+   "B": "A eletroneurografia facial realizada no 4º dia de evolução, demonstrando degeneração de mais de 90% das fibras nervosas, é preditiva de recuperação funcional completa em até 6 meses com terapia combinada de antiviral e corticosteroide.",
+   "C": "O teste de excitabilidade nervosa (NET) realizado nas primeiras 72 horas, mostrando inexcitabilidade total do nervo facial, indica necessidade de descompressão cirúrgica imediata do nervo facial em seu segmento labiríntico para otimizar o prognóstico.",
+   "D": "A ressonância magnética com sequências 3D-FLAIR e difusão pode demonstrar realce e restrição à difusão no gânglio geniculado e no labirinto, sendo útil para diferenciar a síndrome de Ramsay Hunt da paralisia de Bell nas fases iniciais.",
+   "E": "A presença de anticorpos IgM anti-VZV no soro, associada a um escore de House-Brackmann grau VI, é indicativa de reativação viral secundária e está associada a um prognóstico favorável, com recuperação completa em mais de 80% dos casos."
+  },
+  "gabarito": "D",
+  "tema": "Cabeça e pescoço — Síndrome de Ramsay Hunt: herpes-zóster ótico",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Reativação do VZV no gânglio geniculado do facial VII causa paralisia facial periférica (inclui fronte), otalgia e vesículas auriculares/conduto; VIII pode gerar vertigem, hipoacusia e zumbido, e disgeusia por corda do tímpano. Diagnóstico é predominantemente clínico; iniciar precocemente antiviral associado a corticosteroide em pacientes apropriados, idealmente nas primeiras 72 h, com analgesia e proteção ocular rigorosa (lacrificação, fechamento palpebral, avaliação oftalmológica se exposição). House-Brackmann VI = paralisia completa e pior prognóstico. Eletroneurografia pode estimar degeneração após tempo apropriado, não garante recuperação; degeneração grave tende a pior prognóstico. RM contrastada pode demonstrar realce do facial/gânglio geniculado ou labirinto e auxiliar em casos atípicos; não precisa ser feita para iniciar tratamento.",
+  "analise": {
+   "A": "PCR de líquor não é necessário nem tem sensibilidade >95% garantida.",
+   "B": ">90% degeneração não prediz recuperação completa.",
+   "C": "Teste isolado não impõe descompressão imediata.",
+   "D": "Gabarito; RM pode mostrar realce/inflamação e ajudar no diferencial, mas restrição à difusão específica não está validada como achado obrigatório.",
+   "E": "IgM pouco útil agudamente; grau VI não indica prognóstico favorável."
+  },
+  "perola": "Paralisia periférica + otalgia + vesículas = Ramsay Hunt; antiviral/corticoide precoces e proteção corneana.",
+  "ressalva": "• Atenção: A associação 3D-FLAIR/restrição à difusão do enunciado não deve virar critério diagnóstico obrigatório; quadro clássico é suficiente.",
+  "evidencias": "• [35] Ramsay Hunt Syndrome. StatPearls, NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK557409/"
+ },
+ {
+  "n": 54,
+  "enunciado": "Qual das seguintes indicações é mais apropriada para a realização de uma tireoidectomia transvestibular (TOETVA), considerando suas vantagens e limitações?",
+  "alternativas": {
+   "A": "Presença de nódulo tireoidiano maligno com metástases linfonodais.",
+   "B": "Hipertrofia nodular multinodular em paciente com cicatrizes cervicais múltiplas.",
+   "C": "Tireoidite autoimune com necessidade de remoção total da glândula tireoide.",
+   "D": "Nódulo tireoidiano benigno em paciente que prefere uma abordagem cosmética sem cicatriz cervical visível.",
+   "E": "Carcinoma medular da tireoide com envolvimento mediastinal."
+  },
+  "gabarito": "D",
+  "tema": "Cabeça e pescoço — Tireoidectomia transoral vestibular: TOETVA",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "TOETVA (transoral endoscopic thyroidectomy vestibular approach) usa acesso pelo vestíbulo oral e espaço subplatismal para tireoidectomia sem cicatriz cervical visível. Selecionar pacientes com indicação cirúrgica real, interesse cosmético, volume/nódulo compatível, anatomia, ausência de invasão e possibilidade de ressecção segura. Nódulo benigno sintomático selecionado e tumores diferenciados pequenos, intratireoidianos de baixo risco em centros experientes podem ser candidatos. Doença nodal lateral/avançada, invasão, extensão mediastinal importante e cirurgia cervical prévia com fibrose podem limitar/contraindicar; tireoidite intensa aumenta dificuldade. Complicações compartilham risco do recorrente e hipoparatireoidismo, além de lesão do nervo mentoniano, infecção e eventos relacionados ao CO2. Conversão aberta quando segurança exige.",
+  "analise": {
+   "A": "Doença nodal metastática não é cenário cosmético ideal.",
+   "B": "Cicatrizes múltiplas podem dificultar planos.",
+   "C": "Tireoidite autoimune não é indicação primária da via e aumenta complexidade.",
+   "D": "Correta, nódulo benigno com indicação operatória e desejo de evitar cicatriz.",
+   "E": "Medular com extensão mediastinal requer abordagem oncológica adequada."
+  },
+  "perola": "TOETVA = sem cicatriz cervical externa; seleção e segurança oncológica acima da estética.",
+  "evidencias": "• [43] Transoral thyroid and parathyroid surgery via the vestibular approach—a 2020 update. https://pmc.ncbi.nlm.nih.gov/articles/PMC7225468/"
+ },
+ {
+  "n": 55,
+  "enunciado": "Os monitores do débito cardíaco baseados em análise de contorno de pulso têm sido mais empregados por sua praticidade de uso. No entanto, devemos estar cientes de suas limitações:",
+  "alternativas": {
+   "A": "Não devem ser usados em concomitância com balão intra-aórtico, ventilação em pressão de suporte e durante infusão de grandes quantidades de fluidos.",
+   "B": "Não devem ser usados em arritmias importantes, processos que mudam a função valvar cardíaca e variações súbitas ou frequentes da resistência vascular.",
+   "C": "Não devem ser utilizados, por não terem sido validados, na maioria dos cenários comuns de unidade de terapia intensiva, sobretudo quadros hipodinâmicos e perioperatório.",
+   "D": "Não devem ser utilizados quando a pressão intratorácica ou intra-abdominal está elevada, visto que, nessas condições, a pressão de pulso fica comprometida.",
+   "E": "Não devem ser utilizados em pacientes com hipertensão grave, uma vez que o monitoramento invasivo sempre oferece resultados mais precisos."
+  },
+  "gabarito": "B",
+  "tema": "Terapia intensiva e neurocirurgia — Monitorização hemodinâmica: contorno de pulso arterial",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Sistemas de contorno de pulso estimam volume sistólico e débito cardíaco a partir da forma/área da onda arterial e modelos de impedância, complacência e resistência vascular. Alguns calibrados por termodiluição transpulmonar ou diluição de lítio; outros usam algoritmos não calibrados. Variações bruscas do tônus vascular (sepse, vasopressores), arritmias, insuficiência aórtica importante, alterações de forma de onda/damping e balão intra-aórtico podem reduzir precisão. Calibração/recalibração pode auxiliar conforme equipamento e contexto. Não confundir débito cardíaco por contorno com índices dinâmicos de responsividade (VPP/VVS), que têm pré-requisitos específicos, como ritmo regular, ventilação controlada e ausência de esforço, volume corrente e mecânica adequados.",
+  "analise": {
+   "A": "Balão intra-aórtico interfere, mas pressão de suporte e fluidos não contraindicam todos os monitores de DC.",
+   "B": "Correta, arritmia, doença valvar e mudanças rápidas de resistência limitam acurácia.",
+   "C": "Métodos são usados em perioperatório/UTI, com limitações.",
+   "D": "Pressão intratorácica/abdominal elevada pode afetar índices, sem contraindicação universal do contorno.",
+   "E": "Hipertensão isolada não torna método sempre inválido."
+  },
+  "perola": "Onda arterial → estimativa de volume; depende do tônus vascular e qualidade do traçado. VPP/VVS têm limitações adicionais.",
+  "evidencias": "• [36] Cardiac Output Monitoring by Pulse Contour Analysis, the Technical Basics of Less-Invasive Techniques. https://pmc.ncbi.nlm.nih.gov/articles/PMC5845549/"
+ },
+ {
+  "n": 56,
+  "enunciado": "Sobre o uso de marca-passo no pós-operatório de cirurgias cardíacas em adultos, podemos afirmar que:",
+  "alternativas": {
+   "A": "Pode prevenir a ocorrência de fibrilação atrial.",
+   "B": "A via transvenosa é a de escolha nesse cenário.",
+   "C": "Em trocas valvares, é instalado com gerador interno, de forma definitiva.",
+   "D": "Usualmente é instalado um eletrodo no átrio direito para correção de bloqueios atrioventriculares no pós-operatório.",
+   "E": "O uso de marca-passo no pós-operatório é contraindicado em pacientes com histórico de arritmias ventriculares."
+  },
+  "gabarito": "A",
+  "tema": "Terapia intensiva e neurocirurgia — Marcapasso temporário pós-cirurgia cardíaca",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Fios epicárdicos temporários podem ser posicionados durante cirurgia cardíaca e conectados a gerador externo, permitindo tratar bradicardia, disfunção sinusal e bloqueio AV e otimizar débito cardíaco. Estimulação atrial profilática, especialmente biatrial em protocolos selecionados, pode reduzir fibrilação atrial pós-operatória (FA-PO); não substitui betabloqueadores e outras medidas apropriadas. Bloqueio AV com átrio funcionante requer estimular ventrículo, idealmente mantendo sincronia AV quando possível (DDD), não eletrodo atrial isolado. Marcapasso definitivo depende de distúrbio persistente ou indicação independente; muitas alterações transitórias se resolvem. Avaliar limiares de sensibilidade/captura e ritmo, pois falhas de sensing podem induzir arritmias.",
+  "analise": {
+   "A": "Correta, pacing atrial pode reduzir FA-PO em selecionados.",
+   "B": "Via epicárdica temporária é habitual nessa situação.",
+   "C": "Gerador interno definitivo não é rotina em troca valvar.",
+   "D": "Eletrodo atrial isolado não contorna bloqueio AV.",
+   "E": "História de arritmia ventricular não é contraindicação absoluta."
+  },
+  "perola": "Fios epicárdicos temporários com gerador externo; pacing ventricular para bloqueio AV.",
+  "evidencias": "• [37] Temporary epicardial pacing after cardiac surgery. https://pmc.ncbi.nlm.nih.gov/articles/PMC10433321/"
+ },
+ {
+  "n": 57,
+  "enunciado": "São três causas de insuficiência aórtica aguda:",
+  "alternativas": {
+   "A": "Trauma, artrite reumatoide e síndrome de Marfan.",
+   "B": "Endocardite infecciosa, aortite de células gigantes e sífilis.",
+   "C": "Dissecção de aorta, endocardite infecciosa e trauma.",
+   "D": "Aortite de células gigantes, dissecção de aorta e trauma.",
+   "E": "Sífilis, síndrome de Marfan e trauma."
+  },
+  "gabarito": "C",
+  "tema": "Terapia intensiva e neurocirurgia — Insuficiência aórtica aguda: etiologias",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Insuficiência aórtica aguda por dissecção da raiz/ascendente (Stanford A), endocardite destrutiva/perfuração valvar ou trauma que rompe cúspide. Diferentemente da forma crônica, VE não adaptado recebe volume regurgitante abrupto, eleva pressão diastólica final, reduz débito anterógrado e causa edema pulmonar/choque; sopro diastólico pode ser curto/discreto e pressão de pulso não necessariamente alargada. Eco transtorácico/transesofágico identifica mecanismo/gravidade e avalia aorta; angio-TC conforme estabilidade em suspeita de dissecção. Regurgitação aguda grave geralmente é emergência cirúrgica; estabilização hemodinâmica deve individualizar etiologia (dissecção versus outras), evitar atraso, e balão intra-aórtico é contraindicado por aumentar regurgitação. Sífilis, Marfan e aortites são etiologias de dilatação crônica, mas Marfan predispõe a dissecção aguda.",
+  "analise": {
+   "A": "Artrite reumatoide e Marfan não são tríade clássica direta.",
+   "B": "Aortite e sífilis geralmente crônicas.",
+   "C": "Correta.",
+   "D": "Aortite de células gigantes não é causa aguda típica.",
+   "E": "Sífilis e Marfan associam-se a doença da raiz crônica/predisposição."
+  },
+  "perola": "IAo aguda: dissecção, endocardite, trauma → edema/choque com VE não adaptado."
+ },
+ {
+  "n": 58,
+  "enunciado": "Paciente sob ventilação mecânica apresenta novo edema agudo de pulmão. Em relação à mecânica ventilatória e aos modos aplicados, assinale a alternativa correta:",
+  "alternativas": {
+   "A": "Em volume-controlado, o aumento da complacência com o edema pulmonar deve gerar redução no volume corrente,se a pressão positiva expiratória final for mantida estável.",
+   "B": "Se o paciente tiver disfunção de ventrículo direito, o aumento da pressão positiva expiratória final melhora o débito cardíaco e pode melhorar a congestão pulmonar.",
+   "C": "Durante o edema pulmonar, devido ao aumento da resistência de vias aéreas, deve-se cuidar para evitar autopressão positiva expiratória final.",
+   "D": "Em modo de pressão controlada, o aumento da pressão inspiratória pode resultar em maior volume corrente, mas não impacta significativamente a complacência pulmonar.",
+   "E": "Se o paciente estiver em pressão-controlada, pode haver redução do volume corrente, mas a pressão inspiratória permanece inalterada."
+  },
+  "gabarito": "E",
+  "tema": "Terapia intensiva e neurocirurgia — Ventilação mecânica no edema pulmonar: pressão versus volume",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Edema alveolar/intersticial reduz complacência (C = ΔV/ΔP) e pode aumentar resistência. Em volume controlado (VCV), volume corrente é programado; queda da complacência eleva pressão de platô/pressão necessária, se demais parâmetros constantes. Em pressão controlada (PCV), pressão inspiratória acima da PEEP e tempo inspiratório são programados; volume corrente depende de complacência, resistência, esforço e tempo de enchimento. Se complacência diminui com edema, volume corrente tende a cair com pressão inspiratória mantida. PEEP melhora recrutamento/oxigenação e pode reduzir pós-carga transmural do VE no edema cardiogênico, mas excesso reduz retorno venoso e pode aumentar pós-carga do VD, especialmente com hiperdistensão. Auto-PEEP decorre de expiração incompleta, mais típica de obstrução, e também pode ocorrer com resistência elevada ou tempo expiratório curto.",
+  "analise": {
+   "A": "Edema reduz, não aumenta complacência; em VCV volume ajustado mantém-se.",
+   "B": "Aumento de PEEP não melhora necessariamente débito com disfunção de VD, pode piorá-lo.",
+   "C": "Auto-PEEP merece atenção se resistência elevada, mas não é mudança definidora do edema.",
+   "D": "Subir pressão pode aumentar volume, mas recrutamento/hiperdistensão podem alterar complacência medida.",
+   "E": "Correta, PCV mantém pressão programada e volume pode cair."
+  },
+  "perola": "VCV: volume fixo, pressão varia. PCV: pressão fixa, volume varia. Edema = complacência menor."
+ },
+ {
+  "n": 59,
+  "enunciado": "Sobre as vias e sondas para alimentação enteral, podemos afirmar que:",
+  "alternativas": {
+   "A": "Para maior conforto do paciente durante a instalação da sonda enteral, deve-se questionar qual a melhor posição ao paciente, se ele estiver consciente.",
+   "B": "A sonda nasoenteral não deve ser inserida em pacientes portadores de varizes esofagianas pelo elevado risco de sangramento por lesão mecânica.",
+   "C": "O posicionamento da sonda enteral por ultrassonografia não tem bons resultados e não deve ser feita de forma rotineira.",
+   "D": "A escolha entre sonda nasoenteral, gastrostomia ou jejunostomia leva em consideração o tempo de uso e a competência para esvaziamento gástrico.",
+   "E": "A escolha da via de alimentação enteral deve ser feita com base apenas na preferência do paciente, independentemente de condições clínicas."
+  },
+  "gabarito": "D",
+  "tema": "Terapia intensiva e neurocirurgia — Nutrição enteral: escolha do acesso",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Preferir via enteral quando trato gastrointestinal funciona e ingestão oral é insuficiente. Sonda nasogástrica/nasoentérica é geralmente para curto prazo (aprox. 4–6 semanas); gastrostomia para acesso prolongado se estômago tolera dieta; acesso pós-pilórico/jejunostomia quando esvaziamento gástrico comprometido, alto risco de aspiração selecionado ou anatomia impedindo via gástrica. Nasogástrica fina não é absolutamente contraindicada em varizes esofágicas; considerar hemorragia ativa, ligadura recente, coagulopatia e avaliação especializada. Confirmar posição antes de uso (radiografia para sondas introduzidas cegamente conforme protocolo); ausculta após ar não é confirmação confiável. Ultrassom pode auxiliar em protocolos com operador qualificado, não substitui indiscriminadamente método confirmatório.",
+  "analise": {
+   "A": "Conforto importa, mas posição deve garantir segurança e técnica.",
+   "B": "Varizes não são contraindicação absoluta.",
+   "C": "Ultrassom pode ser útil, afirmação categórica inadequada.",
+   "D": "Correta, duração e função gástrica orientam acesso.",
+   "E": "Preferência é parte da decisão, não único critério."
+  },
+  "perola": "Curto prazo = sonda nasal; longo prazo = estomia; gastroparesia/intolerância/aspiração selecionada = pós-pilórica.",
+  "evidencias": "• [38] ASPEN Safe Practices for Enteral Nutrition Therapy. https://doi.org/10.1177/0148607116673053"
+ },
+ {
+  "n": 60,
+  "enunciado": "Ao fazermos a monitorização hemodinâmica de uma paciente grávida no último trimestre, devemos supor grandes diferenças em vários parâmetros hemodinâmicos:",
+  "alternativas": {
+   "A": "Aumento da oferta de oxigênio por elevação do débito cardíaco e aumento do consumo de oxigênio pelo acréscimo metabólico do feto.",
+   "B": "Aumento da resistência arterial sistêmica, devido ao bloqueio do retorno venoso, representado pelo volume uterino sobre a veia cava inferior.",
+   "C": "Hipertensão arterial pulmonar, devido ao aumento da resistência vascular secundária à limitação do volume pulmonar total.",
+   "D": "Redução da diurese, devido à redução do fluxo sanguíneo renal secundário ao desvio de sangue para o feto e a placenta.",
+   "E": "Redução da diurese, devido à redução do fluxo sanguíneo renal secundário ao desvio de sangue para o feto e a placenta."
+  },
+  "gabarito": "A",
+  "tema": "Terapia intensiva e neurocirurgia — Hemodinâmica materna: terceiro trimestre",
+  "perfil": "IAMSPE",
+  "prova": "IAMSPE 2025",
+  "raciocinio": "Gestação eleva volume plasmático (~40–50%), massa eritrocitária em menor proporção (anemia dilucional), volume sistólico, frequência cardíaca e débito cardíaco (~30–50%). Resistência vascular sistêmica cai por vasodilatação e circulação placentária de baixa resistência; pressão arterial tende a cair no meio da gestação e retornar em direção ao basal. Consumo de O₂ aumenta por metabolismo materno, útero, placenta e feto; oferta = débito cardíaco × conteúdo arterial de O₂, usualmente aumenta apesar de hemodiluição. Útero gravídico em decúbito dorsal pode comprimir cava e aorta, reduzindo retorno venoso, débito e perfusão uteroplacentária; deslocamento uterino/decúbito lateral esquerdo pode ajudar. Fluxo renal e TFG aumentam fisiologicamente, com creatinina basal menor; valores que seriam normais fora da gestação podem ser preocupantes. Capacidade residual funcional diminui e consumo de O₂ sobe, favorecendo dessaturação mais rápida.",
+  "analise": {
+   "A": "Correta; débito e demanda metabólica aumentam.",
+   "B": "Compressão de cava reduz pré-carga, não define elevação fisiológica da RVS.",
+   "C": "Hipertensão pulmonar não é adaptação normal; resistência pulmonar tende a cair.",
+   "D": "Não há redução fisiológica obrigatória de fluxo renal/diurese por “desvio”.",
+   "E": "Duplicata de D no PDF e também incorreta."
+  },
+  "perola": "Gestação: DC ↑, RVS ↓, TFG ↑, consumo de O₂ ↑; evitar compressão aortocava em decúbito dorsal.",
+  "evidencias": "• [39] Guidelines for assessing maternal cardiovascular physiology during pregnancy and postpartum. https://pmc.ncbi.nlm.nih.gov/articles/PMC11380979/"
+ }
+]
