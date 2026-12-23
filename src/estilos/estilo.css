@@ -914,6 +914,13 @@ body.leitura::after, body.foco::after { display: none; }
 .pv-passo:last-child { border-bottom: 0; }
 .pv-passo b { display: block; font-weight: 600; font-size: 14.5px; }
 .pv-passo small { display: block; color: var(--ink-3); font-size: 12.5px; margin-top: 2px; }
+/* v97: provas na íntegra */
+.pv-prova { display: grid; gap: 8px; padding: 12px 0; border-top: 1px solid var(--line-2); }
+.pv-prova:first-of-type { border-top: 0; padding-top: 4px; }
+.pv-prova-tit b { display: flex; align-items: center; gap: 8px; font-weight: 650; font-size: 16px; }
+.pv-prova-tit small { display: block; color: var(--ink-3); font-size: 12.5px; margin-top: 2px; }
+.pv-prova-st { margin: 0; font-size: 14px; }
+.pv-prova .actions { margin-top: 2px; }
 .pv-n { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); font-size: 13px; font-weight: 600; }
 .pv-passo.feito .pv-n { background: var(--ok-soft); color: var(--ok); }
 .pv-passo.feito b { color: var(--ink-2); }

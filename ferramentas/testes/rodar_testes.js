@@ -272,7 +272,7 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
     const tit = await p.evaluate(() => window.__T.S.bancos.find((b) => b.id === 'iamspe')?.titulo);
     caso('O banco gerado se chama "Engenharia Reversa"', tit === 'Engenharia Reversa', tit);
     const home = await p.evaluate(() => [...document.querySelectorAll('#banks .bank h2')].map((h) => h.textContent));
-    caso('A aba Bancos não lista a Engenharia Reversa', !home.some((t) => /Engenharia|IAMSPE/.test(t)), home);
+    caso('A aba Bancos não lista a Engenharia Reversa', !home.some((t) => /Engenharia/.test(t) || t === 'IAMSPE'), home);
     const rot = await p.evaluate(() => document.querySelector('#tab-iamspe').textContent);
     caso('A sub-aba se chama Engenharia Reversa', /Engenharia Reversa/.test(rot) && !/IAMSPE/.test(rot), rot);
     await p.goto('http://localhost:8790/#iamspe'); await p.waitForTimeout(500);

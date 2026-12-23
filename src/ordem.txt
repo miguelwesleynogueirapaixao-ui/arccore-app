@@ -33,6 +33,7 @@ js/23-conclusao.js
 js/24-contador-do-dia-marcas.js
 js/25-flashcards-automaticos.js
 js/26-previsao-de-nota.js
+js/26b-provas-na-integra.js
 js/27-cronograma.js
 js/28-revisao-do-dia-email.js
 js/29-revisao-tema-cronometro-tempo.js

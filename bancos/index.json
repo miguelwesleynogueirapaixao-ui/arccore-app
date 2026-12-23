@@ -331,6 +331,18 @@
    "total": 45
   },
   {
+   "id": "prova-iamspe-2026",
+   "titulo": "Prova IAMSPE 2026",
+   "pdf": "ARCCORE_IAMSPE_2026_60_Questoes_Comentadas.pdf",
+   "arquivo": "bancos/prova-iamspe-2026.json",
+   "total": 60,
+   "prova": {
+    "nome": "IAMSPE 2026",
+    "banca": "IAMSPE",
+    "ano": 2026
+   }
+  },
+  {
    "id": "banco-r1",
    "titulo": "Banco R1",
    "pdf": "MED CIR 01 (hepatologia e HPB) + 02 (esôfago, estômago e duodeno) + 03 (hemorragia digestiva e proctologia) + 04 (abdome agudo e pancreatites) + 05 (hérnias e obstrução intestinal) + 06 (oncologia cirúrgica) + 07 (urologia)",

@@ -13,7 +13,7 @@ def montar():
 
 # v64: cada banco vira dois arquivos em dist/bancos/: <id>.leve.json (o que a primeira tela precisa) e
 # <id>.detalhes.json (os comentários, que o app busca logo depois). O bancos/<id>.json completo continua sendo a fonte.
-DETALHES = ['raciocinio', 'analise', 'perola', 'resumo', 'apostila', 'evidencias', 'pegadinhas']
+DETALHES = ['raciocinio', 'analise', 'perola', 'resumo', 'apostila', 'evidencias', 'pegadinhas', 'ressalva']
 
 def gerar_bancos():
     import json

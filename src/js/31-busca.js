@@ -15,7 +15,7 @@
     let ix = bxIdx.get(b.questoes); if (ix) return ix;
     ix = b.questoes.map((q) => {
       const alts = LETRAS.filter((L) => q.alternativas?.[L]).map((L) => `${L}) ${q.alternativas[L]}`).join('\n');
-      const com = ['raciocinio', 'analise', 'perola', 'resumo', 'pegadinhas', 'evidencias', 'apostila'].map((k) => bxTxt(q[k])).filter(Boolean).join('\n');
+      const com = ['raciocinio', 'analise', 'perola', 'resumo', 'pegadinhas', 'ressalva', 'evidencias', 'apostila'].map((k) => bxTxt(q[k])).filter(Boolean).join('\n');
       const raw = { tema: q.tema || '', enun: q.enunciado || '', alt: alts, com };
       const nrm = {}; for (const k in raw) nrm[k] = bxNorm(raw[k]);
       return { q, raw, nrm };

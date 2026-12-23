@@ -155,17 +155,19 @@
         p ? el('button', { class: 'btn', onclick: () => { PV.editar = false; renderPlanoProva(); }, text: 'Cancelar' }) : null,
         p ? el('button', { class: 'btn pv-tirar', onclick: async () => { if (!confirm('Remover a prova e o plano? O histórico da nota prevista também será apagado.')) return; S.cfgG.prova = null; await salvarCfg(); PV.editar = false; renderPlanoProva(); }, text: 'Remover prova' }) : null));
   }
+  // v97: cartão das provas na íntegra (js/26b) no fim da aba, em qualquer estado
+  const provasAbaixo = () => { const c = cartaoProvas(); return c ? el('div', { style: 'margin-top:16px' }, c) : ''; };
   const pctTxt = (x) => `${Math.round(x * 100)}%`;
   function renderPlanoProva() {
     const v = $('#v-prova');
     const p = S.cfgG.prova;
     const head = el('div', { class: 'stats-head' }, el('div', {}, el('span', { class: 'eyebrow', text: 'Aprovação' }), el('h1', { text: 'Previsão de nota e plano' })),
       p && !PV.editar ? el('button', { class: 'btn sm', onclick: () => { PV.editar = true; renderPlanoProva(); }, text: 'Editar prova' }) : null);
-    if (!p || PV.editar || !p.data) { v.replaceChildren(head, formProva(p?.data ? p : null)); return; }
+    if (!p || PV.editar || !p.data) { v.replaceChildren(head, formProva(p?.data ? p : null), provasAbaixo()); return; }
     const est = estimar(p); const corte = corteDe(p);
     const dias = difDias(hoje(), p.data);
     if (dias < 0) {
-      v.replaceChildren(head, vazio('alvo', `A prova de ${fmtCurto(p.data)} já passou`, 'Cadastre a próxima prova para montar um novo plano.', el('button', { class: 'btn primary', onclick: () => { PV.editar = true; renderPlanoProva(); }, text: 'Cadastrar a próxima prova' })));
+      v.replaceChildren(head, vazio('alvo', `A prova de ${fmtCurto(p.data)} já passou`, 'Cadastre a próxima prova para montar um novo plano.', el('button', { class: 'btn primary', onclick: () => { PV.editar = true; renderPlanoProva(); }, text: 'Cadastrar a próxima prova' })), provasAbaixo());
       return;
     }
     registrarHist(p, est.nota);
@@ -230,7 +232,7 @@
       })),
       ts.length > PV.verT ? el('button', { class: 'linkbtn pf-mais', onclick: () => { PV.verT += 12; renderPlanoProva(); }, text: `Mostrar mais (${ts.length - PV.verT} restantes)` }) : null);
     const cardH = el('div', { class: 'card' }, el('h2', { text: 'Evolução da nota prevista' }), grafHist(p));
-    v.replaceChildren(head, topo, el('div', { class: 'cols' }, cardHoje, el('div', { style: 'display:grid;gap:16px' }, cardSem, cardH)), el('div', { style: 'margin-top:16px' }, cardT));
+    v.replaceChildren(head, topo, el('div', { class: 'cols' }, cardHoje, el('div', { style: 'display:grid;gap:16px' }, cardSem, cardH)), el('div', { style: 'margin-top:16px' }, cardT), provasAbaixo());
   }
   // faixa curta na tela inicial
   function faixaProva() {
