@@ -4,6 +4,7 @@
 
   const GQ = { metas: new Map(), sample: null, sampleOk: null, arquivo: null, titulo: '', alvo: 20, job: null, armado: null };
   const LOTE = 4, PARALELO = 2, MAX_TXT = 190000;
+  const FIG_POR_LOTE = 4, FRACAO_IMAGEM = 0.1; // até 4 figuras do PDF por lote; 10% das questões com imagem (prompt do Miguel)
   const QTDS = [10, 20, 30, 50];
   const FATAIS = ['not_granted', 'rate_limited', 'sampling_disabled', 'session_expired', 'capability_disabled', 'capability_removed', 'not_declared'];
   const enc = new TextEncoder();
@@ -12,6 +13,7 @@
   async function prepararSample() {
     try { GQ.sample = await window.claude?.use?.('sample'); } catch { GQ.sample = null; }
     GQ.sampleOk = !!GQ.sample;
+    try { const lim = await GQ.sample?.limits?.(); GQ.imgOk = !!lim?.images; GQ.maxImg = Math.min(FIG_POR_LOTE, lim?.images?.maxCount || FIG_POR_LOTE); } catch { GQ.imgOk = false; }
     if (S.view === 'pdfquiz') renderPdfQuiz();
     if (S.view === 'classificacoes') renderClassif();
     prepararIamImg();
@@ -62,22 +64,109 @@
   }
 
   // ---- PDF -> texto por página ----
-  async function extrairTexto(fonte, onProg) {
+  // comFiguras: também acha as figuras de cada página e devolve o documento aberto (para recortá-las depois)
+  async function extrairTexto(fonte, onProg, comFiguras = false) {
     const lib = await carregarPdfjs();
     const dados = new Uint8Array(await fonte.arrayBuffer());
     const doc = await lib.getDocument({ data: dados, isEvalSupported: false }).promise;
-    const paginas = [];
+    const paginas = [], figs = [];
     for (let i = 1; i <= doc.numPages; i++) {
       const pg = await doc.getPage(i);
       const tc = await pg.getTextContent();
       let t = '';
       for (const it of tc.items) t += (it.str || '') + (it.hasEOL ? '\n' : ' ');
       paginas.push(t.replace(/[ \t ]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{2,}/g, '\n').trim());
+      if (comFiguras) { try { figs.push(...(await figurasDaPagina(lib, pg)).map((f) => ({ p: i, ...f }))); } catch (e) { registrarErro('figuras do PDF', e, false); } }
       pg.cleanup?.();
       onProg?.(i, doc.numPages);
     }
-    try { await doc.destroy(); } catch {}
-    return paginas;
+    if (!comFiguras) { try { await doc.destroy(); } catch {} return paginas; }
+    return { paginas, figs: tirarRepetidas(figs), doc };
+  }
+
+  // ---- figuras do PDF (para as questões com imagem) ----
+  // caixa de cada imagem desenhada na página, em frações da página (0 a 1, origem no canto superior esquerdo)
+  async function figurasDaPagina(lib, pg) {
+    const O = lib.OPS, mult = lib.Util.transform;
+    const vp = pg.getViewport({ scale: 1 }), W = vp.width, H = vp.height;
+    const ops = await pg.getOperatorList();
+    let ctm = vp.transform.slice(); const pilha = [];
+    const caixas = [];
+    for (let i = 0; i < ops.fnArray.length; i++) {
+      const fn = ops.fnArray[i], a = ops.argsArray[i];
+      if (fn === O.save) pilha.push(ctm);
+      else if (fn === O.restore) ctm = pilha.pop() || ctm;
+      else if (fn === O.transform) ctm = mult(ctm, a);
+      else if (fn === O.paintFormXObjectBegin) { pilha.push(ctm); if (Array.isArray(a?.[0]) && a[0].length === 6) ctm = mult(ctm, a[0]); }
+      else if (fn === O.paintFormXObjectEnd) ctm = pilha.pop() || ctm;
+      else if (fn === O.paintImageXObject || fn === O.paintInlineImageXObject || fn === O.paintImageXObjectRepeat) {
+        const pts = [[0, 0], [1, 0], [0, 1], [1, 1]].map(([x, y]) => [ctm[0] * x + ctm[2] * y + ctm[4], ctm[1] * x + ctm[3] * y + ctm[5]]);
+        const xs = pts.map((q) => q[0]), ys = pts.map((q) => q[1]);
+        const c = { x0: Math.max(0, Math.min(...xs)) / W, y0: Math.max(0, Math.min(...ys)) / H, x1: Math.min(W, Math.max(...xs)) / W, y1: Math.min(H, Math.max(...ys)) / H };
+        if (c.x1 > c.x0 && c.y1 > c.y0) caixas.push(c);
+      }
+    }
+    // junta pedaços que se encostam (imagens partidas em faixas)
+    const juntas = [];
+    for (const c of caixas) {
+      const j = juntas.find((x) => c.x0 <= x.x1 + 0.01 && c.x1 >= x.x0 - 0.01 && c.y0 <= x.y1 + 0.01 && c.y1 >= x.y0 - 0.01);
+      if (!j) { juntas.push({ ...c }); continue; }
+      j.x0 = Math.min(j.x0, c.x0); j.y0 = Math.min(j.y0, c.y0); j.x1 = Math.max(j.x1, c.x1); j.y1 = Math.max(j.y1, c.y1);
+    }
+    const area = (c) => (c.x1 - c.x0) * (c.y1 - c.y0);
+    return juntas
+      .filter((c) => (c.x1 - c.x0) * W >= 70 && (c.y1 - c.y0) * H >= 70 && area(c) >= 0.03 && area(c) <= 0.92)
+      .sort((a, z) => area(z) - area(a)).slice(0, 3);
+  }
+  // logotipos e enfeites se repetem no mesmo lugar em várias páginas: saem
+  function tirarRepetidas(figs) {
+    const assin = (f) => [f.x0, f.y0, f.x1, f.y1].map((v) => Math.round(v * 50)).join(',');
+    const conta = new Map(); for (const f of figs) conta.set(assin(f), (conta.get(assin(f)) || 0) + 1);
+    return figs.filter((f) => conta.get(assin(f)) < 3);
+  }
+  const areaFig = (f) => (f.x1 - f.x0) * (f.y1 - f.y0);
+  const figsDoLote = (job, l) => (job.figs || []).filter((f) => f.p >= l.de && f.p <= l.ate)
+    .sort((a, z) => areaFig(z) - areaFig(a)).slice(0, GQ.maxImg || FIG_POR_LOTE)
+    .sort((a, z) => a.p - z.p || a.y0 - z.y0);
+  // 10% das questões (arredondado) com imagem, espalhadas pelos lotes que têm figuras na sua faixa de páginas
+  function distribuirImagens(job, lotes) {
+    for (const l of lotes) l.img = 0;
+    if (!job.figs?.length) return 0;
+    const alvo = Math.round(lotes.reduce((s, l) => s + l.k, 0) * FRACAO_IMAGEM);
+    const com = lotes.map((l) => ({ l, max: Math.min(l.k, 2, figsDoLote(job, l).length) })).filter((x) => x.max > 0);
+    let dados = 0;
+    for (let j = 0; j < alvo && com.length; j++) {
+      const ini = Math.floor(((j + 0.5) * com.length) / alvo) % com.length;
+      for (let t = 0; t < com.length; t++) { const x = com[(ini + t) % com.length]; if (x.l.img < x.max) { x.l.img++; dados++; break; } }
+    }
+    return dados;
+  }
+  // recorta a figura da página renderizada (JPEG de até 1600 px)
+  function recortarFigura(job, f) {
+    const chave = [f.p, f.x0, f.y0].join(':');
+    if (!job.recortes.has(chave)) {
+      const pr = (async () => {
+        const pg = await job.doc.getPage(f.p);
+        const vp1 = pg.getViewport({ scale: 1 });
+        const esc = Math.min(3000 / vp1.width, 4, Math.max(1.5, 1400 / ((f.x1 - f.x0) * vp1.width)));
+        const vp = pg.getViewport({ scale: esc });
+        const cv = document.createElement('canvas'); cv.width = Math.ceil(vp.width); cv.height = Math.ceil(vp.height);
+        const cx = cv.getContext('2d'); cx.fillStyle = '#fff'; cx.fillRect(0, 0, cv.width, cv.height);
+        await pg.render({ canvasContext: cx, viewport: vp }).promise;
+        const m = 0.006, sx = Math.max(0, (f.x0 - m) * cv.width), sy = Math.max(0, (f.y0 - m) * cv.height);
+        const sw = Math.min(cv.width, (f.x1 + m) * cv.width) - sx, sh = Math.min(cv.height, (f.y1 + m) * cv.height) - sy;
+        const r = Math.min(1, 1600 / Math.max(sw, sh));
+        const out = document.createElement('canvas'); out.width = Math.max(1, Math.round(sw * r)); out.height = Math.max(1, Math.round(sh * r));
+        out.getContext('2d').drawImage(cv, sx, sy, sw, sh, 0, 0, out.width, out.height);
+        cv.width = cv.height = 0;
+        const blob = await new Promise((ok) => out.toBlob(ok, 'image/jpeg', 0.86));
+        if (!blob) throw new Error('recorte vazio');
+        return new File([blob], `figura-p${f.p}.jpg`, { type: 'image/jpeg' });
+      })();
+      pr.catch(() => job.recortes.delete(chave));
+      job.recortes.set(chave, pr);
+    }
+    return job.recortes.get(chave);
   }
   // divide o texto em trechos que cabem numa chamada (o PDF inteiro vai junto quando cabe)
   function segmentar(paginas) {
@@ -113,7 +202,13 @@
     return lotes;
   }
 
-  function promptLote(job, l) {
+  function instrucaoImagens(l, figs) {
+    if (!l.img || !figs.length) return '- Imagens: neste lote não há figura do PDF disponível. Não crie questões que dependam de imagem nem cite figuras, exames ou fotos que o aluno não vai ver; deixe "figura": 0 em todas.';
+    const lista = figs.map((f, i) => `Figura ${i + 1} = p. ${f.p}`).join('; ');
+    return `- Imagens: anexei ${figs.length === 1 ? 'uma figura recortada' : figs.length + ' figuras recortadas'} do próprio PDF, nesta ordem: ${lista}. Exatamente ${l.img} ${l.img === 1 ? 'questão deste lote deve' : 'questões deste lote devem'} depender de uma dessas figuras para ser resolvida (interpretar o achado visual para definir diagnóstico, classificação ou conduta). Nessa questão: "figura" = número da figura usada (1 a ${figs.length}); o enunciado diz "Observe a imagem" e NÃO descreve o achado que deve ser identificado; não copie a legenda do PDF se ela entregar a resposta; "achados_imagem" explica o que a imagem mostra e como leva ao gabarito. Use uma figura por questão e não repita a mesma figura em duas questões. Se uma figura for só texto, tabela, logotipo ou estiver ilegível, não a use. Se nenhuma servir de verdade, faça a questão sem imagem, com "figura": 0, em vez de forçar. Nas demais questões, "figura": 0 e "achados_imagem": "".`;
+  }
+
+  function promptLote(job, l, figs = []) {
     const seg = job.segs[Math.min(l.seg, job.segs.length - 1)];
     const cobertos = job.qs.slice(-160).map((q) => `- ${q.tema}: ${q.enunciado.replace(/\s+/g, ' ').slice(0, 110)}…`).join('\n') || '- (nenhuma ainda)';
     const trecho = job.segs.length > 1 ? ` Abaixo está o trecho das páginas ${seg.de}–${seg.ate}.` : '';
@@ -129,7 +224,7 @@ ${seg.pags.map((p) => p.txt).join('\n')}
 Siga integralmente as regras acima. Crie exatamente ${l.k} ${l.k === 1 ? 'questão inédita' : 'questões inéditas'}, com conteúdo tirado principalmente das páginas ${l.de}–${l.ate} do PDF (o restante serve de contexto). O quiz é montado em etapas e, somadas, as questões devem cobrir todo o PDF.
 - Cada questão explora um ponto diferente, priorizando o que mais cai nas bancas citadas. Não repita os pontos já cobertos por outras questões deste quiz:
 ${cobertos}
-- Imagens: este aplicativo recebe só o texto extraído do PDF e ainda não consegue mostrar imagens nas questões geradas. Por enquanto, não crie questões que dependam de imagem nem cite figuras, exames ou fotos que o aluno não vai ver; a regra dos 10% com imagens fica suspensa até o aplicativo exibir imagens.
+${instrucaoImagens(l, figs)}
 - Padrão R+/TE-CBC: caso clínico sempre que o tema permitir, 5 alternativas (A a E) plausíveis e homogêneas, uma única correta. Varie a letra do gabarito entre as questões.
 - "raciocinio": comentário completo, que ensine o tema inteiro desta questão como se substituísse a leitura do PDF (fisiopatologia, diagnóstico, classificação, conduta, valores de corte quando existirem).
 - "analise": uma justificativa para cada letra, A a E, inclusive a correta.
@@ -138,7 +233,7 @@ ${cobertos}
 - "paginas": números das páginas do PDF usadas na questão.
 - Português do Brasil. Texto simples, sem Markdown e sem asteriscos; para listas use linhas que começam com "• "; para destacar um rótulo use "Rótulo: texto".
 Responda SOMENTE com um array JSON de ${l.k} ${l.k === 1 ? 'objeto' : 'objetos'}, sem nenhum texto antes ou depois, neste formato:
-[{"tema":"Tema geral — Subtema específico","nivel":"Difícil","perfil":"Banca cujo estilo a questão reproduz (ex.: USP-SP)","paginas":[12,13],"enunciado":"...","alternativas":{"A":"...","B":"...","C":"...","D":"...","E":"..."},"gabarito":"C","raciocinio":"...","analise":{"A":"...","B":"...","C":"...","D":"...","E":"..."},"perola":"Uma frase de alto rendimento para a prova","pegadinhas":"• ...","resumo":"• ...\\n• ...","apostila":"p. 12 — “...”","evidencias":"• Sabiston, 21ª ed. — ..."}]`;
+[{"tema":"Tema geral — Subtema específico","nivel":"Difícil","perfil":"Banca cujo estilo a questão reproduz (ex.: USP-SP)","paginas":[12,13],"enunciado":"...","alternativas":{"A":"...","B":"...","C":"...","D":"...","E":"..."},"gabarito":"C","raciocinio":"...","analise":{"A":"...","B":"...","C":"...","D":"...","E":"..."},"perola":"Uma frase de alto rendimento para a prova","pegadinhas":"• ...","resumo":"• ...\\n• ...","apostila":"p. 12 — “...”","evidencias":"• Sabiston, 21ª ed. — ...","figura":0,"achados_imagem":""}]`;
   }
 
   function normalizarQ(q, n) {
@@ -156,6 +251,7 @@ Responda SOMENTE com um array JSON de ${l.k} ${l.k === 1 ? 'objeto' : 'objetos'}
       raciocinio: s(q.raciocinio), analise: an, perola: s(q.perola), pegadinhas: s(q.pegadinhas), resumo: s(q.resumo),
       apostila: s(q.apostila), evidencias: s(q.evidencias),
       paginas: (Array.isArray(q.paginas) ? q.paginas : [q.paginas]).map(Number).filter((x) => Number.isFinite(x) && x > 0).slice(0, 8),
+      _fig: Math.trunc(Number(q.figura)) || 0, _achados: s(q.achados_imagem),
     };
   }
 
@@ -176,15 +272,36 @@ Responda SOMENTE com um array JSON de ${l.k} ${l.k === 1 ? 'objeto' : 'objetos'}
   }
 
   async function rodarLote(job, meta, l) {
-    const prompt = promptLote(job, l);
     job.ativos.set(l.inicio, { ...l, chars: 0 }); atualizarJob();
     try {
+      let figs = l.img && job.doc ? figsDoLote(job, l) : [], arquivos = [];
+      if (figs.length) {
+        const prontos = (await Promise.all(figs.map((f) => recortarFigura(job, f).then((a) => ({ f, a }), (e) => { registrarErro('recortar figura', e, false); return null; })))).filter(Boolean);
+        figs = prontos.map((x) => x.f); arquivos = prontos.map((x) => x.a);
+      }
+      const prompt = promptLote(job, l, figs);
       const arr = await GQ.sample.json(prompt, {
-        modelTier: 'complex', signal: job.ctrl.signal, cache: false,
+        modelTier: 'complex', signal: job.ctrl.signal, cache: false, ...(arquivos.length ? { images: arquivos } : {}),
         onText: ({ text }) => { const a = job.ativos.get(l.inicio); if (a) { a.chars = text.length; atualizarJob(); } },
       });
       const brutas = Array.isArray(arr) ? arr : Array.isArray(arr?.questoes) ? arr.questoes : [];
-      const lista = brutas.slice(0, l.k).map((q, i) => normalizarQ(q, l.inicio + i)).filter(Boolean);
+      let lista = brutas.slice(0, l.k).map((q, i) => normalizarQ(q, l.inicio + i)).filter(Boolean);
+      const usadas = new Set();
+      for (const q of lista) {
+        const k = q._fig, achados = q._achados; delete q._fig; delete q._achados;
+        if (!(k >= 1 && k <= figs.length) || usadas.has(k)) continue;
+        usadas.add(k);
+        const f = figs[k - 1];
+        try {
+          const r = await AP.cap.assets.upload(arquivos[k - 1], { type: 'image/jpeg' });
+          q.imagem = { arquivo: '/_blob/' + r.id, asset: r.id, credito: `Figura do PDF “${job.pdf}”, p. ${f.p}.`, tipo: 'clinica' };
+          if (!q.paginas.includes(f.p)) q.paginas.unshift(f.p);
+          if (achados) q.raciocinio = `Achados da imagem: ${achados}\n${q.raciocinio}`;
+        } catch (e) { registrarErro('guardar figura do Quiz de PDF', e, false); q.semFigura = true; }
+      }
+      // questão escrita para uma figura que não pôde ser guardada não tem como ser resolvida: sai
+      lista = lista.filter((q) => !q.semFigura);
+      job.comFig = (job.comFig || 0) + lista.filter((q) => q.imagem).length;
       if (!lista.length) throw { code: 'invalid_json' };
       for (const q of lista) await S.db.doc(`gquestoes/${job.id}__${q.n}`).set({ banco: job.id, ...q });
       job.qs.push(...lista); job.feitos += lista.length;
@@ -206,7 +323,10 @@ Responda SOMENTE com um array JSON de ${l.k} ${l.k === 1 ? 'objeto' : 'objetos'}
       let fonte = arquivo;
       if (!fonte && meta0?.pdfAsset) { const r = await fetch('/_blob/' + meta0.pdfAsset); if (r.ok) fonte = await r.blob(); }
       if (!fonte) throw { msgUser: 'Não encontrei o PDF original deste quiz. Gere um quiz novo anexando o arquivo.' };
-      const paginas = await extrairTexto(fonte, (i, t) => { job.msg = `Lendo o PDF · página ${i} de ${t}`; atualizarJob(); });
+      const querFig = !!(GQ.imgOk && AP.cap.assets);
+      const lido = await extrairTexto(fonte, (i, t) => { job.msg = `Lendo o PDF · página ${i} de ${t}`; atualizarJob(); }, querFig);
+      const paginas = querFig ? lido.paginas : lido;
+      if (querFig) { job.doc = lido.doc; job.figs = lido.figs; job.recortes = new Map(); }
       if (paginas.join('').replace(/\s/g, '').length < 400) throw { msgUser: 'Este PDF quase não tem texto selecionável (parece escaneado). Use um PDF com texto, ou passe o arquivo por OCR antes.' };
       job.segs = segmentar(paginas); job.paginas = paginas.length;
       meta = meta0 ? { ...meta0 } : { id, titulo, pdf: arquivo.name, paginas: paginas.length, total: 0, em: new Date().toISOString(), pdfAsset: null, pendentes: [] };
@@ -226,6 +346,7 @@ Responda SOMENTE com um array JSON de ${l.k} ${l.k === 1 ? 'objeto' : 'objetos'}
       const lotes = completar ? pend.slice() : planejarLotes(job.segs, k, base);
       if (completar) meta.pendentes = [];
       job.alvo = lotes.reduce((s, x) => s + x.k, 0);
+      job.comImagem = distribuirImagens(job, lotes);
       meta.status = 'gerando';
       await salvarMetaGQ(job, meta);
       job.msg = '';
@@ -246,10 +367,12 @@ Responda SOMENTE com um array JSON de ${l.k} ${l.k === 1 ? 'objeto' : 'objetos'}
       if (novo && !meta.total) { try { await S.db.doc('gerados/' + id).delete(); } catch (e) { registrarErro('apagar gerados', e, false); } if (meta.pdfAsset) { try { await S.db.doc('apostilas/' + id).delete(); await AP.cap.assets?.delete(meta.pdfAsset); } catch (e) { registrarErro('apagar PDF do Quiz de PDF', e, false); } AP.uploads.delete(id); } }
       else await salvarMetaGQ(job, meta);
     }
+    try { await job.doc?.destroy(); } catch {}
+    job.doc = null; job.recortes?.clear();
     const feitos = job.feitos;
     GQ.job = null;
     if (meta && feitos) montarBancoGerado(meta, job.qs);
-    if (feitos && !falhas.length && !erro) { toast(`Quiz pronto: ${feitos} questões novas.`); GQ.arquivo = null; GQ.titulo = ''; }
+    if (feitos && !falhas.length && !erro) { toast(`Quiz pronto: ${feitos} questões novas` + (job.comFig ? `, ${job.comFig} com imagem do PDF.` : job.doc === null && job.figs && !job.figs.length ? ' (o PDF não tem figuras para questões com imagem).' : '.')); GQ.arquivo = null; GQ.titulo = ''; }
     else if (erro || falhas.length) { GQ.erro = (feitos ? `${feitos} questões foram criadas. ` : '') + erroGeracao(erro); }
     safeRender(); renderPdfQuiz();
   }
@@ -258,7 +381,11 @@ Responda SOMENTE com um array JSON de ${l.k} ${l.k === 1 ? 'objeto' : 'objetos'}
     const meta = GQ.metas.get(id);
     try {
       const snap = await S.db.collection('gquestoes').where('banco', '==', id).limit(1000).get();
-      for (const d of snap.docs) await S.db.doc('gquestoes/' + d.id).delete();
+      for (const d of snap.docs) {
+        const a = d.data()?.imagem?.asset;
+        if (a && AP.cap.assets) { try { await AP.cap.assets.delete(a); } catch (e) { registrarErro('apagar figura', e, false); } }
+        await S.db.doc('gquestoes/' + d.id).delete();
+      }
       for (const k of [...S.resp.keys()]) if (k.startsWith(id + '__')) { S.resp.delete(k); try { await S.db.doc('respostas/' + k).delete(); } catch (e) { registrarErro('apagar respostas', e, false); } }
       for (const k of [...S.notas.keys()]) if (k.startsWith(id + '__')) { S.notas.delete(k); try { await S.db.doc('notas/' + k).delete(); } catch (e) { registrarErro('apagar notas', e, false); } }
       for (const k of [...S.hl.keys()]) if (k.startsWith(id + '__')) { S.hl.delete(k); try { await S.db.doc('destaques/' + k).delete(); } catch (e) { registrarErro('apagar destaques', e, false); } }
@@ -315,6 +442,7 @@ Responda SOMENTE com um array JSON de ${l.k} ${l.k === 1 ? 'objeto' : 'objetos'}
       el('div', { class: 'gq-f' }, el('span', { class: 'eyebrow', text: 'Quantas questões' }),
         el('div', { class: 'seg four', role: 'group', 'aria-label': 'Quantas questões' }, QTDS.map((n) => el('button', { type: 'button', 'aria-pressed': String(GQ.alvo === n), onclick: () => { GQ.alvo = n; renderPdfQuiz(); }, text: String(n) })))),
       el('details', { class: 'gq-prompt' }, el('summary', { text: 'Prompt usado em todas as gerações' }), el('p', { text: PROMPT_PROFESSOR })),
+      el('p', { class: 'hint', text: GQ.imgOk ? '10% das questões saem com uma figura recortada do próprio PDF (radiografia, tomografia, foto cirúrgica, esquema), quando o PDF tem figuras nas páginas daquele trecho.' : 'Esta visualização do Claude não envia imagens: as questões sairão só com texto.' }),
       el('div', { class: 'gq-go' },
         el('button', { class: 'btn primary', disabled: !f || GQ.sampleOk !== true, onclick: () => {
           const titulo = (GQ.titulo || f.name.replace(/\.pdf$/i, '')).trim();
