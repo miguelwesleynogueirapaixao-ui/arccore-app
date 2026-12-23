@@ -170,9 +170,11 @@ window.__casos = async (T) => {
     T.SIM.lista.delete(s.id); T.go('inicio');
   });
   await t('Questão com ressalva mostra o quadro "Ressalva sobre o gabarito"', async () => {
-    const pv = T.provasLista()[0]; const q = pv.porN.get(3);
+    const pv = T.provasLista().find((b) => b.id === 'prova-iamspe-2026'); const q = pv.porN.get(3);
     ok(q.ressalva && /peso/.test(q.ressalva), 'questão 3 sem ressalva');
     ok(pv.questoes.filter((x) => x.ressalva).length === 9, 'esperava 9 ressalvas');
+    const p25 = T.provasLista().find((b) => b.id === 'prova-iamspe-2025');
+    ok(p25 && p25.total === 60 && p25.questoes.filter((x) => x.ressalva).length === 19, 'IAMSPE 2025: ' + p25?.total);
   });
 
   // ---------- v79: revisão do dia (20 questões; dúvidas e chutes sobem aos poucos até 50%) ----------

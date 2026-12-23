@@ -53,7 +53,7 @@
   function iconeBanco(id) {
     const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
     s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('aria-hidden', 'true');
-    s.innerHTML = ICONE_BANCO[id] || ICONE_GENERICO; return s;
+    s.innerHTML = ICONE_BANCO[id] || (/^prova-/.test(id) ? ICONE_BANCO['prova-iamspe-2026'] : ICONE_GENERICO); return s;
   }
   function cartaoBanco(b) {
     const s = resumoBanco(b);
