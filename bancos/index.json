@@ -328,7 +328,8 @@
    "titulo": "Cirurgia ilustrada",
    "pdf": "Cirurgia_45_questoes_com_imagem_revisado.pdf",
    "arquivo": "bancos/cirurgia-ilustrada.json",
-   "total": 45
+   "total": 45,
+   "aparte": true
   },
   {
    "id": "prova-iamspe-2026",
@@ -340,14 +341,16 @@
     "nome": "IAMSPE 2026",
     "banca": "IAMSPE",
     "ano": 2026
-   }
+   },
+   "aparte": true
   },
   {
    "id": "banco-r1",
    "titulo": "Banco R1",
    "pdf": "MED CIR 01 (hepatologia e HPB) + 02 (esôfago, estômago e duodeno) + 03 (hemorragia digestiva e proctologia) + 04 (abdome agudo e pancreatites) + 05 (hérnias e obstrução intestinal) + 06 (oncologia cirúrgica) + 07 (urologia)",
    "arquivo": "bancos/banco-r1.json",
-   "total": 3178
+   "total": 3178,
+   "aparte": true
   }
  ]
 }

@@ -1659,3 +1659,11 @@ body:has(.tour.rd-fim) .rw, body:has(.tour.rd-fim) .av15 { display: none !import
 .qfig-ov-rod .btn { background: #fff; color: #111; }
 .rrow .rbody .qfig { margin-top: 10px; }
 @media (max-width: 640px) { .qfig-img img { max-height: 46vh; } }
+/* v98: atalho da tela inicial para a aba Outros bancos */
+.home-aparte { display: flex; align-items: center; gap: 12px; width: 100%; margin-top: 18px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.home-aparte:hover { border-color: var(--accent); }
+.home-aparte > svg { width: 22px; height: 22px; flex: none; color: var(--accent); }
+.home-aparte > svg:last-child { width: 18px; height: 18px; color: var(--ink-3); }
+.home-aparte > span { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.home-aparte small { color: var(--ink-3); font-size: 13px; }
+.aparte-txt { color: var(--ink-3); font-size: 14px; margin: 0 0 16px; }

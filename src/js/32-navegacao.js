@@ -1,8 +1,8 @@
   // ---------- navegação ----------
-  const VIEWS = ['inicio', 'busca', 'quiz', 'simulados', 'prova', 'cronograma', 'estatisticas', 'pontofraco', 'anatomia', 'classificacoes', 'iamspe', 'caderno', 'apostilas', 'pdfquiz'];
+  const VIEWS = ['inicio', 'busca', 'quiz', 'simulados', 'prova', 'cronograma', 'estatisticas', 'pontofraco', 'anatomia', 'classificacoes', 'iamspe', 'caderno', 'apostilas', 'pdfquiz', 'aparte'];
   // v63: as telas ficam em 5 grupos (barra principal) com sub-abas; cada grupo lembra a última tela aberta
   const GRUPOS = {
-    estudar: ['quiz', 'simulados'],
+    estudar: ['quiz', 'simulados', 'aparte'],
     revisar: ['cronograma', 'pontofraco', 'caderno'],
     consultar: ['busca', 'anatomia', 'classificacoes', 'apostilas'],
     gerar: ['pdfquiz', 'iamspe'],
@@ -53,6 +53,7 @@
     if (S.view === 'anatomia') renderAnatomia();
     if (S.view === 'classificacoes') renderClassif();
     if (S.view === 'iamspe') renderIam();
+    if (S.view === 'aparte') renderAparte();
     if (S.view === 'apostilas' && nav) renderApostilas(); // dados de respostas não mudam o leitor
     if (S.view === 'pdfquiz' && nav) renderPdfQuiz();
     estadoCorpo(); atualizarEmDiaBtn(); atualizarChama(); atualizarDiaBtn(); atualizarCronoBadge(); atualizarRevdBadge();
