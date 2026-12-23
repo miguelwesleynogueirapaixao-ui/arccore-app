@@ -1,0 +1,3047 @@
+[
+ {
+  "n": 1,
+  "enunciado": "As figuras mostram dois modelos de expansor: A (esquerda) e B (direita). Assinale a INCORRETA:",
+  "alternativas": {
+   "A": "Em A, a válvula é localizada por palpação antes da punção.",
+   "B": "Em A, a válvula deve repousar sobre tecido mole e móvel.",
+   "C": "Em B, a válvula é localizada com dispositivo imantado.",
+   "D": "Em ambos, dor ou isquemia indicam esvaziamento parcial.",
+   "E": "Em ambos, a primeira expansão ocorre após 3 a 4 semanas."
+  },
+  "gabarito": "B",
+  "tema": "Expansores e implantes — Expansores: válvulas",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: A tem tubo conector até a válvula lateral; B tem a válvula na face anterior do próprio dispositivo.\n\nA válvula remota deve ser fixada sobre anteparo rígido, em geral o tórax lateral, para permitir palpação e punção.",
+  "analise": {
+   "A": "Verdadeira.",
+   "C": "Verdadeira.",
+   "D": "Verdadeira.",
+   "E": "Verdadeira, desde que a ferida esteja cicatrizada."
+  },
+  "perola": "Remota = palpar; inclusa = ímã.",
+  "pegadinhas": "A seção 1.11 inicia a expansão em 21 dias: compatível com 3 semanas.",
+  "evidencias": "• Livro: 1.9, p. 134, 139, 146–149 (Figs. 12 e 13).\n• Figura 12, seção 1.9, p. 147.\n• Figura 13, seção 1.9, p. 147.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 1,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/1.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 2,
+  "enunciado": "Dois anos após quadrantectomia e radioterapia, há depressão localizada por falta de parênquima. A pele é suficiente e o CAP está centrado. Na classificação de Berrino, a deformidade é:",
+  "alternativas": {
+   "A": "Tipo I.",
+   "B": "Tipo IIa.",
+   "C": "Tipo III.",
+   "D": "Tipo IIb.",
+   "E": "Tipo IV."
+  },
+  "gabarito": "D",
+  "tema": "Sequelas da cirurgia conservadora — Classificação de Berrino",
+  "nivel": "Intermediária",
+  "raciocinio": "IIb = deficiência localizada de parênquima.",
+  "analise": {
+   "A": "Tipo I é distorção do CAP com fibrose.",
+   "B": "IIa é deficiência localizada de pele.",
+   "C": "III é retração da mama com pele normal, sobretudo em ptose.",
+   "E": "IV é mama severamente irradiada e distorcida."
+  },
+  "perola": "IIa pele, IIb parênquima.",
+  "pegadinhas": "RT no histórico não define tipo IV: é preciso dano severo.",
+  "evidencias": "• Livro: 1.7, p. 101.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 2,
+  "capitulo": 1
+ },
+ {
+  "n": 3,
+  "enunciado": "Paciente em pós-operatório de TRAM monopediculado, com o achado ilustrado. Assinale a INCORRETA:",
+  "alternativas": {
+   "A": "Extensão da excisão de músculo e aponeurose participa da gênese.",
+   "B": "Hérnia verdadeira é menos comum que o abaulamento da parede.",
+   "C": "Taxas de abaulamento são maiores no TRAM livre que no DIEP.",
+   "D": "A inervação muscular residual influencia o resultado da parede.",
+   "E": "Fixar a tela só ao oblíquo externo é suficiente para evitar o quadro."
+  },
+  "gabarito": "E",
+  "tema": "Retalhos livres abdominais — Complicação da área doadora",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Proeminência infraumbilical acima da cicatriz transversal, com umbigo reposicionado: falha da parede na doadora.\n\nA seção 1.11 é explícita: a tela deve ser suturada aos três músculos laterais em conjunto; só no oblíquo externo não previne abaulamento.",
+  "analise": {
+   "A": "Verdadeira.",
+   "B": "Verdadeira: hérnia verdadeira é incomum.",
+   "C": "Verdadeira: 3–10% unilateral e 5–15% bilateral, maiores no TRAM livre.",
+   "D": "Verdadeira: denervação favorece abaulamento."
+  },
+  "perola": "Tela + três músculos laterais + linha contralateral da aponeurose.",
+  "pegadinhas": "Abaulamento não é sinônimo de hérnia.",
+  "evidencias": "• Livro: 1.14, p. 236–237 (Fig. 11); 1.11, p. 185.\n• Figura 11, seção 1.14, p. 237.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 3,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/3.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 4,
+  "enunciado": "O dispositivo da figura foi proposto para reconstrução em tempo único. Sua composição e o motivo de ter perdido força são:",
+  "alternativas": {
+   "A": "Gel no externo e salina no interno; válvula que não pode ser retirada.",
+   "B": "Gel no externo e salina no interno; troca posterior frequente.",
+   "C": "Salina no externo e gel no interno; troca posterior frequente.",
+   "D": "Lúmen único com salina; ruptura frequente durante a expansão.",
+   "E": "Lúmen único com gel; impossibilidade de ajustar o volume."
+  },
+  "gabarito": "B",
+  "tema": "Expansores e implantes — Expansor de Becker",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: A imagem mostra o núcleo escuro crescendo dentro da camada externa.\n\nCompartimento externo com gel e interno com salina. Entre 30% e 68% das pacientes acabam substituindo o dispositivo, o que anula a vantagem.",
+  "analise": {
+   "A": "A válvula é retirada ao final da expansão.",
+   "C": "Compartimentos invertidos.",
+   "D": "É de duplo lúmen.",
+   "E": "É de duplo lúmen e ajustável."
+  },
+  "perola": "Gel fora, salina dentro; 30–68% trocam.",
+  "pegadinhas": "A retirada da válvula pode coincidir com a do CAP ou com a simetrização.",
+  "evidencias": "• Livro: 1.9, p. 135–136 (Fig. 3).\n• Figura 3, seção 1.9, p. 136.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 4,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/4.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 5,
+  "enunciado": "As figuras A (esquerda) e B (direita) mostram retalhos do reto abdominal publicados em 1977 e 1979. O que os distingue do retalho consagrado por Hartrampf em 1982 é:",
+  "alternativas": {
+   "A": "A ausência de músculo; o de Hartrampf inclui o reto.",
+   "B": "A orientação vertical da ilha; a de Hartrampf é transversa infraumbilical.",
+   "C": "O uso dos dois retos; o de Hartrampf usa um.",
+   "D": "A necessidade de microanastomose; o de Hartrampf é pediculado.",
+   "E": "A nutrição pela epigástrica inferior profunda; a de Hartrampf é pela superior."
+  },
+  "gabarito": "B",
+  "tema": "História da reconstrução mamária — Retalhos verticais do reto",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: Em ambos, as linhas do retalho descem paralelas ao eixo do reto.\n\nDrever e Robbins usaram ilha vertical; Hartrampf, Scheflan e Black descreveram a ilha transversa infraumbilical monopediculada.",
+  "analise": {
+   "A": "A e B também incluem o reto.",
+   "C": "O bipediculado foi descrito por Ishii, em 1985.",
+   "D": "Nenhum deles é microcirúrgico.",
+   "E": "Todos esses retalhos são pediculados superiormente."
+  },
+  "perola": "Vertical (Drever, Robbins) → transverso (Hartrampf).",
+  "pegadinhas": "A Figura 19 do livro tem a legenda de Robbins, mas a fonte é de Hartrampf.",
+  "evidencias": "• Livro: 1.2, p. 34–36 (Figs. 17 e 18).\n• Figura 17, seção 1.2, p. 35.\n• Figura 18, seção 1.2, p. 35.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 5,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/5.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 6,
+  "enunciado": "Elevação de retalho de grande dorsal em ilha. Na face profunda, junto à axila, veem-se a artéria do pedículo e um ramo para músculo vizinho. O retalho não alcança o defeito sem tensão. Segundo os autores, a manobra que alonga o pedículo é:",
+  "alternativas": {
+   "A": "Ligar as perfurantes intercostais posteriores e basear o retalho no ramo do serrátil.",
+   "B": "Seccionar o nervo toracodorsal e limitar a dissecção à bifurcação do pedículo.",
+   "C": "Ligar a artéria toracodorsal e nutrir o retalho pelos pedículos lombares.",
+   "D": "Ligar o ramo do serrátil e prosseguir a dissecção até a artéria subescapular.",
+   "E": "Incluir o serrátil no retalho e manter intacta a inserção umeral do músculo."
+  },
+  "gabarito": "D",
+  "tema": "Retalho de grande dorsal — Pedículo do grande dorsal",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: O vaso longitudinal é a toracodorsal rumo ao músculo; o ramo que diverge em direção à parede torácica é o do serrátil.\n\nO ramo do serrátil ancora a toracodorsal. Ligá-lo permite dissecar até a subescapular; a liberação junto ao sulco intertubercular amplia o arco.",
+  "analise": {
+   "A": "Intercostais são pedículos secundários; ligá-las não alonga o pedículo axilar.",
+   "B": "A secção do nervo não é a manobra descrita para ganhar comprimento.",
+   "C": "Inverteria o retalho para pedículos secundários, sem alcance à mama anterior.",
+   "E": "Incluir o serrátil aumenta massa e manter a inserção limita o arco."
+  },
+  "perola": "Toracodorsal ← subescapular. Ramo do serrátil ligado = pedículo mais longo.",
+  "pegadinhas": "Em axila já operada, confirme a perviedade da toracodorsal antes de ligar o ramo.",
+  "evidencias": "• Livro: 1.12, p. 200 (Fig. 6).\n• Figura 6, seção 1.12, p. 200.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 6,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/6.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 7,
+  "enunciado": "Sobre a mastectomia redutora de risco, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "Quimioterapia neoadjuvante aparece como fator de risco para complicações.",
+   "B": "Elimina o risco de câncer quando há preservação do CAP e margem livre.",
+   "C": "Em mama volumosa e ptótica, pode ser precedida de redução.",
+   "D": "Forte história familiar equivale a dois ou mais parentes de primeiro grau.",
+   "E": "Histologia lobular favorece doença bilateral."
+  },
+  "gabarito": "B",
+  "tema": "Mastectomias e reconstrução imediata — Mastectomia redutora de risco",
+  "nivel": "Difícil",
+  "raciocinio": "A proteção é de cerca de 90%, porque a remoção do tecido mamário não é completa.",
+  "analise": {
+   "A": "Verdadeira em alguns estudos.",
+   "C": "Verdadeira: intervalo de três a cinco meses.",
+   "D": "Verdadeira, com câncer de mama ou ovário.",
+   "E": "Verdadeira."
+  },
+  "perola": "Reduz ~90%, não zera.",
+  "pegadinhas": "O termo \"redutora de risco\" substitui \"profilática\" justamente por isso.",
+  "evidencias": "• Livro: 1.8, p. 121–127.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 7,
+  "capitulo": 1
+ },
+ {
+  "n": 8,
+  "enunciado": "Durante a escolha do pedículo, a perfurante B tem o triplo do diâmetro da perfurante A, com pressão, viscosidade e comprimento iguais. Pela relação ilustrada, o fluxo em B será:",
+  "alternativas": {
+   "A": "3 vezes o de A.",
+   "B": "9 vezes o de A.",
+   "C": "16 vezes o de A.",
+   "D": "27 vezes o de A.",
+   "E": "81 vezes o de A."
+  },
+  "gabarito": "E",
+  "tema": "Retalhos de perfurantes — Lei de Poiseuille",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: Na figura, r é o raio e L o comprimento; ao triplicar r, só esse termo muda.\n\nO fluxo varia com a quarta potência do raio: 3⁴ = 81.",
+  "analise": {
+   "A": "Suporia relação linear.",
+   "B": "Suporia relação com o quadrado (área).",
+   "C": "É o resultado para o dobro do diâmetro.",
+   "D": "Suporia relação com o cubo."
+  },
+  "perola": "Fluxo ∝ raio⁴.",
+  "pegadinhas": "16 é o número do livro para o dobro: a questão mudou a razão.",
+  "evidencias": "• Livro: 1.13, p. 213–214 (Fig. 7).\n• Figura 7, seção 1.13, p. 214.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 8,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/8.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 9,
+  "enunciado": "Tumor de 2,5 cm (T2), axila clinicamente negativa. Fez ressecção conservadora com margens livres e receberá radioterapia da mama. Dois linfonodos sentinelas têm metástase. Conduta axilar segundo o capítulo:",
+  "alternativas": {
+   "A": "Esvaziamento dos níveis I e II, por haver mais de um linfonodo.",
+   "B": "Esvaziamento dos níveis I a III, por se tratar de T2.",
+   "C": "Nova pesquisa de sentinela após a radioterapia.",
+   "D": "Dispensar o esvaziamento axilar completo.",
+   "E": "Converter para mastectomia com esvaziamento dos níveis I e II."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia oncológica e oncoplastia — Axila: Z0011",
+  "nivel": "Difícil",
+  "raciocinio": "Perfil do ACOSOG Z0011: T1/T2, conservadora com RT e um ou dois sentinelas positivos; o esvaziamento não melhorou recorrência nem sobrevida.",
+  "analise": {
+   "A": "Níveis I e II são indicados quando o sentinela não é identificado.",
+   "B": "T2 está incluído no estudo.",
+   "C": "Não há essa recomendação.",
+   "E": "Mastectomia não acrescenta sobrevida."
+  },
+  "perola": "1–2 sentinelas + conservadora + RT = sem esvaziamento.",
+  "pegadinhas": "Na mastectomia sem RT o raciocínio do Z0011 não se aplica.",
+  "evidencias": "• Livro: 1.4, p. 60–61.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 9,
+  "capitulo": 1
+ },
+ {
+  "n": 10,
+  "enunciado": "Sobre a reconstrução imediata com matriz dérmica acelular descrita na seção 1.10, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "A secção da origem do peitoral maior não deve ultrapassar a junção condroesternal.",
+   "B": "A face profunda da matriz é posicionada voltada para o músculo peitoral e o implante.",
+   "C": "A sutura em jaquetão sobrepõe o músculo à borda cranial da matriz.",
+   "D": "No Brasil, apenas o xenoenxerto é autorizado para reconstrução mamária.",
+   "E": "A matriz reduz contratura capsular, mas associa-se a mais seroma e infecção."
+  },
+  "gabarito": "B",
+  "tema": "Matriz dérmica acelular — MDA: técnica",
+  "nivel": "Difícil",
+  "raciocinio": "O texto determina que a face profunda da MDA fique voltada para os retalhos cutâneos.",
+  "analise": {
+   "A": "Verdadeira: ultrapassar favorece migração cranial.",
+   "C": "Verdadeira: evita a sutura topo a topo.",
+   "D": "Verdadeira: aloenxerto segue legislação de transplante.",
+   "E": "Verdadeira, conforme as meta-análises citadas."
+  },
+  "perola": "Face profunda → pele. Jaquetão → sobreposição.",
+  "pegadinhas": "A orientação da matriz é detalhe técnico de alta discriminação.",
+  "evidencias": "• Livro: 1.10, p. 153–154, 159–163.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 10,
+  "capitulo": 1
+ },
+ {
+  "n": 11,
+  "enunciado": "Reconstrução bilateral com os dois retalhos da primeira foto. A direção preferencial de transferência e sua justificativa são:",
+  "alternativas": {
+   "A": "Contralateral; facilita o giro e reduz a tensão no pedículo.",
+   "B": "Contralateral; preserva a inervação do reto abdominal.",
+   "C": "Ipsilateral; permite usar um só pedículo para as duas mamas.",
+   "D": "Ipsilateral; evita abaulamento epigástrico e compressão entre pedículos.",
+   "E": "Ipsilateral; dispensa a tela na região infraumbilical."
+  },
+  "gabarito": "D",
+  "tema": "Retalho TRAM — TRAM bilateral",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Foto 1: dois retalhos com pedículos próprios. Fotos 2 e 3: marcação e resultado simétrico.\n\nNo bilateral, a rota ipsilateral evita o cruzamento, que faria um pedículo comprimir o outro e abaularia o epigástrio.",
+  "analise": {
+   "A": "É o raciocínio do unilateral.",
+   "B": "A rota não preserva a inervação.",
+   "C": "São dois pedículos independentes.",
+   "E": "A tela continua necessária, agora fixada nos dois lados."
+  },
+  "perola": "Unilateral: contralateral. Bilateral: ipsilateral.",
+  "pegadinhas": "A regra do unilateral não se transfere ao bilateral.",
+  "evidencias": "• Livro: 1.11, p. 183–185, 188 (Fig. 12).\n• Figura 12, seção 1.11, p. 188.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 11,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/11.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 12,
+  "enunciado": "Comparando micropigmentação (máquina rotativa) e tatuagem (máquina de bobina), assinale a INCORRETA:",
+  "alternativas": {
+   "A": "O pigmento deve ser depositado na derme reticular.",
+   "B": "A pele do grande dorsal responde melhor à tatuagem.",
+   "C": "A necessidade de retoque é avaliada após 40 dias.",
+   "D": "A rotativa permite regular apenas a velocidade.",
+   "E": "A de bobina regula profundidade e potência."
+  },
+  "gabarito": "A",
+  "tema": "Reconstrução do CAP — Pigmentação areolar",
+  "nivel": "Intermediária",
+  "raciocinio": "O pigmento deve ficar na derme papilar; a reticular favorece hipertrofia cicatricial.",
+  "analise": {
+   "B": "Verdadeira: epiderme e camada córnea espessas.",
+   "C": "Verdadeira.",
+   "D": "Verdadeira.",
+   "E": "Verdadeira."
+  },
+  "perola": "Papilar sim, reticular não.",
+  "pegadinhas": "O pigmento vermelho é o mais alergênico.",
+  "evidencias": "• Livro: 1.16, p. 264–266.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 12,
+  "capitulo": 1
+ },
+ {
+  "n": 13,
+  "enunciado": "Nove anos após reconstrução com implante texturizado, a paciente apresenta seroma volumoso e persistente. O perfil descrito no capítulo para a neoplasia a ser investigada é:",
+  "alternativas": {
+   "A": "Células T, ALK positivo, CD30 positivo.",
+   "B": "Células T, ALK negativo, CD30 positivo.",
+   "C": "Células B, ALK negativo, CD30 positivo.",
+   "D": "Células B, CD20 positivo, CD30 negativo.",
+   "E": "Células T, ALK positivo, CD30 negativo."
+  },
+  "gabarito": "B",
+  "tema": "Momento da reconstrução — BIA-ALCL",
+  "nivel": "Intermediária",
+  "raciocinio": "O BIA-ALCL é linfoma de células T, ALK negativo e CD30 positivo; seroma persistente tardio é a pista.",
+  "analise": {
+   "A": "O ALK é negativo.",
+   "C": "A linhagem é T.",
+   "D": "Sugere outro linfoma.",
+   "E": "Marcadores invertidos."
+  },
+  "perola": "Seroma tardio = pense em T, ALK−, CD30+.",
+  "pegadinhas": "A incidência é parecida em aumento estético e em reconstrução.",
+  "evidencias": "• Livro: 1.6, p. 92.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 13,
+  "capitulo": 1
+ },
+ {
+  "n": 14,
+  "enunciado": "Marcação de retalho local para neopapila, com medidas substituídas por X, Y e Z. A alternativa que traz as dimensões e a função corretas é:",
+  "alternativas": {
+   "A": "X = 12–14 mm; Y = 20–22 mm; Z = 10–12 mm; a área tracejada é descolada para formar a papila.",
+   "B": "X = 20–22 mm; Y = 10–12 mm; Z = 12–14 mm; a área tracejada não é descolada e nutre o retalho.",
+   "C": "X = 20–22 mm; Y = 12–14 mm; Z = 10–12 mm; a área tracejada é ressecada como compensação.",
+   "D": "X = 10–12 mm; Y = 12–14 mm; Z = 20–22 mm; a área tracejada não é descolada e nutre o retalho.",
+   "E": "X = 20–22 mm; Y = 10–12 mm; Z = 12–14 mm; a área tracejada recebe o enxerto de aréola."
+  },
+  "gabarito": "B",
+  "tema": "Reconstrução do CAP — Skate-flap",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: X mede o braço horizontal, Y a altura e Z a base do pedículo.\n\nNo skate-flap, braços de 20–22 mm, altura de 10– 12 mm e base de 12–14 mm. A base não descolada mantém o pedículo.",
+  "analise": {
+   "A": "Medidas permutadas e função errada.",
+   "C": "Y e Z trocados; a base não é ressecada.",
+   "D": "X, Y e Z trocados.",
+   "E": "Medidas certas, função errada."
+  },
+  "perola": "Braço 20–22, altura 10–12, base 12–14.",
+  "pegadinhas": "B e E têm as mesmas medidas: decide a função da base.",
+  "evidencias": "• Livro: 1.16, p. 259–260 (Fig. 3).\n• Figura 3, seção 1.16, p. 260.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 14,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/14.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 15,
+  "enunciado": "Sobre a escolha da técnica após falha de reconstrução, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "A lipoenxertia pode atenuar alterações da radiodermite.",
+   "B": "Falha de implante após radioterapia impõe tecido autólogo.",
+   "C": "Falha de retalho em mama irradiada é resgatada com expansor e implante.",
+   "D": "Falha de retalho sem radioterapia permite tentar aloplástico.",
+   "E": "Radioterapia há menos de dois anos piora o prognóstico do aloplástico."
+  },
+  "gabarito": "C",
+  "tema": "Reconstrução de resgate — Reconstrução de resgate",
+  "nivel": "Difícil",
+  "raciocinio": "Em falha autóloga com radioterapia, o texto recomenda nova tentativa com tecidos autólogos.",
+  "analise": {
+   "A": "Verdadeira: efeito regenerativo.",
+   "B": "Verdadeira.",
+   "D": "Verdadeira.",
+   "E": "Verdadeira."
+  },
+  "perola": "Irradiada: autólogo, mesmo na segunda vez.",
+  "pegadinhas": "A radioterapia pesa mais na decisão que o tipo da primeira reconstrução.",
+  "evidencias": "• Livro: 1.15, p. 243–248.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 15,
+  "capitulo": 1
+ },
+ {
+  "n": 16,
+  "enunciado": "Paciente fez quimioterapia neoadjuvante e tem indicação de radioterapia após a mastectomia. Pelo algoritmo do MSKCC reproduzido no capítulo, a sequência é:",
+  "alternativas": {
+   "A": "Mastectomia com expansor 4 semanas após a QT; RT com 8 semanas; reconstrução definitiva com 6 meses.",
+   "B": "Mastectomia com prótese 2 semanas após a QT; RT com 4 semanas; troca da prótese com 6 meses.",
+   "C": "Mastectomia com expansor 8 semanas após a QT; RT com 4 semanas; reconstrução definitiva com 3 meses.",
+   "D": "Mastectomia com expansor 4 semanas após a QT; troca pela prótese com 4 semanas; RT 4 semanas depois.",
+   "E": "Mastectomia sem reconstrução; RT com 8 semanas; expansor com 6 meses."
+  },
+  "gabarito": "A",
+  "tema": "Momento da reconstrução — Sequência expansor–RT",
+  "nivel": "Difícil",
+  "raciocinio": "Com QT neoadjuvante, irradia-se o expansor: 4 semanas, 8 semanas e 6 meses.",
+  "analise": {
+   "B": "O algoritmo não usa prótese direta nessa rota.",
+   "C": "Inverte 4 e 8 semanas.",
+   "D": "A troca seguida de RT é da rota com QT adjuvante (Fig. 3).",
+   "E": "O algoritmo mantém reconstrução com expansor."
+  },
+  "perola": "Neoadjuvante → irradia expansor. Adjuvante → irradia prótese.",
+  "pegadinhas": "O alvo irradiado muda conforme o momento da quimioterapia.",
+  "evidencias": "• Livro: 1.6, p. 93 (Figs. 3 e 4).\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 16,
+  "capitulo": 1
+ },
+ {
+  "n": 17,
+  "enunciado": "Recidiva dois anos após quadrantectomia e radioterapia. Foi feita mastectomia de resgate não poupadora de pele. A reconstrução total mais indicada, segundo a autora, é:",
+  "alternativas": {
+   "A": "Implante direto em plano submuscular isolado.",
+   "B": "Lipoenxertia em sessão única.",
+   "C": "Expansor de tecido isolado.",
+   "D": "Toracodorsal lateral bilobado.",
+   "E": "Latíssimo do dorso associado a implante."
+  },
+  "gabarito": "E",
+  "tema": "Sequelas da cirurgia conservadora — Recidiva após conservadora",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: A mama tratada recebe ilha dorsal; a oposta foi simetrizada com prótese submuscular.\n\nEm tecido irradiado, expansores ou próteses isolados devem ser evitados; latíssimo associado a aloplástico é a melhor opção.",
+  "analise": {
+   "A": "Também é aloplástico isolado em leito irradiado.",
+   "B": "Não é a recomendação da seção para reconstrução total nesse caso.",
+   "C": "Aloplástico isolado deve ser evitado após RT.",
+   "D": "Repara perdas parciais."
+  },
+  "perola": "Resgate irradiado: músculo + implante.",
+  "pegadinhas": "É para este momento que se poupa o latíssimo na primeira cirurgia.",
+  "evidencias": "• Livro: 1.7, p. 115 (Fig. 18).\n• Figura 18, seção 1.7, p. 115.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 17,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/17.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 18,
+  "enunciado": "Campo operatório de reconstrução autóloga: ilha infraumbilical ligada a pedículo muscular cranial. Sobre este retalho, é correto afirmar:",
+  "alternativas": {
+   "A": "É nutrido pelos epigástricos superiores; a fita de aponeurose protege o músculo do estiramento.",
+   "B": "É nutrido pelos epigástricos inferiores profundos; a fita de aponeurose é usada como tela.",
+   "C": "É nutrido pelos epigástricos superiores; a perfusão infraumbilical supera a do TRAM livre.",
+   "D": "É nutrido pelos epigástricos inferiores superficiais; não há risco para a parede.",
+   "E": "É nutrido pelos epigástricos superiores; na unilateral, o pedículo preferido é o ipsilateral."
+  },
+  "gabarito": "A",
+  "tema": "Retalho TRAM — TRAM pediculado",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: O afastador expõe o descolamento até o xifoide, com o pedículo muscular subindo; a ilha segue ligada ao abdômen.\n\nNo pediculado, os inferiores são ligados e o fluxo vem dos superiores. A fita de aponeurose de 2 cm limita a distensão do músculo.",
+  "analise": {
+   "B": "Inferiores profundos nutrem TRAM livre e DIEP.",
+   "C": "A pele infraumbilical é mais bem perfundida pelos inferiores.",
+   "D": "Descreve o SIEA.",
+   "E": "Na unilateral, prefere-se o contralateral; ipsilateral na bilateral."
+  },
+  "perola": "Pediculado = superior; livre = inferior.",
+  "pegadinhas": "C e E começam certas e erram na segunda metade.",
+  "evidencias": "• Livro: 1.11, p. 181–183; 1.14, p. 226–229 (Fig. 1).\n• Figura 1, seção 1.14, p. 227.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 18,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/18.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 19,
+  "enunciado": "Paciente BRCA-1 com reconstrução pré-peitoral e cobertura parcial por matriz. No resultado (segunda foto), nota-se ondulação na porção medial. O achado chama-se:",
+  "alternativas": {
+   "A": "Bottoming out.",
+   "B": "Animação do implante.",
+   "C": "Contratura capsular Baker III.",
+   "D": "Rippling.",
+   "E": "Simastia."
+  },
+  "gabarito": "D",
+  "tema": "Mastectomias e reconstrução imediata — Reconstrução pré-peitoral",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Observe as dobras finas no contorno medial da mama reconstruída.\n\nO rippling é a ondulação visível do implante, mais frequente no plano pré-peitoral, pela cobertura mais fina.",
+  "analise": {
+   "A": "É a descida do implante abaixo do sulco.",
+   "B": "É a deformidade pela contração do peitoral, típica do plano submuscular.",
+   "C": "Traria endurecimento e distorção, não ondulação isolada.",
+   "E": "É a perda da separação entre as mamas na linha média."
+  },
+  "perola": "Pré-peitoral: mais rippling, sem animação.",
+  "pegadinhas": "A cobertura foi parcial porque só autorizaram matriz de tamanho menor.",
+  "evidencias": "• Livro: 1.8, p. 127–128 (Fig. 9); 1.9, p. 145.\n• Figura 9, seção 1.8, p. 128.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 19,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/19.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 20,
+  "enunciado": "Na foto, o grande dorsal foi rebatido e um músculo vizinho permaneceu no leito. Para evitar elevar esse vizinho junto com o retalho, a dissecção deve ser feita:",
+  "alternativas": {
+   "A": "Pelo plano subcutâneo, sem expor o músculo.",
+   "B": "Pela inserção umeral, de cranial para caudal.",
+   "C": "Pela borda lateral do grande dorsal.",
+   "D": "Pela borda medial, junto à fáscia toracolombar.",
+   "E": "Pela crista ilíaca, em plano subperiosteal."
+  },
+  "gabarito": "C",
+  "tema": "Retalho de grande dorsal — Elevação do grande dorsal",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: O músculo elevado está à esquerda; no leito aparecem as digitações preservadas.\n\nNa relação com o serrátil, a dissecção pela borda lateral do grande dorsal previne a inclusão do serrátil.",
+  "analise": {
+   "A": "É o plano anterior; o serrátil é profundo.",
+   "B": "A inserção é tratada ao final, se necessário.",
+   "D": "Não define o plano com o serrátil.",
+   "E": "As origens são incisadas, mas não resolvem o plano com o serrátil."
+  },
+  "perola": "Borda lateral = plano entre latíssimo e serrátil.",
+  "pegadinhas": "O vizinho a preservar é o serrátil anterior, não o oblíquo externo.",
+  "evidencias": "• Livro: 1.12, p. 199 (Fig. 5).\n• Figura 5, seção 1.12, p. 199.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 20,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/20.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 21,
+  "enunciado": "Quadrantectomia superior com radioterapia e falta apenas de volume, tratada tardiamente com prótese bilateral. Para \"controle de danos\", a autora recomenda, na mama irradiada:",
+  "alternativas": {
+   "A": "Plano subglandular e capsulotomia preventiva.",
+   "B": "Plano pré-peitoral com matriz e mamoplastia em T.",
+   "C": "Plano subglandular e CAP reposicionado por pedículo inferior.",
+   "D": "Plano submuscular e CAP reposicionado só por desepidermização.",
+   "E": "Plano submuscular e rotação ampla do parênquima."
+  },
+  "gabarito": "D",
+  "tema": "Sequelas da cirurgia conservadora — Implante em mama irradiada",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: Aos dois anos, a prótese direita está deslocada para cima, como o texto descreve.\n\nPlano submuscular, manipulação mínima e, se for preciso mover o CAP, apenas desepidermização, sem atingir planos profundos.",
+  "analise": {
+   "A": "Não há essa orientação.",
+   "B": "Não é a recomendação e aumenta a agressão tecidual.",
+   "C": "O pedículo exige incisões profundas em tecido irradiado.",
+   "E": "A manipulação deve ser mínima."
+  },
+  "perola": "Irradiada: mexer pouco e só na pele.",
+  "pegadinhas": "A simetrização usa prótese no mesmo plano do outro lado.",
+  "evidencias": "• Livro: 1.7, p. 104–105, 116 (Fig. 3).\n• Figura 3, seção 1.7, p. 105.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 21,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/21.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 22,
+  "enunciado": "Quatro candidatas não fumantes, com subcutâneo infraumbilical adequado, foram medidas (distâncias xifoide–umbigo e umbigo–púbis). Uma quinta tem cicatriz subcostal. A melhor doadora para TRAM pediculado, segundo o autor, é a que apresenta:",
+  "alternativas": {
+   "A": "Xifoide–umbigo 20 cm e umbigo–púbis 12 cm, sem cicatrizes.",
+   "B": "Xifoide–umbigo 16 cm e umbigo–púbis 14 cm, sem cicatrizes.",
+   "C": "Xifoide–umbigo 15 cm e umbigo–púbis 15 cm, sem cicatrizes.",
+   "D": "Xifoide–umbigo 20 cm e umbigo–púbis 12 cm, com cicatriz de Kocher.",
+   "E": "Xifoide–umbigo 17 cm e umbigo–púbis 13 cm, sem cicatrizes."
+  },
+  "gabarito": "A",
+  "tema": "Retalho TRAM — Seleção para TRAM",
+  "nivel": "Difícil",
+  "raciocinio": "O segmento supraumbilical deve ser longo (≥ 1,6 × o infraumbilical) para cobrir o abdômen: 20/12 = 1,67.",
+  "analise": {
+   "A": "Correta: 1,67.",
+   "B": "16/14 = 1,14: umbigo alto.",
+   "C": "15/15 = 1,0: umbigo alto.",
+   "D": "Relação boa, mas a cicatriz de Kocher é critério de exclusão.",
+   "E": "17/13 = 1,31: umbigo alto."
+  },
+  "perola": "Umbigo baixo = boa doadora.",
+  "pegadinhas": "A relação avalia pele; o volume depende da espessura do subcutâneo.",
+  "evidencias": "• Livro: 1.11, p. 179–180.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 22,
+  "capitulo": 1
+ },
+ {
+  "n": 23,
+  "enunciado": "Mastectomizada à direita, com hipertrofia contralateral e múltiplas comorbidades. O polo inferior da mama esquerda foi transferido como na imagem. A vascularização desse retalho provém de:",
+  "alternativas": {
+   "A": "Perfurantes intercostais anteriores do 5º ao 8º espaço esquerdo.",
+   "B": "Segunda e terceira perfurantes da mamária interna esquerda.",
+   "C": "Quarta e quinta perfurantes da mamária interna esquerda.",
+   "D": "Ramos mamários da artéria torácica lateral esquerda.",
+   "E": "Ramo peitoral da artéria toracoacromial esquerda."
+  },
+  "gabarito": "C",
+  "tema": "Retalhos de perfurantes — IMAP propeller",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: O retalho está preso medialmente, junto ao esterno, e gira para o lado mastectomizado.\n\nA bipartição usa o polo inferior como propeller sobre a 4ª e a 5ª IMAP, aproveitando o tecido que a mamoplastia desprezaria.",
+  "analise": {
+   "A": "Intercostais anteriores nutrem o AICAP, abaixo do sulco.",
+   "B": "A 2ª é a mais usada no tórax anteromedial, não neste retalho.",
+   "D": "Pedículo lateral não permitiria cruzar a linha média assim.",
+   "E": "Esse ramo nutre o peitoral maior."
+  },
+  "perola": "IMAP: 2ª no tórax, 4ª + 5ª na bipartição.",
+  "pegadinhas": "A 2ª perfurante é a resposta \"automática\" e aqui está errada.",
+  "evidencias": "• Livro: 1.13, p. 222–224 (Figs. 20–22).\n• Figura 21A, seção 1.13, p. 224.\n• Figura 21B, seção 1.13, p. 224.\n• Figura 22, seção 1.13, p. 224.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 23,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/23.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 24,
+  "enunciado": "Defeito no quadrante inferior externo de mama não doadora. No projeto do Hospital Pérola Byington, o retalho toracodorsal lateral foi adaptado para esse local por meio de:",
+  "alternativas": {
+   "A": "Inclusão do serrátil para alongar o pedículo.",
+   "B": "Base voltada para a região inferior da mama.",
+   "C": "Associação de tela ao longo do sulco.",
+   "D": "Conversão para retalho livre toracodorsal.",
+   "E": "Base voltada para a região superior da mama."
+  },
+  "gabarito": "E",
+  "tema": "Sequelas da cirurgia conservadora — Base do toracodorsal lateral",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: O defeito é inferior e a cicatriz doadora sobe pela lateral.\n\nCom a base voltada para a região superior da mama, no nível da linha axilar anterior, alcança o inferior externo e o inferior central.",
+  "analise": {
+   "A": "Não há músculo no retalho.",
+   "B": "É a configuração para superiores e central.",
+   "C": "Não descrita.",
+   "D": "O retalho é locorregional."
+  },
+  "perola": "Base inferior → sobe; base superior → desce.",
+  "pegadinhas": "A base fica sempre na linha axilar anterior: muda a orientação.",
+  "evidencias": "• Livro: 1.7, p. 112–114 (Fig. 16).\n• Figura 16, seção 1.7, p. 114.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 24,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/24.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 25,
+  "enunciado": "O procedimento usou tecido da mama contralateral para criar a neopapila. Sobre a técnica, assinale a correta:",
+  "alternativas": {
+   "A": "Exige doadora ≥ 9 mm e retira 40–50% de sua base.",
+   "B": "Exige doadora ≥ 13 mm e retira 20–25% de seu segmento distal.",
+   "C": "Dispensa desepitelização do leito, pois o enxerto é composto.",
+   "D": "Crosta no 10º dia confirma perda e indica troca do enxerto.",
+   "E": "Exige doadora ≥ 13 mm e retira 40–50% de seu segmento distal."
+  },
+  "gabarito": "E",
+  "tema": "Reconstrução do CAP — Enxerto composto de papila",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Enxerto circular suturado no ponto de maior projeção, junto à cicatriz marcada.\n\nPapilas ≥ 13 mm cedem 40–50% do segmento distal, com incisão em W; o leito é desepitelizado e recebe curativo compressivo.",
+  "analise": {
+   "A": "9 mm é a altura média; retira-se a parte distal.",
+   "B": "A fração está errada.",
+   "C": "O leito precisa ser desepitelizado.",
+   "D": "Crosta entre 10 e 14 dias é esperada."
+  },
+  "perola": "≥ 13 mm, 40–50%, distal, W.",
+  "pegadinhas": "9 mm (média) × 13 mm (mínimo da doadora).",
+  "evidencias": "• Livro: 1.16, p. 257–258 (Fig. 2).\n• Figura 2, seção 1.16, p. 258.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 25,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/25.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 26,
+  "enunciado": "Paciente com tumor HER-2 positivo de 3 cm, hipertensa e com fração de ejeção reduzida. O esquema adjuvante mais coerente com o capítulo é:",
+  "alternativas": {
+   "A": "Docetaxel e ciclofosfamida sem terapia anti-HER-2.",
+   "B": "Doxorrubicina e ciclofosfamida seguidas de paclitaxel e trastuzumabe.",
+   "C": "Trastuzumabe isolado por três meses.",
+   "D": "Docetaxel, carboplatina e trastuzumabe, com trastuzumabe até um ano.",
+   "E": "Tamoxifeno isolado por cinco anos."
+  },
+  "gabarito": "D",
+  "tema": "Tratamento adjuvante — HER-2 e cardiotoxicidade",
+  "nivel": "Difícil",
+  "raciocinio": "TCH (docetaxel, carboplatina, trastuzumabe) é eficaz e tem menor cardiotoxicidade; antraciclina deve ser evitada em risco cardíaco.",
+  "analise": {
+   "A": "Omite o trastuzumabe.",
+   "B": "Contém antraciclina.",
+   "C": "A duração citada é de um ano, em geral após quimioterapia.",
+   "E": "Não trata a via HER-2."
+  },
+  "perola": "Risco cardíaco → TCH.",
+  "pegadinhas": "Trastuzumabe também exige vigilância cardíaca; o ganho do TCH é retirar a antraciclina.",
+  "evidencias": "• Livro: 1.5, p. 66.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 26,
+  "capitulo": 1
+ },
+ {
+  "n": 27,
+  "enunciado": "Paciente com mama ptótica e CAP muito abaixo do sulco fará mastectomia com retirada do CAP e expansor. Entre as opções, a que retira muita pele e deixa a cicatriz no sulco, com boa segurança dos retalhos, é:",
+  "alternativas": {
+   "A": "Incisões A ou B, com segurança equivalente.",
+   "B": "Incisões B ou C, com segurança equivalente.",
+   "C": "Incisão B, em T invertido.",
+   "D": "Incisão A, periareolar ou em fuso.",
+   "E": "Incisão C, de Thorek."
+  },
+  "gabarito": "E",
+  "tema": "Expansores e implantes — Incisões sem preservar o CAP",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: A: fuso curto ao redor da aréola. B: T. C: fuso largo que alcança o sulco.\n\nA incisão de Thorek (C) retira grande quantidade de pele com o CAP baixo e termina no sulco, com retalhos seguros.",
+  "analise": {
+   "A": "O T invertido tem risco vascular maior.",
+   "B": "A segurança de C é superior.",
+   "C": "Retira muita pele, mas ameaça a vascularização dos retalhos.",
+   "D": "Retira pouca pele e não termina no sulco."
+  },
+  "perola": "CAP muito baixo + sem preservação = Thorek.",
+  "pegadinhas": "T invertido e Thorek retiram muita pele: a diferença é a vascularização.",
+  "evidencias": "• Livro: 1.9, p. 140 (Fig. 5).\n• Figura 5, seção 1.9, p. 140.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 27,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/27.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 28,
+  "enunciado": "Na confecção do novo sítio umbilical, com incisão em V invertido, o autor recomenda deixar 0,5 cm de gordura no retalho. O objetivo é:",
+  "alternativas": {
+   "A": "Evitar desvio do umbigo da linha média.",
+   "B": "Preservar os vasos epigástricos superiores.",
+   "C": "Permitir a drenagem pelo umbigo.",
+   "D": "Reduzir a tensão na cicatriz suprapúbica.",
+   "E": "Evitar exposição da tela."
+  },
+  "gabarito": "E",
+  "tema": "Retalho TRAM — Onfaloplastia no TRAM",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Foto 1: marca em V; foto 2: umbigo exteriorizado; foto 3: sutura com o vértice na base.\n\nA lipectomia em cone não deve atingir a derme; a camada de 0,5 cm evita exposição da tela.",
+  "analise": {
+   "A": "O desvio é tratado fixando o pedículo umbilical à tela.",
+   "B": "Esses vasos seguem com o músculo transferido.",
+   "C": "O dreno sai na área suprapúbica.",
+   "D": "Isso se obtém com a sutura da fáscia superficial."
+  },
+  "perola": "0,5 cm de gordura protege a tela.",
+  "pegadinhas": "Na TRAM unilateral, fixar o umbigo à tela compensa o desvio.",
+  "evidencias": "• Livro: 1.11, p. 186–187 (Fig. 10).\n• Figura 10, seção 1.11, p. 187.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 28,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/28.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 29,
+  "enunciado": "Prótese imediata seguida de radioterapia. A primeira foto mostra a evolução; a segunda, a correção. O diagnóstico e o procedimento realizado foram:",
+  "alternativas": {
+   "A": "Rotação de implante anatômico; reposicionamento.",
+   "B": "BIA-ALCL; capsulectomia sem reconstrução.",
+   "C": "Contratura capsular; retalho de grande dorsal com prótese.",
+   "D": "Bottoming out; troca por implante de menor volume e reforço do sulco.",
+   "E": "Animação; mudança para o plano pré-peitoral."
+  },
+  "gabarito": "C",
+  "tema": "Retalho de grande dorsal — Contratura após radioterapia",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: A mama direita está elevada, arredondada e com polo inferior vazio.\n\nContratura capsular com perda do polo inferior, tratada com latíssimo do dorso e prótese.",
+  "analise": {
+   "A": "Não explica a mama alta e retraída após RT.",
+   "B": "Não há seroma tardio nem essa conduta no caso.",
+   "D": "A mama está alta, não baixa.",
+   "E": "A foto mostra deformidade fixa, em mama irradiada."
+  },
+  "perola": "RT + implante → contratura → tecido autólogo.",
+  "pegadinhas": "A radioterapia leva pelo menos um terço a reoperar por Baker III/IV.",
+  "evidencias": "• Livro: 1.12, p. 206 (Fig. 16); 1.15, p. 246–247.\n• Figura 16, seção 1.12, p. 206.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 29,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/29.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 30,
+  "enunciado": "No retalho esquematizado, tecido do polo inferior alcança um defeito superior por túnel intramamário. O pedículo está localizado:",
+  "alternativas": {
+   "A": "Na parede torácica, 4º a 6º espaços, linha hemiclavicular.",
+   "B": "Na parede torácica, 2º e 3º espaços, linha paraesternal.",
+   "C": "Na derme periareolar, em sentido cranial.",
+   "D": "Na margem lateral da mama, junto ao serrátil.",
+   "E": "Na linha axilar anterior, por perfurantes laterais."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia oncológica e oncoplastia — Pedículo do plug flap",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: A ilha está marcada embaixo do CAP e reaparece no local do tumor.\n\nO retalho é isolado do tecido mamário em todos os lados e mantido por vasos do 4º, 5º e 6º espaços intercostais, na linha hemiclavicular.",
+  "analise": {
+   "B": "É a região das perfurantes usuais da mamária interna.",
+   "C": "Seria pedículo superior de mamoplastia.",
+   "D": "Lembra o retalho de Grisotti, preso lateralmente.",
+   "E": "É a base do toracodorsal lateral."
+  },
+  "perola": "Ilhado e profundo: 4º, 5º e 6º EIC.",
+  "pegadinhas": "Por ser ilhado, alcança mais que o Grisotti.",
+  "evidencias": "• Livro: 1.4, p. 54; 1.7, p. 109 (Fig. 8).\n• Figura 8, seção 1.4, p. 54.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 30,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/30.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 31,
+  "enunciado": "Após isolar o TRAM unilateral, o cirurgião resseca a extremidade contralateral ao pedículo, centímetro a centímetro. O sinal de parada e o limite usual aproveitável são:",
+  "alternativas": {
+   "A": "Sangramento vermelho escarlate; até 4–5 cm além da linha média.",
+   "B": "Sangramento escuro; até 4–5 cm além da linha média.",
+   "C": "Enchimento capilar rápido; até 10 cm além da linha média.",
+   "D": "Ausência de sangramento; exatamente na linha média.",
+   "E": "Sangramento vermelho escarlate; até a extremidade do flanco contralateral."
+  },
+  "gabarito": "A",
+  "tema": "Retalho TRAM — Limites do TRAM unilateral",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: A segunda montagem mostra o retalho já reduzido antes de subir ao tórax.\n\nResseca-se até sangramento vermelho escarlate. Em geral, o lado contralateral é viável até 4–5 cm da linha média.",
+  "analise": {
+   "B": "Sangue escuro indica congestão.",
+   "C": "O critério e a distância não são os do texto.",
+   "D": "Ausência indica isquemia.",
+   "E": "Essa zona é mal perfundida pelo pedículo."
+  },
+  "perola": "Cortar até o vermelho vivo.",
+  "pegadinhas": "Depois da transferência, aguarda-se cinco minutos e repete-se o teste no lado do pedículo.",
+  "evidencias": "• Livro: 1.11, p. 183 (Fig. 5).\n• Figura 5, seção 1.11, p. 181.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 31,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/31.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 32,
+  "enunciado": "Tumor alto no quadrante superior interno de mama doadora, reconstruído como na imagem. Esse quadrante é chamado \"terra de ninguém\". A principal desvantagem da técnica usada é:",
+  "alternativas": {
+   "A": "Cicatriz em T, com alto risco de necrose do CAP.",
+   "B": "Impossibilidade de simetrizar a mama oposta.",
+   "C": "Cicatriz em S, longa, em área exposta pelas roupas.",
+   "D": "Perda da sensibilidade por secção do nervo toracodorsal.",
+   "E": "Consumo do latíssimo, que faltará no resgate."
+  },
+  "gabarito": "C",
+  "tema": "Sequelas da cirurgia conservadora — Rotação de matriz",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: A linha cicatricial cruza o polo superior medial da mama tratada.\n\nA rotação de matriz mobiliza a metade superior e lateral da glândula e deixa cicatriz em S, longa, na área mais exposta pelas roupas.",
+  "analise": {
+   "A": "O T é das mamoplastias clássicas.",
+   "B": "A oposta é manipulada na maioria dos casos.",
+   "D": "Esse nervo é motor e não participa.",
+   "E": "A técnica usa apenas tecido mamário."
+  },
+  "perola": "Superior interno alto → rotação de matriz → S.",
+  "pegadinhas": "A cicatriz tende a melhorar após alguns anos, segundo a autora.",
+  "evidencias": "• Livro: 1.7, p. 110 (Fig. 12).\n• Figura 12, seção 1.7, p. 110.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 32,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/32.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 33,
+  "enunciado": "No corte esquemático, três vasos que alcançam o subcutâneo estão numerados. A classificação correta, na ordem 1, 2 e 3, é:",
+  "alternativas": {
+   "A": "Septocutâneo, musculocutâneo e cutâneo direto.",
+   "B": "Musculocutâneo, cutâneo direto e septocutâneo.",
+   "C": "Cutâneo direto, septocutâneo e musculocutâneo.",
+   "D": "Cutâneo direto, musculocutâneo e septocutâneo.",
+   "E": "Septocutâneo, cutâneo direto e musculocutâneo."
+  },
+  "gabarito": "C",
+  "tema": "Retalhos de perfurantes — Perfurantes: tipos",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Siga cada vaso da artéria principal até a derme. O 1 cruza só a fáscia; o 2 sobe no intervalo entre dois ventres; o 3 entra no ventre e emite dois ramos cutâneos.\n\nA classificação depende do caminho até a pele: direto (sem músculo nem septo), entre ventres musculares (septo) ou através do ventre.",
+  "analise": {
+   "A": "O vaso 1 não corre em septo entre músculos.",
+   "B": "O vaso 1 não atravessa músculo.",
+   "C": "Correta: 1 sobe livre, 2 passa entre os ventres, 3 perfura o músculo.",
+   "D": "Inverte 2 e 3: o 2 passa ao lado do ventre.",
+   "E": "O vaso 1 não é septal e o 2 não é direto."
+  },
+  "perola": "Musculocutâneo = atravessa o ventre e exige dissecção intramuscular.",
+  "pegadinhas": "Há também um ramo muscular que termina no ventre e não chega à pele.",
+  "evidencias": "• Livro: 1.13, p. 209–210 (Fig. 2).\n• Figura 2, seção 1.13, p. 210.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 33,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/33.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 34,
+  "enunciado": "Microcalcificações agrupadas, BI-RADS 4, sem nódulo. O método que o capítulo considera ideal para biopsiá-las e o cuidado obrigatório com o material são:",
+  "alternativas": {
+   "A": "PAAF; enviar em meio de cultura.",
+   "B": "Mamotomia; radiografar os fragmentos.",
+   "C": "Core biopsy com dois disparos; congelar os fragmentos.",
+   "D": "Mamotomia; evitar clipe para não gerar artefato.",
+   "E": "PAAF; radiografar o esfregaço."
+  },
+  "gabarito": "B",
+  "tema": "Diagnóstico e patologia — Microcalcificações",
+  "nivel": "Intermediária",
+  "raciocinio": "A mamotomia, a vácuo, retira fragmentos maiores. O material deve ser radiografado para confirmar as microcalcificações.",
+  "analise": {
+   "A": "PAAF serve sobretudo ao linfonodo axilar.",
+   "C": "A core exige ao menos cinco disparos.",
+   "D": "O clipe é recomendado se a lesão sair toda.",
+   "E": "A citologia não é adequada para isso."
+  },
+  "perola": "Vácuo para microcalcificação, e radiografe a peça.",
+  "pegadinhas": "O clipe metálico guia a cirurgia posterior.",
+  "evidencias": "• Livro: 1.3, p. 43.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 34,
+  "capitulo": 1
+ },
+ {
+  "n": 35,
+  "enunciado": "Mulher de 44 anos com tumor filoide benigno de 4 cm. A conduta cirúrgica descrita no capítulo é:",
+  "alternativas": {
+   "A": "Mastectomia com dissecção axilar níveis I e II.",
+   "B": "Ressecção ampla com margem mínima de 1 cm.",
+   "C": "Observação com imagem semestral.",
+   "D": "Ressecção com margem de 2 mm e radioterapia.",
+   "E": "Enucleação simples, por ser benigno."
+  },
+  "gabarito": "B",
+  "tema": "Diagnóstico e patologia — Tumor filoide",
+  "nivel": "Intermediária",
+  "raciocinio": "O capítulo recomenda ressecção ampla com ao menos 1 cm de margem, mesmo nos benignos, pelo risco de recidiva local.",
+  "analise": {
+   "A": "A disseminação do maligno é para pulmão, osso e pleura.",
+   "C": "É a conduta do BI-RADS 3.",
+   "D": "2 mm é a margem do CDIS com RT.",
+   "E": "O livro não diferencia a margem pelo grau."
+  },
+  "perola": "Phyllodes: 1 cm, benigno ou maligno.",
+  "pegadinhas": "Condutas atuais aceitam margens menores nos benignos; responda pela referência da prova.",
+  "evidencias": "• Livro: 1.3, p. 44.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 35,
+  "capitulo": 1
+ },
+ {
+  "n": 36,
+  "enunciado": "A ilustração histórica mostra a parede torácica após a operação que marcou o início da história da reconstrução mamária. O conjunto que define essa operação é:",
+  "alternativas": {
+   "A": "Remoção só do peitoral menor e dissecção axilar dos níveis I a III.",
+   "B": "Preservação dos peitorais e biópsia do linfonodo sentinela.",
+   "C": "Remoção de ambos os peitorais e dissecção axilar dos níveis I a III.",
+   "D": "Preservação dos peitorais e dissecção axilar dos níveis I a III.",
+   "E": "Remoção do peitoral maior e dissecção axilar limitada ao nível I."
+  },
+  "gabarito": "C",
+  "tema": "História da reconstrução mamária — Mastectomia de Halsted",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: A parede costal e a axila estão expostas, sem ventre peitoral cobrindo o tórax anterior.\n\nHalsted associava ampla excisão de pele, retirada rotineira de ambos os peitorais, axila níveis I a III e remoção em bloco.",
+  "analise": {
+   "A": "É a descrição de Patey (1948).",
+   "B": "Conceito contemporâneo, ausente em 1894.",
+   "D": "É a descrição de Madden (1965).",
+   "E": "Não corresponde a nenhuma das três técnicas; a axila era completa."
+  },
+  "perola": "Halsted remove os dois; Patey, o menor; Madden, nenhum.",
+  "pegadinhas": "A dissecção I–III é comum às três: o que diferencia é o músculo.",
+  "evidencias": "• Livro: 1.2, p. 22; 1.4, p. 58.\n• Figura 1, seção 1.2, p. 22.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 36,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/36.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 37,
+  "enunciado": "A sequência reproduz técnica brasileira de 1972. O princípio e o autor são:",
+  "alternativas": {
+   "A": "Bipartição da mama contralateral, de Pontes.",
+   "B": "Transposição do omento maior, de Kiricuta e Popescu.",
+   "C": "Abdominoplastia inversa, de Rebello e Franco.",
+   "D": "Tubo abdominal decorticado, de Pitanguy.",
+   "E": "Retalho glúteo migrado pelo antebraço, de Orticochea."
+  },
+  "gabarito": "A",
+  "tema": "História da reconstrução mamária — Bipartição mamária",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: A mama esquerda é dividida e uma parte cruza a linha média até a direita.\n\nPontes dividiu a mama contralateral e transferiu uma das metades para o lado mastectomizado.",
+  "analise": {
+   "B": "Usa a artéria gastroepiploica e enxerto de pele.",
+   "C": "Desliza pele abdominal por incisão submamária.",
+   "D": "O tubo leva tecido do abdômen, não da mama oposta.",
+   "E": "Área doadora glútea, em vários tempos."
+  },
+  "perola": "Pontes = bipartição.",
+  "pegadinhas": "O conceito foi retomado com perfurantes da mamária interna (seção 1.13).",
+  "evidencias": "• Livro: 1.2, p. 25–26 (Fig. 6).\n• Figura 6, seção 1.2, p. 26.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 37,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/37.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 38,
+  "enunciado": "Paciente com tumor em polo superior e ptose discreta é tratada pela sequência ilustrada. O nome da técnica e a base vascular do CAP são:",
+  "alternativas": {
+   "A": "Mamoplastia em raquete; pedículo dérmico lateral.",
+   "B": "Round block de Benelli; base glandular posterior.",
+   "C": "Round block de Benelli; pedículo dérmico superior.",
+   "D": "Plug flap de Daher; perfurantes intercostais.",
+   "E": "Mamoplastia de Pitanguy; pedículo de Schwarzmann."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia oncológica e oncoplastia — Oncoplastia: round block",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Quadro 1: círculos concêntricos. Quadro 4: cicatriz restrita à aréola, o que exclui raquete e T invertido.\n\nDois círculos periareolares, desepidermização entre eles, descolamento do envelope e cicatriz apenas periareolar definem o round block. O CAP é nutrido pela base glandular posterior.",
+  "analise": {
+   "A": "A raquete deixaria cicatriz radial longa.",
+   "C": "A incisão completa na borda externa interrompe a pele ao redor; a nutrição é posterior.",
+   "D": "O plug flap mostraria ilha do polo inferior.",
+   "E": "Pitanguy terminaria em T invertido."
+  },
+  "perola": "Round block: cicatriz só periareolar, CAP pela glândula.",
+  "pegadinhas": "A incisão profunda é na borda externa; a faixa interna só é desepidermizada.",
+  "evidencias": "• Livro: 1.4, p. 52 (Fig. 4).\n• Figura 4, seção 1.4, p. 52.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 38,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/38.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 39,
+  "enunciado": "Após perda de implante por infecção, sem radioterapia, quatro pacientes desejam nova reconstrução com implante e matriz. Atende a todos os critérios de seleção citados a paciente:",
+  "alternativas": {
+   "A": "IMC 26, pinch de 1,5 cm, nunca fumou.",
+   "B": "IMC 32, pinch de 2 cm, nunca fumou.",
+   "C": "IMC 24, pinch de 0,6 cm, nunca fumou.",
+   "D": "IMC 31, pinch de 1,2 cm, ex-fumante.",
+   "E": "IMC 25, pinch de 1,4 cm, fumante."
+  },
+  "gabarito": "A",
+  "tema": "Reconstrução de resgate — Matriz no resgate",
+  "nivel": "Difícil",
+  "raciocinio": "Critérios: IMC < 30, sem radioterapia prévia, pinch test > 1 cm e sem tabagismo.",
+  "analise": {
+   "B": "IMC acima do limite.",
+   "C": "Subcutâneo insuficiente.",
+   "D": "IMC acima do limite.",
+   "E": "Tabagismo exclui."
+  },
+  "perola": "IMC < 30, pinch > 1 cm, sem fumo, sem RT.",
+  "pegadinhas": "Mesmo selecionada, o risco de infecção e falha pode triplicar.",
+  "evidencias": "• Livro: 1.15, p. 246.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 39,
+  "capitulo": 1
+ },
+ {
+  "n": 40,
+  "enunciado": "No esquema do espaço intercostal, os vasos indicados por 2 e 3 originam, respectivamente, os retalhos:",
+  "alternativas": {
+   "A": "TDAP e IMAP.",
+   "B": "LICAP e SIEA.",
+   "C": "LICAP e AICAP.",
+   "D": "AICAP e LICAP.",
+   "E": "TDAP e AICAP."
+  },
+  "gabarito": "C",
+  "tema": "Retalhos de perfurantes — Perfurantes intercostais",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: 1 é o feixe posterior, junto à coluna; 2 sai na lateral do tórax; 3 está próximo ao esterno.\n\nO ramo perfurante lateral (2) nutre o LICAP; o segmento anterior (3) emite as perfurantes do AICAP.",
+  "analise": {
+   "A": "TDAP vem da toracodorsal; IMAP, da mamária interna.",
+   "B": "SIEA é da parede abdominal inferior.",
+   "D": "Ordem invertida.",
+   "E": "O vaso 2 é intercostal, não toracodorsal."
+  },
+  "perola": "Lateral = LICAP; anterior = AICAP.",
+  "pegadinhas": "Por poupar o sistema toracodorsal, o LICAP preserva o latíssimo para o futuro.",
+  "evidencias": "• Livro: 1.13, p. 219–220 (Fig. 15).\n• Figura 15, seção 1.13, p. 219.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 40,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/40.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 41,
+  "enunciado": "À direita da figura há três modelos de expansor, numerados de cima para baixo como 1, 2 e 3. Para paciente com grande deficiência no polo inferior da mama, o modelo indicado é:",
+  "alternativas": {
+   "A": "Modelo 3, de polo inferior.",
+   "B": "Modelos 1 ou 2, conforme a projeção.",
+   "C": "Modelo 2, de altura incompleta e base larga.",
+   "D": "Modelo 1, de altura completa.",
+   "E": "Qualquer modelo, com superexpansão."
+  },
+  "gabarito": "A",
+  "tema": "Expansores e implantes — Escolha do expansor",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: 1 é circular, 2 é mais baixo e largo, 3 tem a borda superior escavada.\n\nO livro padroniza: altura completa para longilíneas; altura incompleta e base larga para tórax largo; expansor de polo inferior para déficit inferior.",
+  "analise": {
+   "B": "Nenhum concentra a expansão no polo inferior.",
+   "C": "Indicado para tórax largo.",
+   "D": "Indicado para longilíneas.",
+   "E": "A dimensão deve seguir o biotipo e o déficit."
+  },
+  "perola": "Biotipo define altura e base; déficit define o polo.",
+  "pegadinhas": "As mesmas ideias valem para a base dos implantes anatômicos.",
+  "evidencias": "• Livro: 1.9, p. 145 (Fig. 11).\n• Figura 11, seção 1.9, p. 145.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 41,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/41.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 42,
+  "enunciado": "A foto mostra o preparo dos vasos receptores para retalho microcirúrgico. Assinale a INCORRETA:",
+  "alternativas": {
+   "A": "A radioterapia prévia dificulta o acesso a esses vasos.",
+   "B": "Vasos ruins podem exigir dissecção mais cranial antes da troca de sítio.",
+   "C": "O pedículo do retalho deve ser seccionado antes do preparo dos receptores.",
+   "D": "A dissecção é feita no segundo ou terceiro espaço intercostal.",
+   "E": "Os vasos toracodorsais são alternativa aos torácicos internos."
+  },
+  "gabarito": "C",
+  "tema": "Retalhos livres abdominais — Vasos receptores",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Afastadores expõem os vasos paraesternais sobre fundo de contraste.\n\nO pedículo do retalho só deve ser seccionado quando os receptores estiverem prontos, para reduzir a isquemia.",
+  "analise": {
+   "A": "Verdadeira: há fibrose cicatricial.",
+   "B": "Verdadeira.",
+   "D": "Verdadeira.",
+   "E": "Verdadeira."
+  },
+  "perola": "Receptor pronto primeiro, isquemia depois.",
+  "pegadinhas": "Torácica interna e mamária interna são o mesmo vaso.",
+  "evidencias": "• Livro: 1.14, p. 234–235 (Fig. 10).\n• Figura 10, seção 1.14, p. 235.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 42,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/42.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 43,
+  "enunciado": "Antes da expansão, o autor desenha no tórax quatro linhas que formam um retângulo para cada mama. As linhas verticais correspondem a:",
+  "alternativas": {
+   "A": "Linha axilar anterior e linha paraesternal, a 1–1,5 cm.",
+   "B": "Meridiano mamário e linha média esternal.",
+   "C": "Linha axilar anterior e linha hemiclavicular.",
+   "D": "Linha axilar posterior e linha média do esterno, em toda a altura.",
+   "E": "Linha axilar média e linha hemiclavicular."
+  },
+  "gabarito": "A",
+  "tema": "Retalho TRAM — Linhas de implantação mamária",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: As linhas verticais mediais ficam próximas ao esterno, uma de cada lado.\n\nVerticais: laterais na linha axilar anterior e mediais paraesternais, a 1–1,5 cm. Horizontais: pregas axilares (superior) e pontos I (inferior).",
+  "analise": {
+   "B": "O meridiano divide a mama; não a limita.",
+   "C": "A medial está errada.",
+   "D": "Ultrapassaria a base nos dois lados.",
+   "E": "A hemiclavicular não limita a base."
+  },
+  "perola": "Retângulo mamário: axilar anterior × paraesternal.",
+  "pegadinhas": "A base do expansor é a do retângulo menos a espessura do subcutâneo.",
+  "evidencias": "• Livro: 1.11, p. 173–174 (Fig. 2).\n• Figura 2, seção 1.11, p. 174.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 43,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/43.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 44,
+  "enunciado": "Na reconstrução imediata com cobertura muscular total, o cirurgião usa as três áreas coloridas. As áreas 1, 2 e 3 são, respectivamente:",
+  "alternativas": {
+   "A": "Peitoral maior; bainha anterior do reto e gordura do sulco; serrátil anterior ou sua fáscia.",
+   "B": "Peitoral maior; oblíquo externo e sua aponeurose; serrátil anterior ou sua fáscia.",
+   "C": "Peitoral maior; serrátil anterior ou sua fáscia; borda anterior do grande dorsal.",
+   "D": "Peitoral menor; bainha anterior do reto e gordura do sulco; borda do grande dorsal.",
+   "E": "Peitoral menor; oblíquo externo e sua aponeurose; serrátil anterior ou sua fáscia."
+  },
+  "gabarito": "A",
+  "tema": "Expansores e implantes — Loja submuscular",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: 1 vai da clavícula/esterno em direção ao úmero; 2 é paramediana, na transição para o reto; 3 toca as digitações laterais.\n\nA loja combina peitoral maior (superomedial), bainha anterior do reto com gordura do sulco (inferior) e serrátil ou sua fáscia (inferolateral).",
+  "analise": {
+   "B": "A área 2 é medial e inferior, sobre a bainha do reto, não sobre o oblíquo.",
+   "C": "Troca a área 2 e atribui a 3 ao grande dorsal, que não compõe a loja.",
+   "D": "O peitoral menor é profundo e não aparece; o grande dorsal é posterior.",
+   "E": "Erra as áreas 1 e 2."
+  },
+  "perola": "Rosa = peitoral maior; azul-escuro = bainha do reto; azul-claro = serrátil.",
+  "pegadinhas": "O descolamento desce ~1 cm abaixo do sulco, sob a porção superior dos retos.",
+  "evidencias": "• Livro: 1.9, p. 138–139 (Fig. 4).\n• Figura 4, seção 1.9, p. 139.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 44,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/44.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 45,
+  "enunciado": "Paciente com abdominoplastia prévia, mama pequena e excesso de pele na face medial da coxa deseja reconstrução autóloga livre. O retalho adequado e seu pedículo dominante são:",
+  "alternativas": {
+   "A": "PAP; artéria circunflexa femoral.",
+   "B": "SGAP; artéria glútea inferior.",
+   "C": "TUG; ramo da artéria femoral superficial.",
+   "D": "DIEP; perfurante da artéria epigástrica inferior profunda.",
+   "E": "TUG; ramo ascendente da artéria circunflexa femoral."
+  },
+  "gabarito": "E",
+  "tema": "Retalhos livres abdominais — Alternativas ao abdômen",
+  "nivel": "Difícil",
+  "raciocinio": "A abdominoplastia lesa as perfurantes abdominais. O TUG usa o grácil com ilha transversa, nutrido pelo ramo ascendente da circunflexa femoral.",
+  "analise": {
+   "A": "PAP vem da femoral profunda.",
+   "B": "SGAP é da glútea superior.",
+   "C": "É o pedículo secundário do grácil.",
+   "D": "Perfurantes comprometidas pela abdominoplastia."
+  },
+  "perola": "Coxa medial com grácil = TUG.",
+  "pegadinhas": "O volume é pequeno: extensão vertical ou lipoenxertia podem complementar.",
+  "evidencias": "• Livro: 1.14, p. 231–233.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 45,
+  "capitulo": 1
+ },
+ {
+  "n": 46,
+  "enunciado": "As figuras mostram dois métodos de mapeamento de perfurantes: A (esquerda) e B (direita). Assinale a INCORRETA:",
+  "alternativas": {
+   "A": "Em B, é possível avaliar trajeto e velocidade do fluxo.",
+   "B": "Em A, a intensidade do som permite estimar o calibre com segurança.",
+   "C": "Em A, o equipamento é mais portátil e tem menor custo.",
+   "D": "Em ambos, a escolha final do vaso depende da avaliação operatória.",
+   "E": "Em B, a qualidade do exame depende mais do operador."
+  },
+  "gabarito": "B",
+  "tema": "Retalhos de perfurantes — Mapeamento com doppler",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: A: caneta sobre a pele. B: imagem com cor e curva espectral.\n\nO livro alerta que som mais alto no doppler unidirecional nem sempre representa vaso mais calibroso.",
+  "analise": {
+   "A": "Verdadeira.",
+   "C": "Verdadeira.",
+   "D": "Verdadeira: a análise transoperatória define o vaso.",
+   "E": "Verdadeira."
+  },
+  "perola": "Som alto não é vaso grande.",
+  "pegadinhas": "O calibre real se confirma na microdissecção.",
+  "evidencias": "• Livro: 1.13, p. 212–213 (Figs. 5 e 6).\n• Figura 5, seção 1.13, p. 213.\n• Figura 6, seção 1.13, p. 213.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 46,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/46.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 47,
+  "enunciado": "No DIEP, o cirurgião identifica a artéria epigástrica inferior superficial com 0,5 mm e uma veia superficial calibrosa. A conduta correta quanto a esses vasos é:",
+  "alternativas": {
+   "A": "Usar a veia como receptora no tórax.",
+   "B": "Ligar ambas, pois são irrelevantes sem SIEA.",
+   "C": "Converter para SIEA, pois a veia calibrosa compensa a artéria.",
+   "D": "Anastomosar a artéria superficial à profunda.",
+   "E": "Preservar a veia como opção de drenagem adicional do DIEP."
+  },
+  "gabarito": "E",
+  "tema": "Retalhos livres abdominais — Congestão e veia superficial",
+  "nivel": "Difícil",
+  "raciocinio": "Artéria < 1 mm inviabiliza o SIEA, mas a veia viável deve ser preservada como via de drenagem extra.",
+  "analise": {
+   "A": "Os receptores são os vasos torácicos internos.",
+   "B": "A veia pode salvar um retalho congesto.",
+   "C": "Exige-se artéria > 1 mm.",
+   "D": "Não descrito; artéria inadequada."
+  },
+  "perola": "Artéria ruim não condena a veia.",
+  "pegadinhas": "Veias superficiais também servem como enxerto vascular.",
+  "evidencias": "• Livro: 1.14, p. 234.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 47,
+  "capitulo": 1
+ },
+ {
+  "n": 48,
+  "enunciado": "A sequência mostra técnica usada em tumores centrais e superiores distantes da pele. Sobre o retalho confeccionado no quadro 2 e fixado no quadro 4, é correto afirmar:",
+  "alternativas": {
+   "A": "Base superior, 4–6 cm de largura e 10–12 cm de comprimento, fixado estendido à fáscia.",
+   "B": "Base inferior, 2–3 cm de largura e 6–8 cm de comprimento, fixado dobrado à parede.",
+   "C": "Base inferior, 8–10 cm de largura e 4–6 cm de comprimento, sem fixação profunda.",
+   "D": "Base lateral, 4–6 cm de largura e 10–12 cm de comprimento, fixado dobrado à parede.",
+   "E": "Base inferior, 4–6 cm de largura e 10–12 cm de comprimento, fixado dobrado à parede."
+  },
+  "gabarito": "E",
+  "tema": "Cirurgia oncológica e oncoplastia — Pedículo de Lyacir Ribeiro",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: Quadro 2: retalho cai preso embaixo. Quadro 4: seta para cima indica fixação cranial. Quadro 5: união de B e C.\n\nPedículo de base inferior: largura 4–6 cm, comprimento 10–12 cm, espessura 2–3 cm, com a extremidade distal dobrada sobre si e fixada com fio inabsorvível.",
+  "analise": {
+   "A": "A base é inferior e a ponta é dobrada.",
+   "B": "2–3 cm é a espessura, não a largura.",
+   "C": "Dimensões trocadas; há fixação à parede muscular.",
+   "D": "Retalho de base lateral lembra Grisotti."
+  },
+  "perola": "Regra 4–6 × 10–12 × 2–3 (largura × comprimento × espessura).",
+  "pegadinhas": "Trocar largura por espessura é o erro plantado.",
+  "evidencias": "• Livro: 1.4, p. 56 (Fig. 12).\n• Figura 12, seção 1.4, p. 56.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 48,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/48.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 49,
+  "enunciado": "No pré-operatório, pontos foram marcados em vermelho na região periumbilical. Sobre o que representam e seu papel na decisão, é correto afirmar:",
+  "alternativas": {
+   "A": "São perfurantes; a escolha entre DIEP e TRAM livre é confirmada na cirurgia.",
+   "B": "São perfurantes; o mapeamento define o retalho e dispensa avaliação operatória.",
+   "C": "São pontos de sutura da tela; definem o reforço da parede.",
+   "D": "São veias superficiais; indicam que o SIEA é o retalho de escolha.",
+   "E": "São linfonodos; orientam a dissecção para evitar linfedema."
+  },
+  "gabarito": "A",
+  "tema": "Retalhos livres abdominais — Planejamento do DIEP",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: As marcas ficam próximas ao umbigo, dentro da elipse infraumbilical.\n\nSão as perfurantes mapeadas; apesar da angiotomografia e do doppler, a decisão entre DIEP e TRAM livre é intraoperatória.",
+  "analise": {
+   "B": "A decisão final é durante a cirurgia.",
+   "C": "No DIEP não há necessidade de tela.",
+   "D": "O SIEA usa vasos inguinais superficiais, não os periumbilicais.",
+   "E": "Não há relação com linfonodos."
+  },
+  "perola": "Imagem orienta, cirurgia decide.",
+  "pegadinhas": "Perfurantes ruins mudam o plano para TRAM livre MS-1 ou MS-2.",
+  "evidencias": "• Livro: 1.14, p. 227, 233 (Fig. 2).\n• Figura 2, seção 1.14, p. 227.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 49,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/49.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 50,
+  "enunciado": "O planejamento ilustrado inclui a ressecção em bloco do polo inferior da mama. Antes dela, a manobra que preserva a irrigação do complexo aréolo-papilar é:",
+  "alternativas": {
+   "A": "Sutura em bolsa inabsorvível.",
+   "B": "Autonomização do pedículo.",
+   "C": "Manobra bidigital.",
+   "D": "Manobra de Schwarzmann.",
+   "E": "Hemostasia com fita aponeurótica."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia oncológica e oncoplastia — Tumor inferior",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Tumor abaixo do CAP, dentro da área que a mamoplastia já ressecaria.\n\nNa técnica de Pitanguy, a manobra de Schwarzmann desepidermiza a região periareolar e preserva a irrigação do CAP.",
+  "analise": {
+   "A": "Fecha a aréola no round block.",
+   "B": "Usada em retalhos randomizados, como o de Cronin.",
+   "C": "Serve para definir os pontos B e C.",
+   "E": "A fita aponeurótica pertence ao TRAM."
+  },
+  "perola": "Pitanguy: ABC, Schwarzmann, quilha, T invertido.",
+  "pegadinhas": "Manobra bidigital também aparece na técnica, mas para marcação.",
+  "evidencias": "• Livro: 1.4, p. 57 (Fig. 14).\n• Figura 14, seção 1.4, p. 57.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 50,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/50.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 51,
+  "enunciado": "Na foto inferior, a mama direita parece ter papila projetada. O método usado foi:",
+  "alternativas": {
+   "A": "Retalho skate-flap com enxerto de aréola.",
+   "B": "Enxerto composto da papila contralateral.",
+   "C": "Double opposing flap com round block.",
+   "D": "Enxerto de cartilagem conchal.",
+   "E": "Pigmentação com efeito de luz e sombra."
+  },
+  "gabarito": "E",
+  "tema": "Reconstrução do CAP — CAP tridimensional",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Compare a foto superior, sem CAP, com a inferior: não há cicatriz de retalho.\n\nA reconstrução 3D usa pigmentação com luz e sombra para simular relevo, sem cirurgia.",
+  "analise": {
+   "A": "É técnica cirúrgica com projeção real.",
+   "B": "Criaria relevo real e cicatriz no contorno.",
+   "C": "É retalho local cirúrgico.",
+   "D": "É suporte de projeção em papila reconstruída."
+  },
+  "perola": "3D = ilusão óptica por pigmento.",
+  "pegadinhas": "A legenda do livro diz \"utilizando somente micropigmentação\".",
+  "evidencias": "• Livro: 1.16, p. 262, 264–265 (Fig. 6).\n• Figura 6, seção 1.16, p. 262.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 51,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/51.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 52,
+  "enunciado": "A técnica ilustrada tem como indicação topográfica típica e cicatriz final:",
+  "alternativas": {
+   "A": "Quadrante central; cicatriz vertical.",
+   "B": "Quadrante inferior; cicatriz em T invertido.",
+   "C": "Quadrante superior externo; cicatriz radial longa e periareolar.",
+   "D": "Quadrante superior interno; cicatriz em S.",
+   "E": "Quadrante superior externo; cicatriz somente periareolar e em bolsa."
+  },
+  "gabarito": "C",
+  "tema": "Cirurgia oncológica e oncoplastia — Mamoplastia em raquete",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Quadro 4: linha que parte da aréola em direção à axila.\n\nA raquete permite grandes ressecções no quadrante superior externo, com cicatriz radial longa sobre o sítio tumoral somada à periareolar.",
+  "analise": {
+   "A": "Aproxima-se do retalho de Grisotti.",
+   "B": "Descreve a mamoplastia de Pitanguy.",
+   "D": "Descreve a rotação de matriz.",
+   "E": "Cicatriz só periareolar é do round block."
+  },
+  "perola": "Raquete = superior externo + cicatriz radial.",
+  "pegadinhas": "A recentralização do CAP é parte da técnica, porque o fechamento o desvia.",
+  "evidencias": "• Livro: 1.4, p. 53 (Fig. 6).\n• Figura 6, seção 1.4, p. 53.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 52,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/52.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 53,
+  "enunciado": "O retalho ilustrado foi modificado por seu autor após um insucesso inicial. A mudança e o motivo foram:",
+  "alternativas": {
+   "A": "Troca do pedículo para as intercostais, após trombose arterial.",
+   "B": "Inclusão do serrátil anterior, após deiscência da área doadora.",
+   "C": "Associação de implante, após perda de volume tardia.",
+   "D": "Inclusão do latíssimo do dorso, após necrose do terço distal.",
+   "E": "Autonomização em dois tempos, após congestão do pedículo."
+  },
+  "gabarito": "D",
+  "tema": "História da reconstrução mamária — Retalho de Tansini",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Ilha dorsolateral transposta para o defeito anterior, com fechamento primário da doadora.\n\nUm retalho estreito e randomizado sofreu necrose do terço distal; a inclusão do latíssimo do dorso preservou o fluxo para a pele.",
+  "analise": {
+   "A": "A viabilidade era atribuída aos vasos toracodorsais.",
+   "B": "O serrátil não foi o músculo incorporado.",
+   "C": "O implante de silicone só surgiu na década de 1960.",
+   "E": "Autonomização caracteriza o retalho de Cronin."
+  },
+  "perola": "Tansini: do randomizado ao musculocutâneo.",
+  "pegadinhas": "Bostwick (1978) é quem associa o latíssimo ao implante.",
+  "evidencias": "• Livro: 1.2, p. 33–34 (Fig. 16).\n• Figura 16, seção 1.2, p. 34.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 53,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/53.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 54,
+  "enunciado": "Os vasos dissecados correm no subcutâneo do abdômen inferior e a aponeurose permanece fechada. Sobre o retalho nutrido por eles, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "Compartilha o território cutâneo dos retalhos TRAM e DIEP.",
+   "B": "Não apresenta risco de abaulamento ou hérnia pós-operatória.",
+   "C": "Tem pedículo de dimensões adequadas na grande maioria das candidatas.",
+   "D": "Muitos autores exigem artéria com calibre superior a 1 mm.",
+   "E": "Tem perfusão confiável restrita às zonas I e II de Ninkovic."
+  },
+  "gabarito": "C",
+  "tema": "Retalhos livres abdominais — Retalho SIEA",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: O vaso está cercado de gordura, sem fibras musculares nem bainha aberta: plano superficial.\n\nTrata-se do SIEA. Sua principal limitação é o pedículo inadequado em aproximadamente metade das candidatas.",
+  "analise": {
+   "A": "Verdadeira: mesma ilha infraumbilical.",
+   "B": "Verdadeira: a parede não é violada.",
+   "C": "Incorreta, é o gabarito: cerca de 50% são inadequadas.",
+   "D": "Verdadeira: pré-requisito citado.",
+   "E": "Verdadeira: limitação de perfusão."
+  },
+  "perola": "SIEA: melhor parede, pior previsibilidade vascular.",
+  "pegadinhas": "Mesmo sem usar a artéria, preserve a veia superficial para drenagem extra.",
+  "evidencias": "• Livro: 1.14, p. 229–230, 234, 237 (Fig. 7).\n• Figura 7, seção 1.14, p. 230.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 54,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/54.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 55,
+  "enunciado": "Um TDAP totalmente desepidermizado foi suturado ao peitoral maior e à parede torácica inferolateral. Nessa posição, o retalho exerce papel semelhante ao de:",
+  "alternativas": {
+   "A": "Enxerto composto de papila.",
+   "B": "Matriz dérmica acelular.",
+   "C": "Expansor de duplo lúmen.",
+   "D": "Tela de polipropileno abdominal.",
+   "E": "Retalho de monitorização."
+  },
+  "gabarito": "B",
+  "tema": "Retalhos de perfurantes — TDAP e implante",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: A área inferolateral antes descoberta está preenchida por tecido em continuidade com o peitoral.\n\nEle completa a loja, contém e protege o implante em caso de necrose da pele, como faria a matriz dérmica acelular.",
+  "analise": {
+   "A": "Sem relação com a cobertura do implante.",
+   "C": "O retalho não cria volume progressivo.",
+   "D": "A tela trata a parede abdominal da doadora.",
+   "E": "Desepidermizado e sepultado, não serve para monitorar."
+  },
+  "perola": "TDAP desepidermizado = \"matriz\" autóloga vascularizada.",
+  "pegadinhas": "A vantagem sobre a matriz é ser tecido vivo.",
+  "evidencias": "• Livro: 1.13, p. 215–216 (Fig. 9).\n• Figura 9, seção 1.13, p. 216.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 55,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/55.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 56,
+  "enunciado": "Sobre a operação realizada nesta paciente, com preservação de pele e papila e implante, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "A margem retroareolar deve ser avaliada no intraoperatório.",
+   "B": "Na obesa, o retalho cutâneo deve ter de 2 mm a 3 mm de espessura.",
+   "C": "O plano da fáscia superficial é relativamente avascular.",
+   "D": "A recidiva no CAP fica entre 0% e 2% em casos bem selecionados.",
+   "E": "Doença de Paget contraindica a preservação do CAP."
+  },
+  "gabarito": "B",
+  "tema": "Cirurgia oncológica e oncoplastia — Mastectomia poupadora de papila",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: CAP presente e envelope íntegro após a cirurgia, sem cicatriz central.\n\nO plano correto é junto à fáscia superficial. Retalhos de 2–3 mm são descritos para magras; na obesa, a espessura é de 5–10 mm.",
+  "analise": {
+   "A": "Verdadeira.",
+   "B": "Incorreta, é o gabarito: 2–3 mm vale para a magra.",
+   "C": "Verdadeira.",
+   "D": "Verdadeira.",
+   "E": "Verdadeira."
+  },
+  "perola": "Magra 2–3 mm; obesa 5–10 mm.",
+  "pegadinhas": "A seção 1.10 cita espessura mínima de 0,8 cm: são autores diferentes.",
+  "evidencias": "• Livro: 1.4, p. 50, 59–60 (Fig. 17).\n• Figura 17, seção 1.4, p. 60.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 56,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/56.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 57,
+  "enunciado": "O desenho compara o retalho a uma peça de avião. O conceito e o autor a quem o capítulo atribui sua criação são:",
+  "alternativas": {
+   "A": "Transposição com ponte cutânea; Angrigiani.",
+   "B": "Transferência livre com anastomose; Hamdi.",
+   "C": "Rotação axial sobre a perfurante; Taylor.",
+   "D": "Rotação axial sobre a perfurante; Hyakusoku.",
+   "E": "Avanço em V-Y sobre o músculo; Teo."
+  },
+  "gabarito": "D",
+  "tema": "Retalhos de perfurantes — Propeller flap",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: O ponto vermelho é a perfurante: permanece fixo enquanto a ilha gira.\n\nO propeller flap é ilhado e gira em torno do pedículo perfurante; o conceito vem de Hyakusoku, com aplicação clínica descrita por Teo.",
+  "analise": {
+   "A": "Angrigiani descreveu o TDAP.",
+   "B": "O propeller dispensa microanastomose.",
+   "C": "Taylor descreveu angiossomos e vasos de choque.",
+   "E": "Teo aplicou o propeller; não se trata de V-Y."
+  },
+  "perola": "Hélice = rotação no próprio eixo vascular.",
+  "pegadinhas": "Hyakusoku cria o conceito; Teo o aplica em membro inferior.",
+  "evidencias": "• Livro: 1.13, p. 211–212 (Fig. 4).\n• Figura 4, seção 1.13, p. 212.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 57,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/57.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 58,
+  "enunciado": "Mulher de 74 anos, tumor de 1,2 cm, RH positivo, HER-2 negativo, axila negativa, submetida a cirurgia conservadora com margens livres. Pelo estudo citado no capítulo, é opção aceitável:",
+  "alternativas": {
+   "A": "Mastectomia, para evitar a radioterapia.",
+   "B": "Quimioterapia no lugar da radioterapia.",
+   "C": "Radioterapia isolada, sem terapia endócrina.",
+   "D": "Terapia endócrina isolada, sem radioterapia da mama.",
+   "E": "Observação, sem radioterapia nem terapia endócrina."
+  },
+  "gabarito": "D",
+  "tema": "Tratamento adjuvante — Omissão de radioterapia",
+  "nivel": "Difícil",
+  "raciocinio": "O CALGB 9343 mostrou que, acima de 70 anos, estádio I e RH+, a RT reduz a recorrência local, mas sem ganho de sobrevida.",
+  "analise": {
+   "A": "Não traz ganho de sobrevida.",
+   "B": "Não há essa indicação.",
+   "C": "O estudo sustenta a omissão da RT, não da endócrina.",
+   "E": "A endócrina é mantida."
+  },
+  "perola": "> 70 anos, estádio I, RH+: RT pode ser dispensada.",
+  "pegadinhas": "A RT reduz recorrência local: o que não muda é a sobrevida.",
+  "evidencias": "• Livro: 1.5, p. 70.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 58,
+  "capitulo": 1
+ },
+ {
+  "n": 59,
+  "enunciado": "Segundo os critérios da seção sobre matriz dérmica acelular, assinale a INCORRETA quanto à seleção de pacientes:",
+  "alternativas": {
+   "A": "Lesões multicêntricas são critério de exclusão.",
+   "B": "Portadoras de mutação BRCA podem ser incluídas.",
+   "C": "Radioterapia regional prévia é critério de exclusão.",
+   "D": "IMC acima de 30 kg/m² é critério de exclusão.",
+   "E": "Volume contralateral moderado favorece a inclusão."
+  },
+  "gabarito": "A",
+  "tema": "Matriz dérmica acelular — Seleção para MDA",
+  "nivel": "Intermediária",
+  "raciocinio": "CDIS e lesões multicêntricas estão entre os critérios de inclusão.",
+  "analise": {
+   "B": "Verdadeira, na cirurgia redutora de risco.",
+   "C": "Verdadeira.",
+   "D": "Verdadeira.",
+   "E": "Verdadeira."
+  },
+  "perola": "Excluir: fumo, IMC > 30, autoimune, RT, má circulação.",
+  "pegadinhas": "Multicentricidade indica mastectomia, não exclui matriz.",
+  "evidencias": "• Livro: 1.10, p. 155–156.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 59,
+  "capitulo": 1
+ },
+ {
+  "n": 60,
+  "enunciado": "Mulher de 45 anos, RH positivo, menstruava antes da quimioterapia e está em amenorreia há 4 meses. Sobre a terapia endócrina, a conduta correta é:",
+  "alternativas": {
+   "A": "Manter o tamoxifeno até confirmar a menopausa por dosagem hormonal.",
+   "B": "Iniciar inibidor de aromatase, pois a amenorreia confirma a menopausa.",
+   "C": "Usar trastuzumabe por um ano, pela idade.",
+   "D": "Suspender a terapia endócrina até a volta dos ciclos.",
+   "E": "Associar tamoxifeno e inibidor de aromatase, sem supressão ovariana."
+  },
+  "gabarito": "A",
+  "tema": "Tratamento adjuvante — Terapia endócrina",
+  "nivel": "Intermediária",
+  "raciocinio": "Amenorreia pós-quimioterapia não define menopausa. Inibidor de aromatase é ineficaz na pré-menopausa e exige documentação hormonal ou ablação ovariana.",
+  "analise": {
+   "B": "A amenorreia pode ser transitória.",
+   "C": "Depende de HER-2, não da idade.",
+   "D": "Privaria a paciente de tratamento eficaz.",
+   "E": "O inibidor é ineficaz sem supressão ovariana."
+  },
+  "perola": "Confirmar com FSH e estradiol antes do inibidor.",
+  "pegadinhas": "Alto risco na pré-menopausa: supressão ovariana + tamoxifeno ou exemestano (SOFT).",
+  "evidencias": "• Livro: 1.5, p. 67.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 60,
+  "capitulo": 1
+ },
+ {
+  "n": 61,
+  "enunciado": "O resultado mostra dois estigmas que o autor atribui à transposição de retalho sem expansão prévia da pele torácica. São eles:",
+  "alternativas": {
+   "A": "Necrose gordurosa e seroma crônico.",
+   "B": "Insensibilidade da pele transferida e diferença de cor.",
+   "C": "Hiperanimação e ondulação cutânea.",
+   "D": "Contratura capsular e calcificação tardia ao redor do retalho.",
+   "E": "Hérnia epigástrica e umbigo desviado."
+  },
+  "gabarito": "B",
+  "tema": "Retalho TRAM — TRAM sem expansão prévia",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: A ilha abdominal é visível, mais clara e delimitada por cicatriz.\n\nA pele abdominal transferida não tem sensibilidade e difere em cor da pele do tórax (bicromia).",
+  "analise": {
+   "A": "São complicações, não estigmas inerentes ao método.",
+   "C": "Referem-se a implantes, conforme o plano.",
+   "D": "São problemas dos implantes.",
+   "E": "São problemas da doadora, evitáveis pela técnica."
+  },
+  "perola": "Bicromia + anestesia: a expansão prévia com TRAM desepidermizado reduz ambos.",
+  "pegadinhas": "Microanastomose nervosa pode ajudar a sensibilidade, mas não corrige a cor.",
+  "evidencias": "• Livro: 1.11, p. 171, 179, 189 (Fig. 14).\n• Figura 14, seção 1.11, p. 189.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 61,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/61.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 62,
+  "enunciado": "As sequências A (esquerda) e B (direita) mostram dois retalhos do tronco usados com implante. A diferença fundamental apontada no capítulo é:",
+  "alternativas": {
+   "A": "A é microcirúrgico; B é pediculado.",
+   "B": "A exige autonomização; B é fasciocutâneo de base lateral em tempo único.",
+   "C": "A tem base axilar; B tem base epigástrica.",
+   "D": "A é de tempo único; B exige autonomização por ter base medial epigástrica.",
+   "E": "A inclui o reto abdominal; B inclui o latíssimo do dorso."
+  },
+  "gabarito": "B",
+  "tema": "História da reconstrução mamária — Cronin × Holmström",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: Em A, o retalho aparece elevado e reposicionado antes de girar; em B, a sequência termina no mesmo ato.\n\nCronin transpunha o retalho toracoepigástrico após autonomização; Holmström e Lossing evoluíram para o fasciocutâneo toracodorsal em um só tempo.",
+  "analise": {
+   "A": "Ambos são pediculados.",
+   "C": "Em B, a base é lateral (toracodorsal).",
+   "D": "Inverte tempos e base.",
+   "E": "Nenhum dos dois inclui músculo."
+  },
+  "perola": "Cronin: autonomizar. Holmström: um tempo.",
+  "pegadinhas": "O toracoepigástrico tem base medial, abaixo do sulco.",
+  "evidencias": "• Livro: 1.2, p. 28–29 (Figs. 9 e 10); 1.7, p. 111.\n• Figura 9, seção 1.2, p. 29.\n• Figura 10, seção 1.2, p. 29.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 62,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/62.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 63,
+  "enunciado": "As fotos mostram a dissecção da perfurante e o retalho sobre pedículo único. Sobre a técnica, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "A dissecção começa na porção anterior e caudal do retalho.",
+   "B": "Perfurantes finas e pulsáteis podem levar um segmento muscular.",
+   "C": "O nervo do músculo é preservado na dissecção do pedículo.",
+   "D": "O retalho é separado do músculo antes da dissecção da perfurante.",
+   "E": "O trajeto intramuscular mede cerca de 3 cm a 4 cm."
+  },
+  "gabarito": "D",
+  "tema": "Retalhos de perfurantes — Dissecção do TDAP",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: Na primeira, instrumentos afastam fibras; na segunda, a ilha pende de um só vaso.\n\nO retalho só é separado do grande dorsal quando a dissecção do pedículo termina.",
+  "analise": {
+   "A": "Verdadeira.",
+   "B": "Verdadeira: segmento de 4 cm por 2 cm.",
+   "C": "Verdadeira.",
+   "E": "Verdadeira."
+  },
+  "perola": "Pedículo primeiro, liberação por último.",
+  "pegadinhas": "Manter o plano B: conversão para grande dorsal foi necessária em quase ¼ dos casos.",
+  "evidencias": "• Livro: 1.13, p. 217–218 (Figs. 12 e 13).\n• Figura 12, seção 1.13, p. 218.\n• Figura 13, seção 1.13, p. 218.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 63,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/63.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 64,
+  "enunciado": "Dezoito horas após DIEP, o retalho está arroxeado, túrgido, com enchimento rápido e sangramento escuro à escarificação. A interpretação e a conduta são:",
+  "alternativas": {
+   "A": "Obstrução venosa; reavaliar em 12 horas.",
+   "B": "Obstrução venosa; reexploração imediata.",
+   "C": "Obstrução arterial; reexploração imediata.",
+   "D": "Aspecto habitual; manter avaliação de rotina.",
+   "E": "Obstrução arterial; vasodilatador e aquecimento."
+  },
+  "gabarito": "B",
+  "tema": "Retalhos livres abdominais — Monitorização do retalho livre",
+  "nivel": "Intermediária",
+  "raciocinio": "O quadro é de congestão venosa, a oclusão mais comum. Dúvida sobre viabilidade indica reabordagem cirúrgica imediata.",
+  "analise": {
+   "A": "O sucesso depende do tempo até a reexploração.",
+   "C": "Isquemia arterial daria palidez, frieza e enchimento lento.",
+   "D": "Os achados são anormais.",
+   "E": "Diagnóstico e conduta incorretos."
+  },
+  "perola": "Roxo, túrgido, rápido e escuro = veia.",
+  "pegadinhas": "A avaliação clínica é o padrão-ouro: a cada 3 h nas primeiras 48 h.",
+  "evidencias": "• Livro: 1.14, p. 235–236.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 64,
+  "capitulo": 1
+ },
+ {
+  "n": 65,
+  "enunciado": "Mastectomia por CDIS com calcificações extensas. No intraoperatório, há dúvida sobre as margens. O momento de reconstrução recomendado no capítulo é:",
+  "alternativas": {
+   "A": "Um ano depois, como em toda reconstrução tardia.",
+   "B": "Três meses depois, após a cicatrização da pele.",
+   "C": "Seis meses depois, após radioterapia da parede.",
+   "D": "Cerca de duas semanas depois, com margens confirmadas.",
+   "E": "No mesmo ato, porque CDIS não exige margem definida."
+  },
+  "gabarito": "D",
+  "tema": "Momento da reconstrução — Reconstrução imediata-tardia",
+  "nivel": "Difícil",
+  "raciocinio": "A imediata-tardia permite confirmar as margens; o intervalo ideal é de cerca de duas semanas.",
+  "analise": {
+   "A": "Um ano é a prática do serviço após radioterapia.",
+   "B": "Não é o intervalo citado.",
+   "C": "Não há indicação de RT no enunciado.",
+   "E": "A incerteza de margem é a razão para esperar."
+  },
+  "perola": "Imediata-tardia: ~2 semanas para o laudo.",
+  "pegadinhas": "No estudo citado, foi a estratégia sem infecção (0%).",
+  "evidencias": "• Livro: 1.6, p. 86, 96.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 65,
+  "capitulo": 1
+ },
+ {
+  "n": 66,
+  "enunciado": "Com base no quadro que cruza tamanho da mama e posição do CAP (em vermelho, a pele ressecada), assinale a INCORRETA:",
+  "alternativas": {
+   "A": "Mama pequena com CAP tipo 2 aceita incisão radial ou no sulco.",
+   "B": "Mama grande com CAP tipo 1 recebe incisão hemiareolar com extensão.",
+   "C": "Mama média com CAP tipo 3 recebe ressecção com extensão oblíqua ao sulco.",
+   "D": "Mama média com CAP tipo 2 mantém as opções radial e no sulco.",
+   "E": "Mama grande com CAP tipo 4 pode ter prolongamento lateral horizontal."
+  },
+  "gabarito": "D",
+  "tema": "Expansores e implantes — Planejamento de incisão",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: Leia por coluna. Pequena: duas linhas com radial/sulco. Média: apenas a primeira. Grande: nenhuma.\n\nNa mama média, radial e sulco aparecem só no CAP tipo 1. No tipo 2, o quadro já indica hemiareolar com extensão.",
+  "analise": {
+   "A": "Verdadeira: linha 2, coluna 1.",
+   "B": "Verdadeira: linha 1, coluna 3.",
+   "C": "Verdadeira: linha 3, coluna 2.",
+   "E": "Verdadeira: segunda opção da linha 4, coluna 3."
+  },
+  "perola": "Quanto maior a mama e mais baixo o CAP, mais ressecção.",
+  "pegadinhas": "A mama pequena tolera radial/sulco até o tipo 2; a média, só no tipo 1.",
+  "evidencias": "• Livro: 1.9, p. 141–142 (Fig. 7).\n• Figura 7, seção 1.9, p. 142.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 66,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/66.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 67,
+  "enunciado": "Após modelar e desepidermizar o TRAM, o autor manteve uma ilha de pele no centro da mama. As duas finalidades dela são:",
+  "alternativas": {
+   "A": "Aliviar a tensão da pele e permitir a drenagem do seroma da loja.",
+   "B": "Expandir a pele torácica e aumentar a projeção.",
+   "C": "Fixar o retalho ao peitoral e definir o sulco.",
+   "D": "Restaurar a sensibilidade e evitar a bicromia.",
+   "E": "Monitorar a perfusão e servir à futura reconstrução do CAP."
+  },
+  "gabarito": "E",
+  "tema": "Retalho TRAM — Ilha piloto do TRAM",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: O disco central tem cor abdominal, cercado por pele torácica expandida.\n\nA ilha permite acompanhar a vascularização no pós-operatório e fornece pele para reconstruir o CAP em outro tempo.",
+  "analise": {
+   "A": "Drenagem é feita por dreno a vácuo.",
+   "B": "A expansão é feita antes, com expansor.",
+   "C": "O sulco é refinado por outros meios.",
+   "D": "A pele transferida não tem sensibilidade e tem cor diferente."
+  },
+  "perola": "Ilha piloto: vigiar agora, papila depois.",
+  "pegadinhas": "A papila feita com a ilha é possível após cerca de seis meses.",
+  "evidencias": "• Livro: 1.11, p. 184, 188 (Fig. 8).\n• Figura 8, seção 1.11, p. 184.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 67,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/67.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 68,
+  "enunciado": "Nos três tempos ilustrados, a profundidade da excisão da lesão no tempo 2 deve ir:",
+  "alternativas": {
+   "A": "Do parênquima até o plano retromuscular.",
+   "B": "Da derme até as costelas, incluindo o músculo.",
+   "C": "Da fáscia superficial até o plano retroareolar.",
+   "D": "Do subcutâneo até a fáscia peitoral.",
+   "E": "Do subcutâneo até a metade da glândula."
+  },
+  "gabarito": "D",
+  "tema": "Cirurgia oncológica e oncoplastia — Ressecção oncoplástica",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Quadro 1: descolamento; quadro 2: bloco em espessura total; quadro 3: sutura glandular.\n\nApós descolar pele e subcutâneo, a excisão vai do subcutâneo até a fáscia peitoral; no fim, reaproxima-se a glândula.",
+  "analise": {
+   "A": "A excisão não atravessa o peitoral.",
+   "B": "O músculo não é incluído de rotina.",
+   "C": "O limite profundo é a fáscia peitoral.",
+   "E": "Não garante espessura total nem facilita a mobilização."
+  },
+  "perola": "Descolar, excisar até a fáscia, suturar a glândula.",
+  "pegadinhas": "Sem a reaproximação glandular, a cavidade retrai e deforma.",
+  "evidencias": "• Livro: 1.4, p. 51 (Fig. 2).\n• Figura 2, seção 1.4, p. 51.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 68,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/68.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 69,
+  "enunciado": "Recidiva próxima ao peitoral maior após mastectomia poupadora, sem radioterapia, em educadora física com dorso escasso. Após mastectomia radical com retirada parcial do peitoral, a reconstrução adotada foi:",
+  "alternativas": {
+   "A": "Expansor coberto pelo peitoral remanescente e por matriz.",
+   "B": "Implante pré-peitoral direto, sem matriz.",
+   "C": "Grande dorsal com implante, por ser o retalho de resgate.",
+   "D": "Fechamento simples e lipoenxertia após dois anos.",
+   "E": "TRAM bipediculado, por não haver radioterapia."
+  },
+  "gabarito": "A",
+  "tema": "Reconstrução de resgate — Resgate individualizado",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: Primeira: lesão medial marcada. Segunda: dorso magro. Terceira: loja com matriz.\n\nSem radioterapia prévia, usou-se expansor coberto pelo peitoral remanescente e matriz dérmica. O dorso escasso e a atividade física desaconselham o latíssimo.",
+  "analise": {
+   "B": "Faltava cobertura após ressecar o peitoral.",
+   "C": "O dorso é escasso e a paciente depende do músculo.",
+   "D": "Não foi a conduta do caso.",
+   "E": "Não foi a escolha e traria morbidade abdominal."
+  },
+  "perola": "Sem RT, o aloplástico continua sendo opção no resgate.",
+  "pegadinhas": "A falha ou recidiva não leva automaticamente ao retalho: avalie RT, doadora e função.",
+  "evidencias": "• Livro: 1.15, p. 251 (Figs. 4–6).\n• Figura 4, seção 1.15, p. 251.\n• Figura 5, seção 1.15, p. 251.\n• Figura 6, seção 1.15, p. 251.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 69,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/69.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 70,
+  "enunciado": "Das situações abaixo, a que aparece na lista de contraindicações não relativas ao tratamento conservador é:",
+  "alternativas": {
+   "A": "Microcalcificações difusas suspeitas em toda a mama.",
+   "B": "Tumor de 5,5 cm em mama volumosa.",
+   "C": "Lúpus com acometimento cutâneo.",
+   "D": "Radioterapia prévia na mama ou na parede torácica.",
+   "E": "Seguimento clínico incerto."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia oncológica e oncoplastia — Cirurgia conservadora",
+  "nivel": "Intermediária",
+  "raciocinio": "Microcalcificações difusas suspeitas em todo o parênquima contraindicam a conservação. As demais são relativas.",
+  "analise": {
+   "B": "Tumor > 5 cm é contraindicação relativa.",
+   "C": "Colagenose com pele é relativa.",
+   "D": "Relativa.",
+   "E": "Relativa."
+  },
+  "perola": "Não relativas: gestação com RT necessária, microcalcificação difusa, doença sem margem ou estética possível.",
+  "pegadinhas": "RT prévia costuma ser lembrada como absoluta, mas o livro a lista como relativa.",
+  "evidencias": "• Livro: 1.4, p. 49–50.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 70,
+  "capitulo": 1
+ },
+ {
+  "n": 71,
+  "enunciado": "Para reduzir a complicação mais comum da área doadora do retalho de grande dorsal, os autores enfatizam:",
+  "alternativas": {
+   "A": "Preservação da inserção umeral.",
+   "B": "Dreno isolado mantido por mais tempo.",
+   "C": "Antibiótico terapêutico por 14 dias.",
+   "D": "Enxerto de pele na área doadora.",
+   "E": "Pontos de adesão associados à drenagem."
+  },
+  "gabarito": "E",
+  "tema": "Retalho de grande dorsal — Área doadora do grande dorsal",
+  "nivel": "Intermediária",
+  "raciocinio": "A complicação mais comum é o seroma dorsal. Só o dreno não o evita; pontos de adesão reduzem o espaço morto.",
+  "analise": {
+   "A": "Relaciona-se ao arco de rotação, não ao seroma.",
+   "B": "O livro afirma que o dreno isolado não evita seroma.",
+   "C": "Previne infecção, não seroma.",
+   "D": "O fechamento é primário."
+  },
+  "perola": "Seroma dorsal: adesão + dreno.",
+  "pegadinhas": "Hematoma, infecção e necrose somam menos de 1%.",
+  "evidencias": "• Livro: 1.12, p. 200–202.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 71,
+  "capitulo": 1
+ },
+ {
+  "n": 72,
+  "enunciado": "Durante DIEP planejado, as perfurantes são finas. O cirurgião converte para retalho que leva só o segmento central do reto e mantém as faixas medial e lateral. A classificação é:",
+  "alternativas": {
+   "A": "TRAM pediculado bipediculado.",
+   "B": "TRAM livre MS-0.",
+   "C": "TRAM livre MS-2.",
+   "D": "TRAM livre MS-1.",
+   "E": "DIEP com perfurante única."
+  },
+  "gabarito": "C",
+  "tema": "Retalhos livres abdominais — TRAM livre: preservação muscular",
+  "nivel": "Difícil",
+  "raciocinio": "MS-2 preserva os segmentos medial e lateral; MS-1 preserva um deles; MS-0 secciona toda a largura.",
+  "analise": {
+   "A": "Leva os dois músculos retos, sem anastomose.",
+   "B": "Não preservaria nenhuma.",
+   "D": "Preservaria apenas uma das faixas.",
+   "E": "O DIEP não leva segmento muscular."
+  },
+  "perola": "O número indica quantas faixas ficam: 0, 1 ou 2.",
+  "pegadinhas": "Quanto maior o MS, menor a perda muscular.",
+  "evidencias": "• Livro: 1.14, p. 229, 233.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 72,
+  "capitulo": 1
+ },
+ {
+  "n": 73,
+  "enunciado": "Mulher de 52 anos, carcinoma ductal invasor RE 90%, RP 10%, HER-2 negativo e Ki-67 de 25%. Segundo a tabela do capítulo, o subtipo é:",
+  "alternativas": {
+   "A": "Luminal A.",
+   "B": "Luminal B.",
+   "C": "Luminal B HER-2.",
+   "D": "Superexpressão de HER-2.",
+   "E": "Triplo-negativo."
+  },
+  "gabarito": "B",
+  "tema": "Diagnóstico e patologia — Subtipos moleculares",
+  "nivel": "Intermediária",
+  "raciocinio": "RE e/ou RP positivos, HER-2 negativo e Ki-67 ≥ 14% definem Luminal B.",
+  "analise": {
+   "A": "Exigiria Ki-67 < 14%.",
+   "C": "Exigiria HER-2 positivo.",
+   "D": "Exigiria RE e RP negativos com HER-2 positivo.",
+   "E": "Há receptores hormonais positivos."
+  },
+  "perola": "Ki-67 de 14% separa A de B.",
+  "pegadinhas": "Consensos atuais usam corte próximo de 20%; com 25%, a resposta não muda.",
+  "evidencias": "• Livro: 1.3, p. 45–46 (Tab. 1).\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 73,
+  "capitulo": 1
+ },
+ {
+  "n": 74,
+  "enunciado": "Das situações abaixo, após mastectomia, a que tem indicação padrão de radioterapia de parede e linfonodos regionais, segundo o capítulo, é:",
+  "alternativas": {
+   "A": "Tumor de 1,8 cm, G3, axila negativa.",
+   "B": "Tumor de 3,0 cm, HER-2 positivo, axila negativa.",
+   "C": "CDIS extenso com margens de 3 mm.",
+   "D": "Tumor de 2,0 cm, triplo-negativo, sentinela negativo.",
+   "E": "Tumor de 2,2 cm, RH positivo, cinco linfonodos positivos."
+  },
+  "gabarito": "E",
+  "tema": "Tratamento adjuvante — Radioterapia pós-mastectomia",
+  "nivel": "Intermediária",
+  "raciocinio": "Indicações: ≥ 4 linfonodos, tumor > 5 cm ou T4. Entre 1 e 3 linfonodos, considerar.",
+  "analise": {
+   "A": "Grau isolado não indica.",
+   "B": "Subtipo HER-2 isolado não indica.",
+   "C": "CDIS com margem livre após mastectomia não preenche critério.",
+   "D": "Subtipo triplo-negativo isolado não é critério no capítulo.",
+   "E": "Correta: ≥ 4 linfonodos."
+  },
+  "perola": "4 linfonodos, 5 cm, T4.",
+  "pegadinhas": "Biologia agressiva orienta tratamento sistêmico, não o critério clássico de RT.",
+  "evidencias": "• Livro: 1.5, p. 70–71.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 74,
+  "capitulo": 1
+ },
+ {
+  "n": 75,
+  "enunciado": "Dois usos da matriz dérmica acelular: A (esquerda) e B (direita). A associação correta entre imagem, plano e consequência é:",
+  "alternativas": {
+   "A": "A: subpeitoral; reduz o rippling. B: pré-peitoral; elimina a animação.",
+   "B": "A: pré-peitoral; aumenta a animação. B: subpeitoral; dispensa o peitoral maior.",
+   "C": "A: subpeitoral; amplia a dissecção do serrátil. B: subpeitoral; exige sutura à clavícula.",
+   "D": "A: pré-peitoral; reduz o rippling. B: pré-peitoral; evita a dissecção do serrátil.",
+   "E": "A: pré-peitoral; elimina a animação. B: subpeitoral; reduz a dissecção do serrátil."
+  },
+  "gabarito": "E",
+  "tema": "Mastectomias e reconstrução imediata — Matriz dérmica e planos",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: A: matriz suturada ao redor de todo o implante, fora do corpo. B: músculo em cima, faixa clara de matriz embaixo.\n\nA é o implante totalmente envelopado (ravioli), para o plano pré-peitoral, sem animação. B é a matriz como suporte inferolateral do plano subpeitoral, substituindo o serrátil.",
+  "analise": {
+   "A": "Inverte os planos.",
+   "B": "O pré-peitoral evita animação e B usa o peitoral maior.",
+   "C": "A não é subpeitoral e a matriz diminui a dissecção.",
+   "D": "Pré-peitoral tem mais rippling e B não é pré-peitoral."
+  },
+  "perola": "Pré-peitoral: sem animação, mais rippling. Subpeitoral: o oposto.",
+  "pegadinhas": "No livro, a legenda descreve as fotos em ordem invertida.",
+  "evidencias": "• Livro: 1.8, p. 127–128 (Fig. 8); 1.9, p. 143–145.\n• Figura 8, seção 1.8, p. 128.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 75,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/75.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 76,
+  "enunciado": "Lâmina da interface entre cápsula e matriz dérmica porcina em contato com expansor. A linha pontilhada separa os dois tecidos. A interpretação correta é:",
+  "alternativas": {
+   "A": "1 é necrose da matriz; 2 é rejeição imunológica.",
+   "B": "1 é epiderme expandida; 2 é derme atrófica.",
+   "C": "1 é metaplasia semelhante à sinóvia na cápsula; 2 é matriz sem ela.",
+   "D": "1 é infiltrado de linfoma T; 2 é cápsula normal.",
+   "E": "1 é metaplasia semelhante à sinóvia na matriz; 2 é cápsula sem ela."
+  },
+  "gabarito": "C",
+  "tema": "Matriz dérmica acelular — Histologia da matriz",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: 1 aponta a superfície irregular e celular à esquerda; 2, a superfície lisa e densa à direita; 3 marca a transição.\n\nHá metaplasia semelhante à sinóvia na cápsula (1) e ausência sobre a matriz (2), o que sugere resposta inflamatória mais fraca nesta.",
+  "analise": {
+   "A": "A matriz se integra sem rejeição imunológica.",
+   "B": "A figura não é de pele.",
+   "D": "Não há esse diagnóstico na figura.",
+   "E": "Tecidos invertidos."
+  },
+  "perola": "Metaplasia sinovial é marca de resposta a corpo estranho na cápsula.",
+  "pegadinhas": "É a base proposta para a menor contratura com matriz.",
+  "evidencias": "• Livro: 1.10, p. 162 (Fig. 9).\n• Figura 9, seção 1.10, p. 162.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 76,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/76.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 77,
+  "enunciado": "A sequência A–D vai do pré-operatório à fase final da reconstrução do CAP. Sobre ela e os intervalos do capítulo, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "Após simetrização, aguardam-se três meses para pigmentar.",
+   "B": "Em C, houve pigmentação antes da criação de relevo papilar.",
+   "C": "Em D, há enxerto de papila associado à pigmentação.",
+   "D": "Após enxerto de papila, aguardam-se seis meses para pigmentar.",
+   "E": "Em B, a simetrização contralateral já foi realizada."
+  },
+  "gabarito": "D",
+  "tema": "Reconstrução do CAP — Sequência do CAP",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: B tem mama sem CAP; C ganha cor; D ganha cor e projeção.\n\nApós enxerto de papila, a tabela recomenda dois meses antes de pigmentar.",
+  "analise": {
+   "A": "Verdadeira.",
+   "B": "Verdadeira: C é a primeira pigmentação.",
+   "C": "Verdadeira.",
+   "D": "Incorreta, é o gabarito: são dois meses; seis valem para enxerto de aréola.",
+   "E": "Verdadeira."
+  },
+  "perola": "Papila enxertada 2 meses; papila por retalho 3; aréola enxertada 6.",
+  "pegadinhas": "A tabela separa enxerto e retalho de papila.",
+  "evidencias": "• Livro: 1.16, p. 262–263 (Fig. 7, Tab. 1).\n• Figura 7, seção 1.16, p. 263.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 77,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/77.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 78,
+  "enunciado": "Paciente reconstruída com retalho terminou a radioterapia há 2 meses e a quimioterapia há 5 meses. Deseja reconstrução do CAP com pigmentação. O capítulo orienta aguardar, no mínimo, mais:",
+  "alternativas": {
+   "A": "1 mês, pois bastam 3 meses após a radioterapia.",
+   "B": "Nenhum tempo, pois a quimioterapia já terminou há mais de 3 meses.",
+   "C": "4 meses, pois são necessários 6 meses após a radioterapia.",
+   "D": "10 meses, pois é necessário 1 ano após a radioterapia.",
+   "E": "1 mês, pois são necessários 6 meses após a quimioterapia."
+  },
+  "gabarito": "C",
+  "tema": "Reconstrução do CAP — CAP: momento",
+  "nivel": "Intermediária",
+  "raciocinio": "O intervalo mínimo é de 6 meses após a RT (faltam 4) e 3 meses após a QT (já cumpridos).",
+  "analise": {
+   "A": "3 meses é o prazo da QT e do retalho sem necrose.",
+   "B": "A RT ainda limita.",
+   "D": "Um ano é o ideal para cicatrização por segunda intenção.",
+   "E": "A QT pede 3 meses no texto (2–6 na tabela, conforme variação ponderal)."
+  },
+  "perola": "RT 6 meses; QT 3 meses.",
+  "pegadinhas": "Prevalece o prazo mais longo ainda não cumprido.",
+  "evidencias": "• Livro: 1.16, p. 262–263 (Tab. 1).\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 78,
+  "capitulo": 1
+ },
+ {
+  "n": 79,
+  "enunciado": "As fibras do reto estão afastadas e o pedículo está visível. A pinça segura uma estrutura que deve ser mantida. Ela é e sua lesão favorece:",
+  "alternativas": {
+   "A": "Nervo toracodorsal; fraqueza na adução do braço.",
+   "B": "Ligamento redondo; hérnia inguinal.",
+   "C": "Perfurante principal; necrose total do retalho.",
+   "D": "Veia epigástrica superficial; congestão do retalho.",
+   "E": "Nervo motor do reto; perda de contração e abaulamento."
+  },
+  "gabarito": "E",
+  "tema": "Retalhos livres abdominais — Estrutura preservada no DIEP",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: A pinça segura uma fita fina que cruza as fibras afastadas; o pedículo está mais profundo.\n\nA pinça mostra a inervação motora. Sua lesão leva a perda de contratilidade e maior risco de abaulamento.",
+  "analise": {
+   "A": "Pertence ao grande dorsal.",
+   "B": "Não está nesse campo.",
+   "C": "O pedículo está ao fundo; a pinça segura o nervo.",
+   "D": "É subcutânea, fora do reto."
+  },
+  "perola": "DIEP preserva músculo e nervo.",
+  "pegadinhas": "Preservar o músculo denervado não basta.",
+  "evidencias": "• Livro: 1.14, p. 228, 233 (Fig. 5).\n• Figura 5, seção 1.14, p. 228.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 79,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/79.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 80,
+  "enunciado": "Tumor central com ressecção do CAP, reconstruído conforme o esquema. A função da ilha de pele na extremidade do retalho é:",
+  "alternativas": {
+   "A": "Substituir a placa areolar ressecada.",
+   "B": "Fornecer enxerto de pele para a mama oposta.",
+   "C": "Monitorar o pedículo e ser retirada em 48 horas.",
+   "D": "Alongar o sulco inframamário lateralmente.",
+   "E": "Cobrir implante posicionado sob o parênquima."
+  },
+  "gabarito": "A",
+  "tema": "Cirurgia oncológica e oncoplastia — Plug flap central",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: O disco desenhado no polo inferior passa a ocupar a posição do tumor.\n\nNa quadrantectomia central, a ilha substitui a placa areolar; o corpo do retalho repõe o volume.",
+  "analise": {
+   "B": "A oposta é simetrizada por mamoplastia.",
+   "C": "Função de ilha de monitorização, que não se aplica aqui.",
+   "D": "A ilha fica no centro da mama.",
+   "E": "A técnica não usa implante."
+  },
+  "perola": "Plug flap central: pele no lugar do CAP, volume embaixo.",
+  "pegadinhas": "No quadrante superior, a mesma ilha repõe pele à distância, por túnel.",
+  "evidencias": "• Livro: 1.4, p. 54–55; 1.7, p. 109 (Fig. 10).\n• Figura 10, seção 1.4, p. 55.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 80,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/80.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 81,
+  "enunciado": "O autor incisa primeiro a borda superior do fuso, descola até o xifoide e flexiona a paciente de 20 a 30 graus antes de incisar a marca inferior. A razão é:",
+  "alternativas": {
+   "A": "Facilitar o descolamento do músculo reto de sua bainha posterior.",
+   "B": "Aumentar o fluxo pelos vasos epigástricos inferiores.",
+   "C": "Prevenir embolia durante a secção dos vasos profundos.",
+   "D": "Permitir a passagem do retalho pelo túnel torácico.",
+   "E": "Conferir se o retalho superior alcança a marca inferior sem tensão."
+  },
+  "gabarito": "E",
+  "tema": "Retalho TRAM — Sequência do TRAM",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: Nas fotos do campo, o retalho supraumbilical já está elevado e a ilha ainda não foi solta embaixo.\n\nCom o retalho superior tracionado até o púbis, confere-se e ajusta-se a marca inferior, sem excesso nem falta de pele.",
+  "analise": {
+   "A": "Esse tempo é posterior e com a paciente na horizontal.",
+   "B": "A posição não tem esse objetivo.",
+   "C": "Não é a justificativa descrita.",
+   "D": "O túnel é feito depois."
+  },
+  "perola": "Testar o fechamento antes de se comprometer com a incisão baixa.",
+  "pegadinhas": "A manobra de tração é atribuída a Sinder.",
+  "evidencias": "• Livro: 1.11, p. 180–181 (Fig. 4).\n• Figura 4, seção 1.11, p. 180.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 81,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/81.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 82,
+  "enunciado": "Mama pequena, quadrantectomia superior externa de 30% do volume com pele. Não há parênquima para remodelar, e a radioterapia está programada. A melhor reconstrução imediata, segundo a autora, é:",
+  "alternativas": {
+   "A": "Implante submuscular, porque a radioterapia ainda não ocorreu.",
+   "B": "Latíssimo do dorso, por ser padrão-ouro em qualquer momento.",
+   "C": "Toracodorsal lateral, preservando o latíssimo para eventual resgate.",
+   "D": "Mamoplastia de pedículo inferior, com simetrização contralateral.",
+   "E": "Fechamento primário, com latíssimo programado após a radioterapia."
+  },
+  "gabarito": "C",
+  "tema": "Sequelas da cirurgia conservadora — Mama não doadora e reserva de retalho",
+  "nivel": "Difícil",
+  "raciocinio": "Mama não doadora pede substituição de volume com retalho locorregional. O latíssimo fica reservado para mastectomia de resgate.",
+  "analise": {
+   "A": "Aloplástico imediato na quadrantectomia é exceção: RT e falta de pele.",
+   "B": "Padrão-ouro na reconstrução tardia; na imediata é exceção.",
+   "D": "Remodelamento exige mama doadora.",
+   "E": "Deixa deformidade previsível e perde a vantagem da imediata."
+  },
+  "perola": "Imediata não doadora = locorregional. Tardia irradiada = latíssimo.",
+  "pegadinhas": "O momento muda o papel do latíssimo.",
+  "evidencias": "• Livro: 1.7, p. 102–103, 111–116.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 82,
+  "capitulo": 1
+ },
+ {
+  "n": 83,
+  "enunciado": "As sequências A (superior) e B (inferior) ilustram dois conceitos que orientam a reconstrução imediata. O critério que separa as duas pacientes é:",
+  "alternativas": {
+   "A": "Grau de ptose segundo Regnault.",
+   "B": "Subtipo molecular do tumor.",
+   "C": "Disponibilidade de parênquima após a ressecção.",
+   "D": "Indicação de radioterapia adjuvante.",
+   "E": "Volume mamário total medido antes da cirurgia."
+  },
+  "gabarito": "C",
+  "tema": "Sequelas da cirurgia conservadora — Mamas doadoras e não doadoras",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Em A, o defeito é fechado com a própria mama; em B, usa-se tecido lateral do tórax.\n\nA designação depende do parênquima remanescente após a ressecção, independentemente do volume inicial da mama.",
+  "analise": {
+   "A": "Regnault orienta incisões na seção 1.9.",
+   "B": "Influencia o tratamento sistêmico, não a disponibilidade de tecido.",
+   "D": "A radioterapia é indicada em ambas.",
+   "E": "O livro afirma que a designação independe do volume inicial."
+  },
+  "perola": "Remanescente, não inicial.",
+  "pegadinhas": "Mama grande com ressecção ampla pode ser não doadora.",
+  "evidencias": "• Livro: 1.7, p. 105–106 (Figs. 4 e 5).\n• Figura 4, seção 1.7, p. 105.\n• Figura 5, seção 1.7, p. 106.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 83,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/83.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 84,
+  "enunciado": "As ilustrações comparam cobertura muscular total (esquerda) e dual plane com matriz (direita). Assinale a INCORRETA:",
+  "alternativas": {
+   "A": "A cobertura total tem a desvantagem da animação.",
+   "B": "A matriz é suturada ao sulco e à linha axilar anterior.",
+   "C": "A matriz facilita implantes imediatos de volume maior.",
+   "D": "A matriz reduz infecção e seroma às custas de mais contratura.",
+   "E": "A cobertura total protege o implante se houver necrose da pele."
+  },
+  "gabarito": "D",
+  "tema": "Expansores e implantes — Planos do implante",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: À direita, a faixa clara inferolateral é a matriz abaixo da borda do peitoral.\n\nNa meta-análise citada (23 estudos, mais de 6.100 pacientes), a matriz aumentou infecção e seroma e reduziu contratura e mau posicionamento.",
+  "analise": {
+   "A": "Verdadeira.",
+   "B": "Verdadeira.",
+   "C": "Verdadeira: permite lojas maiores.",
+   "D": "Incorreta, é o gabarito: a relação é a inversa.",
+   "E": "Verdadeira."
+  },
+  "perola": "Matriz: ↓ contratura, ↑ infecção e seroma.",
+  "pegadinhas": "O sentido da associação é o alvo preferido de inversão.",
+  "evidencias": "• Livro: 1.9, p. 143–145 (Fig. 9).\n• Figura 9, seção 1.9, p. 144.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 84,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/84.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 85,
+  "enunciado": "Tumor de quadrante superior externo que não cabe na marcação padrão. Após o deslizamento cranial de retalho inferior para fechar o defeito, a sequência da mesma mama inclui:",
+  "alternativas": {
+   "A": "Inclusão de implante, com cicatriz periareolar.",
+   "B": "Transposição de ilha de pele por túnel, com cicatriz em T.",
+   "C": "Bipartição da mama, com cicatriz inframamária.",
+   "D": "Ressecção compensatória do mesmo lado, com cicatriz em S.",
+   "E": "Ressecção compensatória do lado oposto, com cicatriz em Z."
+  },
+  "gabarito": "E",
+  "tema": "Sequelas da cirurgia conservadora — Técnica de Ching",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: A última foto mostra linha lateral superior que se quebra na aréola e segue vertical.\n\nComo o retalho deslizou de um lado, é necessária ressecção compensatória de volume e pele do outro lado; a cicatriz resultante é em Z.",
+  "analise": {
+   "A": "Não se usa implante na técnica.",
+   "B": "Descreve o plug flap.",
+   "C": "Bipartição é outra técnica.",
+   "D": "A cicatriz em S é da rotação de matriz."
+  },
+  "perola": "Ching = Z; oposta = T invertido.",
+  "pegadinhas": "A liberação vertical vai da aréola ao sulco, até a fáscia peitoral.",
+  "evidencias": "• Livro: 1.7, p. 108 (Fig. 10).\n• Figura 10, seção 1.7, p. 108.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 85,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/85.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 86,
+  "enunciado": "As imagens A (esquerda) e B (direita) mostram duas orientações de ilha para o mesmo retalho perfurante. Assinale a correta:",
+  "alternativas": {
+   "A": "A permite incluir mais perfurantes; em ambas, elas ficam 2–3 cm anteriores à borda do latíssimo.",
+   "B": "B permite incluir mais perfurantes; em ambas, elas ficam 2–3 cm posteriores à borda do latíssimo.",
+   "C": "A é a mais segura; a primeira perfurante fica 2–3 cm abaixo da prega axilar.",
+   "D": "B esconde melhor a cicatriz; a primeira perfurante fica 6–8 cm abaixo da prega axilar.",
+   "E": "A e B têm segurança igual; as perfurantes emergem entre o 5º e o 8º espaços intercostais."
+  },
+  "gabarito": "B",
+  "tema": "Retalhos de perfurantes — TDAP: planejamento",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: A: fuso transversal, na linha do sutiã. B: fuso ao longo da borda do latíssimo, com perfurantes marcadas no eixo.\n\nNo TDAP, a ilha longitudinal segue o eixo das perfurantes, 2–3 cm posterior à borda lateral do latíssimo; a primeira fica 6–8 cm abaixo da prega axilar.",
+  "analise": {
+   "A": "A vantagem é da longitudinal e a posição é posterior.",
+   "C": "Confunde 2–3 cm (distância da borda) com 6–8 cm (distância da prega).",
+   "D": "Quem esconde melhor a cicatriz é a transversa (A).",
+   "E": "5º–8º espaços descreve o LICAP."
+  },
+  "perola": "Transversa = estética; longitudinal = segurança vascular.",
+  "pegadinhas": "A distância de 6–8 cm está certa em D: o erro está na primeira metade.",
+  "evidencias": "• Livro: 1.13, p. 216–217 (Figs. 10 e 11).\n• Figura 10, seção 1.13, p. 217.\n• Figura 11, seção 1.13, p. 217.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 86,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/86.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 87,
+  "enunciado": "Sobre o manejo pós-operatório da reconstrução com expansor ou implante, descrito na seção 1.9, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "Os drenos são retirados com débito inferior a 40 ml em 24 horas.",
+   "B": "Após explante, novo expansor aguarda ao menos três meses.",
+   "C": "Com CAP preservado e implante direto, o sutiã é iniciado na sala.",
+   "D": "A antibioticoprofilaxia é mantida por sete dias.",
+   "E": "Hematoma tardio deve ser levado ao centro cirúrgico."
+  },
+  "gabarito": "C",
+  "tema": "Expansores e implantes — Pós-operatório com aloplásticos",
+  "nivel": "Intermediária",
+  "raciocinio": "Com CAP preservado e implante direto, a paciente não deve usar sutiã até o primeiro retorno, para proteger a vascularização da aréola.",
+  "analise": {
+   "A": "Verdadeira.",
+   "B": "Verdadeira.",
+   "D": "Verdadeira.",
+   "E": "Verdadeira."
+  },
+  "perola": "CAP preservado + DTI = sem compressão inicial.",
+  "pegadinhas": "Nas demais pacientes, o sutiã é recomendado.",
+  "evidencias": "• Livro: 1.9, p. 146–149.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 87,
+  "capitulo": 1
+ },
+ {
+  "n": 88,
+  "enunciado": "Mama pequena com defeito após ressecção de CDIS. À esquerda, o planejamento; à direita, o retalho elevado. Pela localização da ilha, o retalho e seu suprimento são:",
+  "alternativas": {
+   "A": "LICAP; perfurantes intercostais laterais à frente da borda do latíssimo.",
+   "B": "TDAP; perfurantes do ramo descendente da artéria toracodorsal.",
+   "C": "IMAP; segunda perfurante da artéria mamária interna.",
+   "D": "AICAP; perfurantes dos vasos intercostais anteriores.",
+   "E": "SIEA; vasos epigástricos inferiores superficiais."
+  },
+  "gabarito": "D",
+  "tema": "Retalhos de perfurantes — AICAP",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: O defeito está na junção dos quadrantes inferiores, e o fuso acompanha o sulco inframamário por baixo.\n\nIlha pequena no abdômen superior, logo abaixo do sulco, para defeito inferior = AICAP.",
+  "analise": {
+   "A": "LICAP ocupa a região lateral do tórax e serve a quadrantes laterais.",
+   "B": "TDAP fica sobre a borda do latíssimo.",
+   "C": "IMAP tem ilha paraesternal/anteromedial.",
+   "E": "SIEA é abdominal inferior e livre."
+  },
+  "perola": "Sulco + defeito inferior = AICAP; lateral = LICAP ou TDAP.",
+  "pegadinhas": "A região lateral da área doadora do AICAP tem as perfurantes mais numerosas e calibrosas.",
+  "evidencias": "• Livro: 1.13, p. 220–221 (Figs. 16A–C).\n• Figura 16A, seção 1.13, p. 220.\n• Figura 16B, seção 1.13, p. 221.\n• Figura 16C, seção 1.13, p. 221.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 88,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/88.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 89,
+  "enunciado": "As fotos mostram mamas de geometria diferente antes e depois da criação da aréola. Sobre a marcação, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "A marcação deve ser feita, de preferência, após a simetrização.",
+   "B": "Procura-se formar um triângulo equilátero com os CAP.",
+   "C": "A paciente pode apontar a posição com os olhos fechados.",
+   "D": "O ponto de maior projeção da mama deve ser considerado.",
+   "E": "Medidas absolutas iguais nos dois lados dão a melhor posição."
+  },
+  "gabarito": "E",
+  "tema": "Reconstrução do CAP — Posicionamento do CAP",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: A mama reconstruída é mais alta e curta; a aréola foi posta em proporção, não na mesma altura.\n\nO posicionamento mediolateral é mais coerente pela proporção de mama medial e lateral à aréola, em espelho, e não por medidas absolutas.",
+  "analise": {
+   "A": "Verdadeira.",
+   "B": "Verdadeira.",
+   "C": "Verdadeira: uso da propriocepção.",
+   "D": "Verdadeira."
+  },
+  "perola": "Proporção em espelho vence a régua.",
+  "pegadinhas": "Corrigir o CAP mal posicionado é complexo: a prevenção está na marcação.",
+  "evidencias": "• Livro: 1.16, p. 256, 261 (Fig. 1).\n• Figura 1, seção 1.16, p. 256.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 89,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/89.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 90,
+  "enunciado": "O relatório cirúrgico descreve excisão de ilha de pele, dissecção axilar dos níveis I a III e retirada do peitoral menor, com peitoral maior presente. Na reconstrução imediata, o cirurgião conclui que foi feita a mastectomia de:",
+  "alternativas": {
+   "A": "Halsted.",
+   "B": "Madden.",
+   "C": "Patey.",
+   "D": "Freeman.",
+   "E": "Veronesi."
+  },
+  "gabarito": "C",
+  "tema": "Cirurgia oncológica e oncoplastia — Tipos de mastectomia radical",
+  "nivel": "Difícil",
+  "raciocinio": "Patey (1948) remove o peitoral menor. Madden preserva ambos e Halsted remove ambos.",
+  "analise": {
+   "A": "Removeria os dois, com ampla excisão de pele.",
+   "B": "Preservaria os dois peitorais.",
+   "D": "Descreveu a mastectomia subcutânea.",
+   "E": "Associado à quadrantectomia."
+  },
+  "perola": "Menor retirado = Patey.",
+  "pegadinhas": "Com o peitoral maior presente, ainda há cobertura para a loja.",
+  "evidencias": "• Livro: 1.4, p. 58–59.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 90,
+  "capitulo": 1
+ },
+ {
+  "n": 91,
+  "enunciado": "Mulher tratada para doença de Hodgkin com radioterapia torácica, concluída aos 24 anos. Segundo o capítulo, a mamografia de rastreamento deve começar aos:",
+  "alternativas": {
+   "A": "25 anos.",
+   "B": "32 anos.",
+   "C": "34 anos.",
+   "D": "40 anos.",
+   "E": "50 anos."
+  },
+  "gabarito": "B",
+  "tema": "Diagnóstico e patologia — Rastreamento em alto risco",
+  "nivel": "Intermediária",
+  "raciocinio": "Após RT de tórax ou axila entre 18 e 30 anos, iniciar mamografia oito anos após o término: 24 + 8 = 32.",
+  "analise": {
+   "A": "É a idade de início no BRCA-2.",
+   "C": "Suporia intervalo de dez anos.",
+   "D": "É o início no risco habitual pela SBM.",
+   "E": "É o início proposto por Inca e OMS."
+  },
+  "perola": "Hodgkin: término + 8 anos.",
+  "pegadinhas": "Os dez anos valem para a idade do parente de 1º grau.",
+  "evidencias": "• Livro: 1.3, p. 42.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 91,
+  "capitulo": 1
+ },
+ {
+  "n": 92,
+  "enunciado": "Sobre indicações e contraindicações do retalho miocutâneo do grande dorsal, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "Ausência congênita do músculo é contraindicação absoluta.",
+   "B": "Linfedema homolateral é contraindicação relativa.",
+   "C": "Toracotomia com secção homolateral do músculo é contraindicação absoluta.",
+   "D": "Falha prévia de prótese ou de TRAM pode indicar o retalho.",
+   "E": "Tabagismo é contraindicação absoluta, como ocorre no TRAM."
+  },
+  "gabarito": "E",
+  "tema": "Retalho de grande dorsal — Grande dorsal: contraindicações",
+  "nivel": "Intermediária",
+  "raciocinio": "A rede vascular robusta torna o uso relativamente seguro em fumantes: tabagismo é contraindicação relativa.",
+  "analise": {
+   "A": "Verdadeira.",
+   "B": "Verdadeira.",
+   "C": "Verdadeira.",
+   "D": "Verdadeira: é retalho de resgate."
+  },
+  "perola": "Absolutas: ausência, toracotomia com secção, lesão do pedículo.",
+  "pegadinhas": "Irradiação axilar também é relativa.",
+  "evidencias": "• Livro: 1.12, p. 196–197, 201–202.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 92,
+  "capitulo": 1
+ },
+ {
+  "n": 93,
+  "enunciado": "Após mastectomia bilateral com reconstrução imediata por implantes, sem radioterapia, a paciente evoluiu conforme a sequência. No momento da segunda foto, a orientação do capítulo para grandes necroses é:",
+  "alternativas": {
+   "A": "Desbridar já nas primeiras horas, antes da delimitação, e manter o volume do implante.",
+   "B": "Observar até a eliminação da escara e acelerar a expansão para fechar a ferida.",
+   "C": "Desbridar após a delimitação e considerar troca por expansor ou mantê-lo desinflado.",
+   "D": "Retirar o implante e colocar novo expansor em até quatro semanas.",
+   "E": "Indicar latíssimo do dorso de imediato, pois aloplástico fica proscrito sem radioterapia."
+  },
+  "gabarito": "C",
+  "tema": "Expansores e implantes — Necrose e falha com implante",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: Foto 2: escara enegrecida com halo violáceo. Foto 3: perda do volume e cicatrizes retraídas bilaterais.\n\nGrandes necroses pedem abordagem agressiva depois de bem estabelecidas. No desbridamento, trocar por expansor ou mantê-lo desinflado permite fechar sem tensão.",
+  "analise": {
+   "A": "O livro diz \"nunca antes\" da delimitação.",
+   "B": "Expandir aumenta a tensão sobre tecido isquêmico.",
+   "D": "Após explante, o intervalo mínimo citado é de três meses.",
+   "E": "Sem RT, novo aloplástico é possível; foi o caso desta paciente (Fig. 2)."
+  },
+  "perola": "Delimitar → desbridar → aliviar tensão.",
+  "pegadinhas": "Falha sem RT ainda permite expansor e implante; com RT, o autólogo se impõe.",
+  "evidencias": "• Livro: 1.9, p. 149; 1.15, p. 245, 249 (Fig. 1).\n• Figura 1, seção 1.15, p. 249.\n• Figura 2, seção 1.15, p. 250.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 93,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/93.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 94,
+  "enunciado": "Paciente BRCA-1, mamas pequenas e sem ptose, fará mastectomia bilateral com preservação do CAP. Considerando o risco isquêmico descrito no capítulo, a incisão mais segura é a de número:",
+  "alternativas": {
+   "A": "1",
+   "B": "3",
+   "C": "4",
+   "D": "5",
+   "E": "6"
+  },
+  "gabarito": "A",
+  "tema": "Mastectomias e reconstrução imediata — Incisões na mastectomia",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: 1 está no sulco; 2 é horizontal lateral; 3 desce da aréola; 4 é o T invertido; 5 contorna a aréola; 6 é a asa supra-areolar; 7 é a vírgula.\n\nO trabalho citado coloca a inframamária (1) como a mais segura, seguida das radiais laterais e verticais.",
+  "analise": {
+   "A": "Correta: inframamária.",
+   "B": "3 é a radial vertical, segunda linha em segurança.",
+   "C": "4 é o padrão Wise, com maior risco ao CAP.",
+   "D": "5 é a periareolar inferior, que interrompe a circulação areolar.",
+   "E": "6 é bat wing, reservada a mama maior com ptose."
+  },
+  "perola": "Mama pequena sem ptose + CAP preservado = sulco inframamário.",
+  "pegadinhas": "A inframamária não reposiciona o CAP: se houver ptose, a escolha muda.",
+  "evidencias": "• Livro: 1.8, p. 125–126 (Fig. 6).\n• Figura 6, seção 1.8, p. 126.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 94,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/94.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 95,
+  "enunciado": "Sobre o procedimento ilustrado, realizado no pós-operatório de reconstrução com expansor, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "As sessões podem ser semanais ou quinzenais, conforme o desconforto.",
+   "B": "A solução injetada é fisiológica a 0,9% e estéril.",
+   "C": "Pode-se superexpandir 15% a 20% além da capacidade.",
+   "D": "Usa-se agulha calibrosa para acelerar a injeção da solução.",
+   "E": "Só se inicia com a ferida cutânea bem cicatrizada."
+  },
+  "gabarito": "D",
+  "tema": "Expansores e implantes — Processo de expansão",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: A agulha entra perpendicular na válvula, na face anterior do dispositivo.\n\nA punção usa scalp não muito grosso, com técnica sempre asséptica e solução fisiológica 0,9% estéril.",
+  "analise": {
+   "A": "Verdadeira.",
+   "B": "Verdadeira.",
+   "C": "Verdadeira: dá sobra de pele e certa ptose.",
+   "D": "Incorreta, é o gabarito: o scalp não deve ser muito grosso.",
+   "E": "Verdadeira."
+  },
+  "perola": "Expandir com ferida cicatrizada, técnica asséptica e agulha fina.",
+  "pegadinhas": "Na seção 1.11, a meta de sobra é maior: cerca de 50% do volume final.",
+  "evidencias": "• Livro: 1.9, p. 146–149 (Fig. 14).\n• Figura 14, seção 1.9, p. 148.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 95,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/95.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 96,
+  "enunciado": "Será incluído expansor com válvula a distância em paciente cuja reconstrução definitiva planejada é com TRAM. O local recomendado para a válvula e o motivo são:",
+  "alternativas": {
+   "A": "Sobre o esterno, no terço médio; facilita a palpação.",
+   "B": "5 cm abaixo do xifoide; fica no trajeto do pedículo do retalho.",
+   "C": "5 cm abaixo do sulco, atrás da linha axilar anterior; evita o túnel.",
+   "D": "Na região suprapúbica; será retirada com a pele.",
+   "E": "Na fossa infraclavicular; evita compressão pelo sutiã."
+  },
+  "gabarito": "B",
+  "tema": "Retalho TRAM — Válvula do expansor",
+  "nivel": "Difícil",
+  "raciocinio": "Se o plano é TRAM, a válvula fica 5 cm abaixo do apêndice xifoide, no trajeto do pedículo; surge durante o descolamento.",
+  "analise": {
+   "A": "Não descrito.",
+   "C": "É o local para implante ou grande dorsal.",
+   "D": "Não descrito.",
+   "E": "Não descrito."
+  },
+  "perola": "TRAM: xifoide. Implante ou dorsal: lateral, abaixo do sulco.",
+  "pegadinhas": "O túnel da válvula deve ser ocluído com fio inabsorvível, para ela não migrar.",
+  "evidencias": "• Livro: 1.11, p. 176.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 96,
+  "capitulo": 1
+ },
+ {
+  "n": 97,
+  "enunciado": "CDIS extenso em dois quadrantes, sem invasão na biópsia, com indicação de mastectomia e axila clinicamente negativa. A conduta axilar mais adequada e sua razão são:",
+  "alternativas": {
+   "A": "Nenhuma abordagem, pois CDIS não metastatiza e o sentinela pode ser feito depois.",
+   "B": "Sentinela em segundo tempo, se a peça mostrar invasão.",
+   "C": "Biópsia de sentinela no mesmo ato, pois depois ela se torna inviável.",
+   "D": "Dissecção axilar completa, pois o CDIS é extenso.",
+   "E": "Dissecção do nível I, para amostragem."
+  },
+  "gabarito": "C",
+  "tema": "Cirurgia oncológica e oncoplastia — CDIS e axila",
+  "nivel": "Difícil",
+  "raciocinio": "A mastectomia altera definitivamente a drenagem. Se houver invasão na peça (cerca de 25%), o sentinela já não seria viável.",
+  "analise": {
+   "A": "A pesquisa posterior não é tecnicamente viável.",
+   "B": "A drenagem já estaria alterada.",
+   "D": "Só se houver invasor ou metástase axilar.",
+   "E": "Não recomendada."
+  },
+  "perola": "CDIS + mastectomia = sentinela agora.",
+  "pegadinhas": "Na conservadora de CDIS, a regra é diferente, salvo excisão que altere a drenagem.",
+  "evidencias": "• Livro: 1.4, p. 48–49.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 97,
+  "capitulo": 1
+ },
+ {
+  "n": 98,
+  "enunciado": "Etapa de reconstrução com retalho abdominal livre. A bainha anterior foi aberta e um vaso é isolado com pinça. O retalho e o princípio técnico desta etapa são:",
+  "alternativas": {
+   "A": "DIEP; miotomia no sentido das fibras até os vasos epigástricos profundos.",
+   "B": "TRAM MS-0; secção de toda a largura do reto junto à arcada de Douglas.",
+   "C": "SIEA; dissecção subcutânea do vaso sem abertura da aponeurose.",
+   "D": "TRAM pediculado; preservação da artéria epigástrica superior no músculo.",
+   "E": "DIEP; excisão segmentar do músculo e da aponeurose ao redor do vaso."
+  },
+  "gabarito": "A",
+  "tema": "Retalhos livres abdominais — DIEP: dissecção",
+  "nivel": "Intermediária",
+  "raciocinio": "Leitura da imagem: O vaso na pinça emerge de fibras longitudinais íntegras. Acima está a gordura do retalho; abaixo, a bainha aberta.\n\nNo DIEP a perfurante é seguida no interior do reto, com dissecção longitudinal às fibras e preservação de músculo e nervos.",
+  "analise": {
+   "B": "MS-0 retira a largura toda; a foto mostra fibras preservadas.",
+   "C": "No SIEA a bainha não é aberta.",
+   "D": "No pediculado o músculo acompanha o retalho.",
+   "E": "Excisão segmentar é do TRAM livre, não do DIEP."
+  },
+  "perola": "DIEP = perfurante + miotomia longitudinal + reto preservado.",
+  "pegadinhas": "Bainha aberta afasta SIEA; ausência de músculo no retalho afasta TRAM.",
+  "evidencias": "• Livro: 1.14, p. 227–228, 233 (Figs. 3–5).\n• Figura 4, seção 1.14, p. 228.\n• Figura 5, seção 1.14, p. 228.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 98,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/98.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 99,
+  "enunciado": "No tempo ilustrado, a borda cranial da matriz é unida ao peitoral maior. A forma dessa união e sua vantagem são:",
+  "alternativas": {
+   "A": "Bordas topo a topo; menos tensão e melhor cicatrização.",
+   "B": "Músculo e matriz separados; drenagem livre entre os planos.",
+   "C": "Matriz fixada à clavícula; menos migração cranial.",
+   "D": "Músculo sobreposto à matriz; menos exposição e espaço morto.",
+   "E": "Matriz sobreposta à pele; menos seroma e sem necessidade de dreno."
+  },
+  "gabarito": "D",
+  "tema": "Matriz dérmica acelular — Sutura em jaquetão",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: Nas fotos, a borda muscular passa por cima da tela clara.\n\nO músculo recobre a extremidade cranial da tela; ao evitar topo a topo, reduz-se o risco de exposição e o espaço morto.",
+  "analise": {
+   "A": "É o que a técnica pretende evitar.",
+   "B": "As estruturas são suturadas.",
+   "C": "A matriz é fixada aos sulcos inferior e lateral.",
+   "E": "A sobreposição é com o músculo, e há drenos."
+  },
+  "perola": "Jaquetão = transpasse, como um paletó.",
+  "pegadinhas": "A fixação inferior usa poliglactina 2-0; pele à matriz, 3-0.",
+  "evidencias": "• Livro: 1.10, p. 159–161 (Fig. 6).\n• Figura 6, seção 1.10, p. 160.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 99,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/99.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ },
+ {
+  "n": 100,
+  "enunciado": "O retalho bilobado das fotos deriva do retalho de Holmström. Sobre esse retalho, assinale a INCORRETA:",
+  "alternativas": {
+   "A": "Tem base medial epigástrica e fica todo abaixo do sulco.",
+   "B": "A inclusão da fáscia profunda é essencial à viabilidade.",
+   "C": "É nutrido por perfurantes intercostais laterais.",
+   "D": "Não obriga a simetrizar a mama oposta.",
+   "E": "A cicatriz doadora fica na projeção lateral do sulco."
+  },
+  "gabarito": "A",
+  "tema": "Sequelas da cirurgia conservadora — Retalho toracodorsal lateral",
+  "nivel": "Difícil",
+  "raciocinio": "Leitura da imagem: O desenho de dois lobos sai da região axilar em direção ao defeito.\n\nO retalho toracodorsal lateral tem base lateral. A base medial, na região epigástrica, é do toracoepigástrico.",
+  "analise": {
+   "A": "Incorreta, é o gabarito: isso descreve o toracoepigástrico.",
+   "B": "Verdadeira.",
+   "C": "Verdadeira, ao nível da linha axilar anterior.",
+   "D": "Verdadeira: é retalho de substituição.",
+   "E": "Verdadeira: oculta sob o braço."
+  },
+  "perola": "Holmström lateral × toracoepigástrico medial.",
+  "pegadinhas": "Apesar do nome, não é nutrido pelos vasos toracodorsais.",
+  "evidencias": "• Livro: 1.7, p. 111–114 (Fig. 13).\n• Figura 13, seção 1.7, p. 112.\n• Fonte: Boggio R, Calazans D (org.). A Cirurgia Plástica em Capítulos, volume 2: Tronco. Capítulo 1.",
+  "pdf_origem": "ARCCORE_Capitulo_01_Questoes_Comentadas.pdf",
+  "n_original": 100,
+  "capitulo": 1,
+  "imagem": {
+   "arquivo": "bancos/img/cirurgia-plastica/100.jpg",
+   "credito": "Imagem: A Cirurgia Plástica em Capítulos, vol. 2: Tronco (Boggio R, Calazans D, org.).",
+   "tipo": "clinica"
+  }
+ }
+]
