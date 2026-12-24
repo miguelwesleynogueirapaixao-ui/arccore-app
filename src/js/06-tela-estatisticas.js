@@ -9,6 +9,8 @@
     const bs = S.stBanco === '*' ? bancosLista() : stL.filter((b) => b.id === S.stBanco);
     $('#st-title').textContent = S.stBanco === '*' ? 'Todos os bancos revisados' : bs[0]?.titulo || 'Estatísticas';
     renderEvol(bs); renderFracos(bs); renderConfianca(bs);
+    // v101: Dia / Mês / Ano (horas, questões, % acertos, % erros) no topo das Estatísticas
+    { const kk = $('#kpis'); document.querySelector('#v-estatisticas .per-card')?.remove(); if (kk && !S.stPdf) kk.before(cardPeriodo()); }
     { const ev = $('#evol'); document.querySelector('#v-estatisticas .uso-card')?.remove(); if (ev && !S.stPdf) ev.before(cardUso()); }
     // v82: estatística à parte da Revisão do dia (sequência, pontos e histórico), logo depois da Evolução
     { const ev = $('#evol'); const ab = document.querySelector('#rd-stats details.rd-regras')?.open; document.querySelector('#v-estatisticas .rd-stats')?.remove(); if (ev && !S.stPdf) { const c = cartaoRevdStats(); if (ab) c.querySelector('details.rd-regras').open = true; ev.after(c); } }

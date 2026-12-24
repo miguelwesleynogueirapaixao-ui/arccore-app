@@ -408,5 +408,35 @@ window.__casos = async (T) => {
     ok([...c.querySelectorAll('.actions button')].every((x) => x.disabled), 'botões deveriam estar desativados');
     T.S.preparo = []; T.renderAll();
   });
+  // ---------- v101: estatística por período (Dia / Mês / Ano) ----------
+  await t('Estatística por período soma horas, questões, % acertos e % erros no dia, no mês e no ano', async () => {
+    const bid = T.S.bancos[0].id; T.S.dias.clear();
+    T.S.dias.set('2026-12-13', { dia: '2026-12-13', feitas: 10, certas: 7, uso: 3600, porBanco: { [bid]: { f: 4, c: 1 } } });
+    T.S.dias.set('2026-12-01', { dia: '2026-12-01', feitas: 10, certas: 3, uso: 1800, porBanco: {} });
+    T.S.dias.set('2026-11-20', { dia: '2026-11-20', feitas: 20, certas: 10, uso: 600, porBanco: {} });
+    const d = T.resumoPeriodo('dia', H);
+    igual([d.f, d.c, d.acertos, d.erros, d.uso >= 3600, d.serie.length], [10, 7, 70, 30, true, 7], 'dia:');
+    const m = T.resumoPeriodo('mes', '2026-12');
+    igual([m.f, m.c, m.acertos, m.erros, m.ativos, m.serie.length], [20, 10, 50, 50, 2, 31], 'mês:');
+    const a = T.resumoPeriodo('ano', '2026');
+    igual([a.f, a.c, a.acertos, a.ativos, a.serie.length, a.serie[10].f, a.serie[11].f], [40, 20, 50, 3, 12, 20, 20], 'ano:');
+    igual(T.resumoPeriodo('dia', H, bid).acertos, 25, 'por banco:');
+    igual(T.resumoPeriodo('dia', '2026-12-05').acertos, null, 'dia vazio:');
+  });
+  await t('Estatísticas abrem com o cartão Dia / Mês / Ano no topo e o toque num mês abre o detalhe dele', async () => {
+    T.S.stBanco = '*'; T.PER.modo = 'dia'; T.PER.ref = null; T.go('estatisticas');
+    let c = document.querySelector('#v-estatisticas .per-card'); ok(c, 'sem o cartão por período');
+    ok(c.nextElementSibling?.id === 'kpis', 'o cartão deveria vir antes dos números gerais');
+    igual([...c.querySelectorAll('.per-kpis .eyebrow')].map((x) => x.textContent), ['Horas estudadas', 'Questões realizadas', '% Acertos', '% Erros']);
+    igual([...c.querySelectorAll('.per-kpis .num')].slice(1).map((x) => x.textContent), ['10', '70%', '30%']);
+    c.querySelector('.per-seg [data-modo="ano"]').click();
+    c = document.querySelector('#v-estatisticas .per-card');
+    igual([c.querySelector('.per-rot').textContent, c.querySelectorAll('.per-b').length, c.querySelectorAll('.per-kpis .num')[1].textContent], ['2026', 12, '40']);
+    c.querySelectorAll('.per-b')[10].click();
+    c = document.querySelector('#v-estatisticas .per-card');
+    igual([T.PER.modo, T.PER.ref, c.querySelectorAll('.per-kpis .num')[1].textContent, c.querySelectorAll('.per-b').length], ['mes', '2026-11', '20', 30]);
+    ok(!c.querySelectorAll('.per-nav .per-seta')[1].disabled, 'novembro deveria poder avançar para dezembro');
+    T.PER.modo = 'dia'; T.PER.ref = null; T.S.dias.clear(); T.go('inicio');
+  });
   return res;
 };

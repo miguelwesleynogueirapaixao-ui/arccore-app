@@ -10,6 +10,7 @@ js/04-tela-inicio.js
 js/05-tela-resolver.js
 js/05b-imagem-da-questao.js
 js/06-tela-estatisticas.js
+js/06b-estatistica-periodo.js
 js/07-design-texto-foco-fonte.js
 js/08-estudo.js
 js/09-colocar-em-dias.js
