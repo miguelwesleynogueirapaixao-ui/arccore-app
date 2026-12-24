@@ -4,6 +4,20 @@
   const IAM = { id: 'iamspe', titulo: 'Engenharia Reversa', qs: new Map(), imps: new Map(), job: null, imagens: [], texto: '', tema: '', erro: null, aviso: null, armado: null, ver: null, tema_f: '*', imgOk: null, aberto: false };
   ORIGEM.iamspe = { nome: 'Engenharia Reversa', treino: 'Treino de engenharia reversa', de: 'engenharia reversa' };
   const IAM_MAX_IMG = 4;
+  // Seletor de modelo (pedido do Miguel em 2026-12-24). '' = automático (modelTier 'complex', a plataforma escolhe).
+  // Se o modelo escolhido não estiver liberado na conta, a plataforma usa o automático sem dar erro.
+  const IAM_MODELOS = [
+    ['', 'Automático (o mais capaz da sua conta)'],
+    ['claude-fable-5-2', 'Claude Fable 5.2'],
+    ['claude-opus-5-6', 'Claude Opus 5.6'],
+    ['claude-opus-5-5', 'Claude Opus 5.5'],
+    ['claude-sonnet-5-6', 'Claude Sonnet 5.6 (mais rápido)'],
+    ['claude-haiku-5-5', 'Claude Haiku 5.5 (o mais rápido, mais simples)'],
+  ];
+  const IAM_MODELO_KEY = 'arccore-iam-modelo';
+  const iamModelo = () => { try { const m = localStorage.getItem(IAM_MODELO_KEY) || ''; return IAM_MODELOS.some(([id]) => id === m) ? m : ''; } catch { return ''; } };
+  const iamNomeModelo = (m) => (IAM_MODELOS.find(([id]) => id === (m || '')) || IAM_MODELOS[0])[1].replace(/ \(.*\)$/, '');
+  const iamOpcoesModelo = (m = iamModelo()) => (m ? { modelTier: 'complex', model: m } : { modelTier: 'complex' });
   const IAM_DIF = { 'Intermediária': 2, 'Elevada': 5, 'Muito elevada': 3 };
   const iamTxt = (v) => (v == null ? '' : Array.isArray(v) ? v.map((x) => (typeof x === 'object' && x ? Object.values(x).join(' — ') : String(x))).join('\n') : typeof v === 'object' ? Object.entries(v).map(([k, x]) => `${k}: ${x}`).join('\n') : String(v)).replace(/\*\*/g, '').trim();
   const iamLista = (v) => (Array.isArray(v) ? v : iamTxt(v).split('\n')).map((x) => iamTxt(x).replace(/^[•\-–*]\s*/, '')).filter(Boolean);
@@ -217,7 +231,7 @@ Responda SOMENTE com um objeto JSON, sem texto antes ou depois:
   const proxNIam = (usados) => Math.max(0, ...[...IAM.qs.values()].map((q) => q.n), ...usados) + 1;
   async function salvarImpIam(job, status) {
     const rec = { id: job.imp, em: job.em, tema: job.tema, subtema: job.subtema, original: job.original || {}, plano: job.plano || [], base: job.base, coment: job.coment, revisao: job.revisao || null,
-      ns: job.ns, imagens: job.imgIds || [], texto: job.texto || '', status, atualizado: new Date().toISOString() };
+      ns: job.ns, imagens: job.imgIds || [], texto: job.texto || '', modelo: job.modelo || '', status, atualizado: new Date().toISOString() };
     try { await S.db.doc('iamimports/' + job.imp).set(rec); } catch (e) { registrarErro('salvar iamimports', e, true); }
     IAM.imps.set(job.imp, rec);
   }
@@ -253,7 +267,7 @@ Responda SOMENTE com um objeto JSON, sem texto antes ou depois:
     let ult = null;
     for (let t = 0; t < 2; t++) {
       try {
-        return await GQ.sample.json(prompt, { modelTier: 'complex', signal: job.ctrl.signal, cache: false,
+        return await GQ.sample.json(prompt, { ...iamOpcoesModelo(job.modelo), signal: job.ctrl.signal, cache: false,
           onText: ({ text }) => { job.chars[etapa] = text.length; iamPulso(job); }, ...opts });
       } catch (e) {
         ult = e; await logIam(job, etapa, e);
@@ -299,7 +313,7 @@ Responda SOMENTE com um objeto JSON, sem texto antes ou depois:
     if (IAM.imagens.length && !IAM.imgOk && texto.length < 40) { IAM.erro = 'Esta visualização do Claude não envia imagens. Cole o texto da questão no campo abaixo.'; renderIam(); return; }
     const imp = 'iam-' + Date.now().toString(36);
     const files = IAM.imgOk ? IAM.imagens.map((x) => x.file) : [];
-    const job = IAM.job = { imp, em: new Date().toISOString(), texto, temaFix: IAM.tema.trim(), nImg: files.length, plano: [], base: [], coment: {}, revisao: null, ns: [], imgIds: [], chars: {},
+    const job = IAM.job = { imp, em: new Date().toISOString(), modelo: iamModelo(), texto, temaFix: IAM.tema.trim(), nImg: files.length, plano: [], base: [], coment: {}, revisao: null, ns: [], imgIds: [], chars: {},
       etapa: { plano: false, grupos: 0, rev: false }, msg: 'Lendo a questão original e montando a matriz das 10 questões…', ctrl: new AbortController() };
     IAM.erro = null; IAM.aviso = null; renderIam();
     const atualizar = () => { if (S.view === 'iamspe' && !IAM.ver) renderIam(); };
@@ -336,7 +350,7 @@ Responda SOMENTE com um objeto JSON, sem texto antes ou depois:
     const m = IAM.imps.get(imp); if (!m || IAM.job || !GQ.sample || !S.db) return;
     if (!(m.plano || []).length) { IAM.erro = 'Este material não tem a matriz salva. Exclua e gere de novo a partir do print.'; renderIam(); return; }
     const job = IAM.job = { ...JSON.parse(JSON.stringify(m)), imp, base: [...(m.base || [])], coment: { ...(m.coment || {}) }, ns: [...(m.ns || [])], imgIds: m.imagens || [], chars: {},
-      etapa: { plano: true, grupos: 0, rev: !!m.revisao }, msg: '', ctrl: new AbortController(), completando: true };
+      etapa: { plano: true, grupos: 0, rev: !!m.revisao }, msg: '', ctrl: new AbortController(), completando: true, modelo: iamModelo() };
     renderIam();
     const atualizar = () => { if (S.view === 'iamspe') renderIam(); };
     const erro = await iamEtapasFinais(job, atualizar);
@@ -444,6 +458,7 @@ Responda SOMENTE com um objeto JSON, sem texto antes ou depois:
       iamApd(card, el('div', { class: 'gq-bar', role: 'progressbar', 'aria-valuenow': String(p), 'aria-valuemin': '0', 'aria-valuemax': '100' }, el('i', { style: `width:${Math.max(4, p)}%` })),
         el('ul', { class: 'gq-at' }, etapas.map(([t, ok]) => el('li', {}, el('span', { text: t }), el('span', { class: ok ? 'iam-ok' : 'mut', text: ok ? 'pronto' : 'em andamento' })))),
         j.msg ? el('p', { class: 'gq-st', text: j.msg }) : null,
+        el('p', { class: 'mut', id: 'iam-modelo-uso', text: 'Modelo pedido: ' + iamNomeModelo(j.modelo) }),
         el('p', { class: 'mut', id: 'iam-chars', text: 'Aguardando o Claude (a primeira resposta pode levar até 2 minutos)…' }),
         el('div', { class: 'gq-go' }, el('button', { class: 'btn', onclick: () => j.ctrl.abort(), text: 'Parar' }),
           el('span', { class: 'mut', text: 'Leva de 4 a 8 minutos. Cada etapa já fica salva. Não feche a página.' })));
@@ -469,9 +484,13 @@ Responda SOMENTE com um objeto JSON, sem texto antes ou depois:
       IAM.imagens.length && IAM.imgOk === false ? el('p', { class: 'gq-erro', text: 'Sua conta não aceita imagens na geração por esta página. Cole o texto da questão no campo abaixo.' }) : null,
       el('label', { class: 'gq-f' }, el('span', { class: 'eyebrow', text: 'Texto ou observação' }), ta),
       el('label', { class: 'gq-f' }, el('span', { class: 'eyebrow', text: 'Tema no banco Engenharia Reversa' }), inTema, dl),
+      el('label', { class: 'gq-f' }, el('span', { class: 'eyebrow', text: 'Modelo de IA' }),
+        el('select', { id: 'iam-modelo', onchange: (e) => { try { if (e.target.value) localStorage.setItem(IAM_MODELO_KEY, e.target.value); else localStorage.removeItem(IAM_MODELO_KEY); } catch {} renderIam(); } },
+          IAM_MODELOS.map(([id, nome]) => el('option', { value: id, text: nome, selected: id === iamModelo() }))),
+        el('span', { class: 'mut', text: iamModelo() ? 'Se este modelo não estiver liberado no seu plano, o Claude usa o automático.' : 'A plataforma escolhe o modelo mais capaz disponível no seu plano.' })),
       el('div', { class: 'gq-go' },
         el('button', { class: 'btn primary', id: 'iam-go', disabled: !(IAM.imagens.length || IAM.texto.trim().length >= 40) || GQ.sampleOk !== true, onclick: gerarIam, text: GQ.sampleOk === null ? 'Conectando ao Claude…' : 'Gerar 10 questões' }),
-        el('span', { class: 'mut', text: 'Usa o modelo mais avançado da sua conta' })));
+        el('span', { class: 'mut', text: 'Modelo: ' + iamNomeModelo(iamModelo()) })));
     return card;
   }
 

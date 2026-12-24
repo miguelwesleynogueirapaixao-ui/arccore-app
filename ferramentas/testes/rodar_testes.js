@@ -320,6 +320,36 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
     await ctx.close();
   }
 
+  // 7b) Engenharia Reversa: seletor de modelo de IA (v102)
+  {
+    const { ctx, p, erros } = await novaPagina(browser, { bancoFalso: true });
+    await p.addInitScript(() => {
+      window.__pedidos = [];
+      const sample = { json: async (prompt, opts) => { window.__pedidos.push({ model: opts.model || null, modelTier: opts.modelTier }); throw { code: 'refused', message: 'teste' }; }, limits: async () => ({ images: { maxCount: 4 } }) };
+      const use0 = window.claude.use;
+      window.claude = { use: async (n) => (n === 'sample' ? sample : use0(n)) };
+    });
+    await p.goto('http://localhost:8790/#iamspe'); await esperarBancos(p);
+    await p.waitForSelector('#iam-modelo', { timeout: 10000 }).catch(() => {});
+    const casos = [];
+    const caso = (nome, cond, info) => casos.push({ nome, ok: !!cond, erro: JSON.stringify(info) });
+    const ini = await p.evaluate(() => ({ ops: [...document.querySelectorAll('#iam-modelo option')].map((o) => o.value), v: document.querySelector('#iam-modelo')?.value, op: window.__T.iamOpcoesModelo() }));
+    caso('O seletor lista o automático e 5 modelos, começando no automático', ini.ops.length === 6 && ini.ops[0] === '' && ini.v === '' && !ini.op.model && ini.op.modelTier === 'complex', ini);
+    await p.selectOption('#iam-modelo', 'claude-opus-5-6'); await p.waitForTimeout(200);
+    const esc = await p.evaluate(() => ({ ls: localStorage.getItem('arccore-iam-modelo'), v: document.querySelector('#iam-modelo')?.value }));
+    caso('A escolha fica salva e continua marcada', esc.ls === 'claude-opus-5-6' && esc.v === 'claude-opus-5-6', esc);
+    await p.fill('#iam-txt', 'Paciente de 60 anos com hérnia inguinoescrotal gigante. Qual a conduta mais adequada? A) x B) y C) z D) w E) v');
+    await p.click('#iam-go'); await p.waitForFunction(() => window.__pedidos.length > 0 && !window.__T.IAM.job, null, { timeout: 10000 }).catch(() => {});
+    const ped = await p.evaluate(() => window.__pedidos[0]);
+    caso('A geração pede o modelo escolhido ao Claude', ped && ped.model === 'claude-opus-5-6' && ped.modelTier === 'complex', ped);
+    await p.selectOption('#iam-modelo', ''); await p.waitForTimeout(200);
+    const volta = await p.evaluate(() => ({ ls: localStorage.getItem('arccore-iam-modelo'), op: window.__T.iamOpcoesModelo() }));
+    caso('Voltar ao automático tira o modelo fixo', volta.ls === null && !volta.op.model, volta);
+    caso('Sem erro de JavaScript no seletor de modelo', !erros.length, erros);
+    junta('Engenharia Reversa: modelo', casos);
+    await ctx.close();
+  }
+
   await browser.close(); srv.close();
   let grupo = '';
   for (const x of resultados) {
