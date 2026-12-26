@@ -273,7 +273,10 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
     caso('Tela inicial sem Banco R1, Cirurgia ilustrada e IAMSPE 2026, com atalho para Outros bancos', ini.h.length >= 8 && !ini.h.some((t) => APARTE.some((n) => t.includes(n))) && ini.atalho && APARTE.every((n) => ini.nomes.includes(n)), ini);
     await p.click('#home-aparte'); e = await estado();
     const ap = await p.evaluate(() => [...document.querySelectorAll('#v-aparte .bank h2')].map((x) => x.textContent));
-    caso('Atalho abre Outros bancos (Estudar) com os quatro bancos', e.view === 'aparte' && e.grupo === 'estudar' && e.subs.includes('aparte') && ap.length === APARTE.length && APARTE.every((n) => ap.some((t) => t.includes(n))), { e, ap });
+    caso('Atalho abre Outros bancos (Estudar) com os quatro bancos', e.view === 'aparte' && e.grupo === 'estudar' && e.subs.includes('aparte') && ap.length === APARTE.length + 1 && APARTE.every((n) => ap.some((t) => t.includes(n))), { e, ap });
+    // v103: banco Engenharia Reversa em Outros bancos, vazio, com "Criar questões" que leva à aba de geração
+    const erv = await p.evaluate(() => { const c = document.querySelector('#v-aparte .bank[data-banco="iamspe"]'); return c ? { txt: c.textContent, btn: c.querySelector('.actions .btn.primary')?.textContent } : null; });
+    caso('Outros bancos mostra o banco Engenharia Reversa vazio com "Criar questões"', erv && /Engenharia Reversa/.test(erv.txt) && erv.btn === 'Criar questões' && ini.nomes.includes('Engenharia Reversa'), erv);
     await p.click('#v-aparte .bank .actions .btn.primary'); e = await estado();
     caso('Começar num banco de Outros bancos abre o Resolver', e.view === 'quiz', e);
     await p.click('#tab-inicio'); e = await estado();
@@ -315,6 +318,15 @@ const esperarBancos = (p) => p.waitForFunction(() => window.__T && window.__T.S.
     await p.click('#grp-estudar'); await p.click('#tab-simulados'); await p.waitForTimeout(300);
     const sim = await p.evaluate(() => { const l = [...document.querySelectorAll('#v-simulados .check')].find((x) => /Engenharia Reversa/.test(x.textContent)); return l ? { tem: true, marcado: l.querySelector('input').checked } : { tem: false }; });
     caso('Simulados oferecem a Engenharia Reversa como opção desmarcada', sim.tem && !sim.marcado, sim);
+    // v103: as questões criadas entram sozinhas no banco Engenharia Reversa da aba Outros bancos
+    await p.goto('http://localhost:8790/#aparte'); await p.waitForTimeout(400);
+    const ob = await p.evaluate(() => { const c = document.querySelector('#v-aparte .bank[data-banco="iamspe"]'); return c ? { tot: c.querySelector('.bank-stats .num')?.textContent, btns: [...c.querySelectorAll('.actions .btn')].map((b) => b.textContent) } : null; });
+    caso('Outros bancos mostra o banco Engenharia Reversa com as questões salvas', ob && ob.tot === '0/3' && ob.btns.includes('Criar mais'), ob);
+    const ini2 = await p.evaluate(() => [...document.querySelectorAll('#banks .bank h2')].map((h) => h.textContent));
+    caso('A tela inicial continua sem a Engenharia Reversa', !ini2.some((t) => /Engenharia/.test(t)), ini2);
+    await p.click('#v-aparte .bank[data-banco="iamspe"] .actions .btn.primary'); await p.waitForTimeout(400);
+    const rz2 = await p.evaluate(() => ({ view: window.__T.S.view, banco: window.__T.S.bancoId, n: window.__T.S.lista.length }));
+    caso('"Começar" no banco de Outros bancos abre as 3 questões no Resolver', rz2.view === 'quiz' && rz2.banco === 'iamspe' && rz2.n === 3, rz2);
     caso('Sem erro de JavaScript na Engenharia Reversa', !erros.length, erros);
     junta('Engenharia Reversa', casos);
     await ctx.close();

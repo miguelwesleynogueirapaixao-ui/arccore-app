@@ -19,9 +19,10 @@
     const box = $('#banks'); box.replaceChildren();
     for (const b of bancosInicio()) box.append(cartaoBanco(b));
     for (const b of S.preparo || []) box.append(cartaoPreparo(b));
-    const ap = bancosAparte();
-    $('#home-aparte').hidden = !ap.length;
-    $('#home-aparte-nomes').textContent = ap.map((b) => b.titulo).join(', ');
+    // v103: o banco Engenharia Reversa também mora em Outros bancos, mesmo antes da primeira questão
+    const nomes = [...bancosAparte().map((b) => b.titulo), 'Engenharia Reversa'];
+    $('#home-aparte').hidden = false;
+    $('#home-aparte-nomes').textContent = nomes.join(', ');
   }
   // v98: aba Outros bancos (grupo Estudar): os bancos marcados "aparte" no index.json, com o mesmo cartão da tela inicial
   function renderAparte() {
@@ -29,11 +30,28 @@
     $('#v-aparte').replaceChildren(
       el('div', { class: 'stats-head' }, el('div', {}, el('span', { class: 'eyebrow', text: 'Separados da tela inicial' }), el('h1', { text: 'Outros bancos' }))),
       el('p', { class: 'aparte-txt', text: 'As respostas destes bancos contam nas Estatísticas, nos Simulados e na Prova como as dos outros.' }),
-      ap.length ? el('div', { class: 'banks' }, ...ap.map(cartaoBanco)) : el('p', { class: 'muted', text: 'Nenhum banco aqui por enquanto.' }));
+      el('div', { class: 'banks' }, ...ap.map(cartaoBanco), cartaoEngRev()));
+  }
+  // v103 (pedido do Miguel, 2026-12-26): banco Engenharia Reversa. Toda questão criada na aba Engenharia Reversa
+  // é salva em iamquestoes assim que fica pronta (js/19) e entra aqui sozinha. Sem questões, mostra o cartão vazio.
+  function cartaoEngRev() {
+    const b = S.bancos.find((x) => x.id === 'iamspe');
+    if (b && b.questoes?.length) {
+      const c = cartaoBanco(b);
+      c.querySelector('.actions')?.append(el('button', { class: 'btn', onclick: () => go('iamspe'), text: 'Criar mais' }));
+      return c;
+    }
+    const c = cartaoPreparo({ id: 'iamspe', titulo: 'Engenharia Reversa', descricao: 'As questões que você criar na aba Engenharia Reversa (Gerar) entram aqui assim que ficam prontas.' });
+    c.querySelector('.src').textContent = 'Questões criadas por engenharia reversa';
+    c.querySelector('.actions')?.prepend(el('button', { class: 'btn primary', onclick: () => go('iamspe'), text: 'Criar questões' }));
+    c.querySelector('.actions .btn.primary[disabled]')?.remove();
+    return c;
   }
   // cartão de um banco (aba Bancos e aba Engenharia Reversa)
   // v72: ícone de cada subespecialidade (traço 1,8; partes com class "ac" ficam preenchidas)
   const ICONE_BANCO = {
+    // v103: Engenharia Reversa, mesma câmera da sub-aba
+    iamspe: '<rect x="2.5" y="7" width="19" height="13" rx="2.5"/><path d="M8.5 7l1.6-3h3.8l1.6 3"/><circle cx="12" cy="13.5" r="3.8"/><circle class="ac" cx="12" cy="13.5" r="1.5"/>',
     'cirurgia-vascular-2': '<path d="M12 22v-8"/><path d="M12 14c0-4-3-6-6-10"/><path d="M12 14c0-4 3-6 6-10"/><path d="M9.2 9.4 5 10.4M14.8 9.4l4.2 1"/><circle class="ac" cx="12" cy="18.5" r="1.6"/>',
     'cirurgia-colon-reto': '<path d="M7 20.5V9c0-2 1.2-3.2 3.2-3.2h4.6C16.8 5.8 18 7 18 9v8c0 1.6-1 2.6-2.6 2.6H13"/><path d="M7 11.5h2.2M7 15.5h2.2M15.8 11.5H18M15.8 15.5H18M11.2 5.8v2.2M14.4 5.8v2.2"/>',
     'cirurgia-estomago': '<path d="M9.5 2.5v4.2c0 1.8-3.5 3-3.5 7.3a6 6 0 0 0 11.1 3.2c1.7-2.7 1.4-6.6-.7-8.4-1.6-1.4-3.5-.6-4 1.3"/><path d="M6.6 16.5c-1 1.1-2.4 1.6-3.6 1.5"/><path class="ac-s" d="M9.5 12.5c.5 2 2 3.2 4 3"/>',

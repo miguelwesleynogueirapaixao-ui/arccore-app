@@ -339,7 +339,8 @@ Responda SOMENTE com um objeto JSON, sem texto antes ou depois:
     IAM.job = null; montarIam();
     if (job.base.length) {
       IAM.imagens.forEach((x) => URL.revokeObjectURL(x.url)); IAM.imagens = []; IAM.texto = ''; IAM.tema = '';
-      IAM.aviso = `${job.base.length} questões salvas no banco Engenharia Reversa, em "${job.tema}".${completo ? '' : ' Parte do material não ficou pronta; abra Material e toque em Completar.'}`;
+      IAM.aviso = `${job.base.length} questões salvas no banco Engenharia Reversa (Estudar → Outros bancos), em "${job.tema}".${completo ? '' : ' Parte do material não ficou pronta; abra Material e toque em Completar.'}`;
+      toast(`${job.base.length} questões salvas no banco Engenharia Reversa.`);
     } else {
       IAM.erro = erroIam(erro) + (erro?.code ? ` (código: ${erro.code})` : '');
       if (job.plano.length) IAM.erro += ' A análise da original ficou salva; abra Material e toque em Completar.';
